@@ -9,6 +9,7 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/how-to-transcribe-audio-to-text-free", title: "How to Transcribe Audio to Text Free Online (2026)", category: "Guides", readingTime: "8 min read", cta: "Read the Transcription Guide →" },
   { slug: "text-to-speech/blog/ai-voiceover-guide", title: "AI Voiceover: Make Free Voiceovers for Video in 2026", category: "Guides", readingTime: "8 min read", cta: "Read the AI Voiceover Guide →" },
   { slug: "text-to-speech/blog/moss-live-full-duplex-voice-ai-explained", title: "MOSS-Live: The Open Voice AI That Listens and Speaks", category: "Guides", readingTime: "8 min read", cta: "Read the MOSS-Live Guide →" },
   { slug: "text-to-speech/blog/elevenai-explained", title: "ElevenAI Explained: ElevenLabs' Meeting Notes App", category: "Guides", readingTime: "8 min read", cta: "Read the ElevenAI Guide →" },
@@ -13044,6 +13045,100 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>Shorten the sentences.</strong> Long, nested sentences are where synthetic voices lose the tune of speech. Two short sentences almost always read better than one clever one.</li><li style="margin-bottom:6px;"><strong>Use punctuation as direction.</strong> Commas are short pauses, full stops are longer ones, and a question mark lifts the end of a line. A paragraph with no commas will be read as one breathless rush.</li><li style="margin-bottom:6px;"><strong>Write words the way they sound.</strong> "Don't" reads more naturally than "do not" in casual narration. Numbers, dates and prices should be written as spoken words, because tools guess — and guess wrong on things like "£1,250" or "Dr.".</li><li style="margin-bottom:6px;"><strong>Slow down by writing less.</strong> If the read feels rushed, the script is dense, not the voice fast. Cut filler, leave gaps, and let key lines stand alone.</li><li style="margin-bottom:6px;"><strong>Regenerate single lines.</strong> One flat sentence in an otherwise good read does not need a new voice. Regenerate that line, or split it in two, and drop the better take in.</li><li style="margin-bottom:6px;"><strong>Preview on bad speakers.</strong> Robotic edges hide on good headphones and show up on a phone. If it sounds human on the worst speaker you own, it is ready.</li></ul>
 <p style="line-height:1.8;">None of this needs a paid tool. It needs a script written for a listener instead of a reader — which, once you have done it twice, becomes the fastest part of making the video.</p>
 <p style="line-height:1.8;"><strong>Try it free:</strong> paste your script into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/how-to-transcribe-audio-to-text-free": {
+    title: `How to Transcribe Audio to Text Free Online (2026)`,
+    h1: `How to Transcribe Audio to Text Free Online (2026)`,
+    ogImage: "/images/blog/how-to-transcribe-audio-to-text-free/how-to-transcribe-audio-to-text-free-hero.webp",
+    metaDesc: `Transcribe audio to text free with 4 methods that work: upload a file, dictate in Google Docs, use Word or iPhone, or run Whisper. Limits explained.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "Is there a truly free way to transcribe audio to text?", "a": "Yes. Google Docs voice typing costs nothing and has no minute limit, though you dictate live instead of uploading a file. Free transcriber plans give you a monthly allowance of minutes, and OpenAI's Whisper runs free on your own computer with no limits at all, once it is set up."}, {"q": "How accurate is free transcription?", "a": "On clear audio with one speaker, modern free tools are usually accurate enough for notes, drafts, captions and anything you plan to edit anyway. Background noise, overlapping voices, strong accents and technical terms pull accuracy down, sometimes a lot. Whatever the tool, skim the result afterwards and fix names, numbers and jargon by hand before you share it."}, {"q": "Can I transcribe a WhatsApp voice note?", "a": "Yes. Save or export the voice note from the chat first, so you have it as an audio file on your phone or computer. Then upload that file to a free transcriber, or play it aloud next to your computer while Google Docs voice typing listens. Short notes transcribe in under a minute either way."}, {"q": "Does Google Docs transcribe an uploaded audio file?", "a": "No. Google Docs voice typing only transcribes live dictation: it listens to your microphone in real time and cannot open or process an audio file you upload. The workaround is to play your recording aloud near the microphone while voice typing runs, or skip Docs and use a free transcriber or Word Transcribe instead, which accept uploads."}, {"q": "How long can a free transcription be?", "a": "It depends on the method. Otter's free plan allows 30 minutes per conversation and 300 minutes a month. Word Transcribe allows 300 minutes a month on Microsoft 365. Google Docs dictation has no set limit, and Whisper on your own computer has none either, so long files are best handled there."}],
+    datePublished: "November 30, 2026",
+    dateModified: "November 30, 2026",
+    content: `<p style="line-height:1.8;">You have a recording — a lecture, an interview, a meeting, a long voice note — and you need it as text. The good news is you probably don't need to pay anything. There are four solid free ways to do it, and the right one depends on three things: whether the audio already exists as a file, how long it is, and how private it needs to stay.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Free Audio Transcription in One Box</h2><p style="margin:0; line-height:1.7;">The fastest free way to transcribe audio to text is to upload your recording to a free AI transcriber and copy the text it gives back — most files are done in about a minute. Apps you already have work too: Google Docs voice typing, Microsoft Word's Transcribe feature and iPhone Voice Memos are all free within their limits. And for private or very long recordings, OpenAI's Whisper runs free on your own computer, with no limits at all.</p></div>
+<section style="margin-bottom:40px;">
+<h2>The 4 free ways at a glance</h2>
+<img src="/images/blog/how-to-transcribe-audio-to-text-free/how-to-transcribe-audio-to-text-free-hero.webp" alt="How to transcribe audio to text free - a gold audio file with a sound wave on the left, the wave flowing across and landing as a neat document with clean lines on the right, a recording turning into text" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);">Method</th>
+<th style="padding:10px; color:var(--color-primary-on);">Best for</th>
+<th style="padding:10px; color:var(--color-primary-on);">Free limit</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Upload the file to a free transcriber</td>
+<td style="padding:10px;">Recordings you already have: meetings, interviews, lectures</td>
+<td style="padding:10px;">Depends on the tool — Otter's free plan: 300 min/month, 30 min per conversation</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Google Docs voice typing</td>
+<td style="padding:10px;">Live dictation, or playing a recording aloud</td>
+<td style="padding:10px;">Free, no minute limit — but microphone only, no file uploads</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Word Transcribe / iPhone Voice Memos</td>
+<td style="padding:10px;">People who already have Microsoft 365 or an iPhone</td>
+<td style="padding:10px;">Word: 300 min/month (200 on Personal/Family); Voice Memos: built into the app</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Whisper on your own computer</td>
+<td style="padding:10px;">Private recordings and very long files</td>
+<td style="padding:10px;">Unlimited — it runs on your machine, not a server</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">Short version: file already recorded and not sensitive? Method 1. Speaking it fresh, or happy to play it aloud? Method 2. Already paying for Microsoft 365, or carrying an iPhone? Method 3. Long, private, or both? Method 4.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Method 1: Upload the file to a free transcriber</h2>
+<img src="/images/blog/how-to-transcribe-audio-to-text-free/how-to-transcribe-audio-to-text-free-mid.webp" alt="The four free transcription methods side by side - an upload arrow over a file, a microphone with a sound wave, a smartphone, and a laptop, joined by one flowing line" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">This is the route most people want. You have an MP3 or M4A sitting on your phone or laptop, you upload it, the AI listens, and a minute or so later you have text you can copy, edit and download.</p>
+<p style="line-height:1.8;">The steps are the same almost everywhere:</p>
+<ol style="margin:0 0 16px; padding-left:20px; line-height:1.8;"><li style="margin-bottom:6px;">Open the transcriber in your browser and create the free account if it asks for one.</li><li style="margin-bottom:6px;">Upload your audio file (MP3, WAV and M4A are accepted nearly everywhere).</li><li style="margin-bottom:6px;">Wait while it processes. A rough rule: transcription usually takes a fraction of the recording's length, so a 30-minute interview is typically ready in a few minutes.</li><li style="margin-bottom:6px;">Read through the result, fix the obvious mistakes, then copy it or export it as a document.</li></ol>
+<p style="line-height:1.8;">The catch is the free limits, and they vary a lot. Otter's free plan, for example, gives you 300 transcription minutes per user per month, with a maximum of 30 minutes per conversation, and only 3 file imports in total on the free plan (Otter.ai pricing page). That last number is the one that bites: live meetings recorded inside Otter are one thing, but uploading your own files runs out fast.</p>
+<p style="line-height:1.8;">One more honest caveat: with any upload tool, your audio goes to the company's servers to be processed. For a lecture or a podcast interview, that's fine. For something sensitive — a legal discussion, a medical appointment, a private family recording — skip ahead to Method 4 instead.</p>
+<p style="line-height:1.8;">If you want the fuller comparison of which upload tools give you the most for free, our guide to the <a href="${DOMAIN}/text-to-speech/blog/best-free-speech-to-text-tools" style="color:var(--color-primary);">best free speech-to-text tools</a> goes through them one by one. This article sticks to the methods, so you can pick your route first and your tool second.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Method 2: Google Docs voice typing (live dictation, no upload)</h2>
+<p style="line-height:1.8;">Google Docs has a built-in voice typing tool, and it's genuinely free with no minute limit. But be clear about what it does before you waste time looking for an upload button: there isn't one. Voice typing listens to your microphone and transcribes what it hears, live. It cannot open an audio file.</p>
+<p style="line-height:1.8;">Used the way it's meant to be used, it's excellent:</p>
+<ol style="margin:0 0 16px; padding-left:20px; line-height:1.8;"><li style="margin-bottom:6px;">Open a Google Doc in Chrome and go to <strong>Tools → Voice typing</strong>.</li><li style="margin-bottom:6px;">Click the microphone, allow mic access, and start talking.</li><li style="margin-bottom:6px;">Say your punctuation out loud — "period", "comma", "question mark", "new paragraph" — and Docs types it as punctuation instead of words.</li></ol>
+<p style="line-height:1.8;">For a recording you already have, there's a workaround: play the file on a speaker, put it near your computer's microphone in a quiet room, and let voice typing listen. It works, and for a short voice note it's often the quickest route of all. Just know the quality drops compared with a real upload — the mic hears your room as well as the recording, and every cough, fan and traffic noise lands in the audio. For anything long or important, you'll get a cleaner result from Method 1 or Method 4.</p>
+<p style="line-height:1.8;">Our <a href="${DOMAIN}/text-to-speech/blog/google-docs-voice-typing-guide" style="color:var(--color-primary);">Google Docs voice typing guide</a> covers the settings, languages and voice commands in full. Here, the point is simpler: dictation is free and unlimited, as long as the words pass through a microphone.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Method 3: Word Transcribe and iPhone Voice Memos</h2>
+<p style="line-height:1.8;">Two more options may already be sitting on your devices, paid for or built in.</p>
+<p style="line-height:1.8;"><strong>Microsoft Word Transcribe.</strong> If you already have a Microsoft 365 subscription, Transcribe is included in Word for the web. Go to <strong>Home → Dictate → Transcribe</strong>, upload your file (.wav, .mp4, .m4a or .mp3), and Word returns a transcript with speakers labelled and timestamps you can click to hear that moment again. The allowance is 300 minutes of uploaded audio per user per month on business and education accounts, and 200 minutes per month on Microsoft 365 Personal and Family (Microsoft 365 support). The honest caveat: this is only "free" if the subscription is already yours. If you don't have Microsoft 365, don't buy it just for this — Methods 1, 2 and 4 cost nothing.</p>
+<p style="line-height:1.8;"><strong>iPhone Voice Memos.</strong> If the recording lives on your iPhone, you may not need another app at all. On recent iPhones, the Voice Memos app can show a transcript of a recording right inside the app: open the memo, view the transcript, and copy the text wherever you need it. It's the fastest option for your own voice notes, reminders-to-self and quick interviews recorded on the phone — no upload, no account, no minutes to count.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Method 4: Whisper on your own computer (private, unlimited)</h2>
+<p style="line-height:1.8;">Whisper is OpenAI's speech recognition model, released free and open-source. Instead of uploading your audio to a company, you run the model on your own computer. Nothing leaves your machine, there's no account, and there are no minutes: a ten-minute voice note and a four-hour interview are treated exactly the same way.</p>
+<p style="line-height:1.8;">That's why this is the method for two kinds of jobs:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>Private recordings.</strong> Legal, medical, financial or personal audio that shouldn't sit on a stranger's server. With Whisper, it never does.</li><li style="margin-bottom:6px;"><strong>Very long files.</strong> No 30-minute conversation caps, no monthly allowance to burn through. Your only limit is your computer's patience.</li></ul>
+<p style="line-height:1.8;">The trade-off is setup. Whisper itself is a technical tool, though plenty of free desktop apps wrap it in a friendly window where you just drop in a file and click a button. Either way, expect ten minutes of installing before your first transcript, and expect speed to depend on your computer — a long file on an old laptop can take a while. If you transcribe once a month, Method 1 is less effort. If you transcribe every week, or the material is sensitive, Whisper pays for its setup quickly.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Accuracy: how to clean up a transcript fast</h2>
+<p style="line-height:1.8;">Every free method makes mistakes. The difference between a frustrating transcript and a useful one is mostly the audio you feed it, plus five minutes of cleanup afterwards:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>Fix names and numbers first.</strong> Tools mangle proper nouns, dates, prices and figures more than anything else, and those are usually the details that matter. Skim for them before anything else.</li><li style="margin-bottom:6px;"><strong>Use find and replace.</strong> If the tool heard "their product name" wrong once, it heard it wrong twenty times. One find-and-replace fixes all of them at once.</li><li style="margin-bottom:6px;"><strong>Spot-check against the audio.</strong> Don't re-listen to everything. Just check the lines that look odd — a sentence that makes no sense in context is usually a mishearing.</li><li style="margin-bottom:6px;"><strong>For dictation, speak the punctuation.</strong> With Google Docs voice typing, saying "comma" and "new paragraph" as you go saves you an entire editing pass later.</li><li style="margin-bottom:6px;"><strong>Next time, record closer.</strong> Most accuracy problems are recording problems: a phone across a noisy room will defeat any tool, free or paid. Phone near the speaker, room quiet, one voice at a time — that does more than upgrading your plan.</li></ul>
+<p style="line-height:1.8;">And a proofreading trick worth stealing: paste the cleaned transcript into a text-to-speech tool and listen to it read back. Your ears catch leftover mistakes your eyes keep skipping.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>From transcript to speech</h2>
+<p style="line-height:1.8;">Transcription turns talk into text, but the job often runs the other way too. The interview you transcribed becomes quotes in an article. The meeting becomes notes nobody reads, until you turn the summary into audio and listen to it on the way home. Text and speech are two ends of the same work, and free tools now cover both directions.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a cleaned-up transcript, meeting notes, a script — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
   }
