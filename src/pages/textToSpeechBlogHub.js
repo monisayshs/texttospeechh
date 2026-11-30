@@ -9,6 +9,7 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/moss-live-full-duplex-voice-ai-explained", title: "MOSS-Live: The Open Voice AI That Listens and Speaks", category: "Guides", readingTime: "8 min read", cta: "Read the MOSS-Live Guide →" },
   { slug: "text-to-speech/blog/elevenai-explained", title: "ElevenAI Explained: ElevenLabs' Meeting Notes App", category: "Guides", readingTime: "8 min read", cta: "Read the ElevenAI Guide →" },
   { slug: "text-to-speech/blog/bland-tofu-1-explained", title: "Bland Tofu-1: Full-Duplex Speech-to-Speech Explained", category: "Guides", readingTime: "8 min read", cta: "Read the Tofu-1 Guide →" },
   { slug: "text-to-speech/blog/chariot-1-foundation-models-launched", title: "Chariot-1 Launched: India's Homegrown AI for 11 Languages", category: "Guides", readingTime: "8 min read", cta: "Read the Chariot-1 Guide →" },
@@ -12865,6 +12866,123 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <p style="line-height:1.8;">ElevenAI is a speech-to-text story, not a text-to-speech one — it turns your voice into writing, not writing into voice. But it points at the same shift: voice is becoming the way work gets done, in both directions. The meeting you talk through becomes notes; the notes you write become speech.</p>
 <p style="line-height:1.8;">And there is a practical link. Once your meeting notes exist as text, you can do something with them — including turning them back into speech. A summary that nobody reads is a dead document; the same summary read aloud in a natural voice is something you can listen to on the way home. That is the loop voice AI is closing: talk, write, listen, repeat.</p>
 <p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a meeting summary, a script, a chapter — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/moss-live-full-duplex-voice-ai-explained": {
+    title: `MOSS-Live: The Open Voice AI That Listens and Speaks`,
+    h1: `MOSS-Live: The Open Voice AI That Listens and Speaks`,
+    ogImage: "/images/blog/moss-live-full-duplex-voice-ai-explained/moss-live-hero.webp",
+    metaDesc: `MOSS-Live is OpenMOSS's full-duplex voice AI that listens while it speaks and runs tasks in the background. What it is, how it works, who can try it.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "What is MOSS-Live?", "a": "MOSS-Live is a full-duplex real-time voice interaction system released by OpenMOSS on 7 November 2026. It listens and speaks at the same time, handles interruptions by meaning rather than volume, understands live video and screen sharing, and runs background tasks while the conversation continues."}, {"q": "Is MOSS-Live open source?", "a": "Partly. Its documentation and published evaluation results are public in the OpenMOSS GitHub repository, and anyone can try it in the online playground or via the realtime API. Whether the full model weights are public is not settled in the available sources, so check the repository itself before assuming you can download and self-host it."}, {"q": "How is MOSS-Live different from a normal voice assistant?", "a": "A normal voice assistant works in turns: listen, think, speak, stop. MOSS-Live runs a foreground model for the live conversation and a background model for slow tasks, so it can listen while speaking, yield to interruptions within about 1.4 seconds, and keep talking while a search or lookup runs."}, {"q": "How accurate is MOSS-Live?", "a": "On OpenMOSS's own evaluation, it answered speech not meant for it only 2% of the time on the FDB v1.5 test, far ahead of GPT-Live-1 at 68%. But on raw accuracy it trails the leaders — 88.40% on Big-Bench Audio against Doubao's 90.50% — so it is stronger at conversational behaviour than at knowledge tasks."}, {"q": "Can I try MOSS-Live for free?", "a": "Yes. The online playground on the MOSS platform is free to open in a browser, and the realtime API (model moss-live-1.0) is available with an API key. The playground is the quickest way to experience full-duplex conversation — try interrupting it mid-sentence and watch how it responds."}, {"q": "Is MOSS-Live better than Bland's Tofu-1?", "a": "They aim at different users. Tofu-1 is a closed enterprise preview built for high-stakes phone calls, while MOSS-Live is publicly tryable with a playground and API, and publishes its evaluation results. MOSS-Live leads on openness and selective attention; Tofu-1 is the more narrowly phone-focused product. Neither is a general voice model you can simply buy today."}],
+    datePublished: "November 30, 2026",
+    dateModified: "November 30, 2026",
+    content: `<p style="line-height:1.8;">MOSS-Live is an open full-duplex voice AI released by OpenMOSS on 7 November 2026. It listens and speaks at the same time, tells a real interruption from a polite "mm-hmm", and keeps working on a task in the background while the conversation carries on — the open counterpart to closed systems like Bland's Tofu-1.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: MOSS-Live in One Box</h2><p style="margin:0; line-height:1.7;">MOSS-Live is a real-time voice interaction system from the OpenMOSS research team at Fudan University, the Shanghai Innovation Institute and MOSI Intelligence. Instead of the usual turn-taking — you speak, it thinks, it speaks — it runs two models side by side: a foreground model that handles the live conversation in milliseconds, and a background model that does the slow work (searches, tool calls, reasoning) without making you wait in silence. You can try it today in an online playground or through a realtime API; the public code repository carries documentation and the published evaluation results.</p></div>
+<section style="margin-bottom:40px;">
+<h2>Why voice bots still feel like walkie-talkies</h2>
+<p style="line-height:1.8;">Talk to almost any voice assistant and you will feel the same awkward rhythm. You speak, then you wait. It speaks, then you wait. If you cut in halfway through its sentence, it either talks over you or loses the thread entirely. If you ask it something that needs a lookup, the conversation goes dead silent until the answer arrives.</p>
+<p style="line-height:1.8;">That is half-duplex conversation — one direction at a time, like a walkie-talkie. It is how nearly every voice bot has worked, because the usual design is a chain: speech recognition turns your voice into text, a language model writes a reply, and text-to-speech reads it aloud. Each step waits for the one before it, and none of them can hear you while they are working.</p>
+<p style="line-height:1.8;">MOSS-Live is built on the opposite idea. The conversation and the work run at the same time, on separate tracks, so the system can listen while it speaks and think while it talks.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What MOSS-Live actually is</h2>
+<img src="/images/blog/moss-live-full-duplex-voice-ai-explained/moss-live-hero.webp" alt="MOSS-Live explained - a teal sound wave and an amber sound wave flowing towards each other and meeting at a gold microphone, for a voice AI that listens and speaks at the same time" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">MOSS-Live is a full-duplex, real-time, multimodal interaction system. Three words in that description do the heavy lifting:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>Full-duplex</strong> means listening and speaking happen simultaneously. The model never stops hearing you just because it is mid-sentence.</li><li style="margin-bottom:6px;"><strong>Real-time</strong> means it responds in the flow of conversation, not in batches — it decides in milliseconds whether to speak, wait, or let you take the floor.</li><li style="margin-bottom:6px;"><strong>Multimodal</strong> means it takes in more than your voice: live video, screen sharing and the sounds around you all feed into the same conversation.</li></ul>
+<p style="line-height:1.8;">On top of that, it does streaming simultaneous interpretation — it starts producing the target language while you are still speaking the source language, instead of waiting for you to finish — and it can handle several people in the room, working out who it is actually talking to.</p>
+<p style="line-height:1.8;">OpenMOSS puts the promise plainly on its own model page: "MOSS-Live lets AI keep listening, converse naturally, and handle tasks within the same conversation."</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The foreground-background trick</h2>
+<img src="/images/blog/moss-live-full-duplex-voice-ai-explained/moss-live-mid.webp" alt="The MOSS-Live foreground-background design - a gold ear with a sound wave in the first panel, a gear over a document in the second panel, and a gear over stacked layers in the third, joined by one line" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">The core idea is simple once you see it, and it is the thing that makes MOSS-Live different from a faster version of the old chain. The system splits the job in two:</p>
+<p style="line-height:1.8;"><strong>The foreground model runs the conversation.</strong> It listens continuously, watches the video feed, and decides moment to moment what to do: keep speaking, pause, or yield the floor. It is the part that tells a backchannel from an interruption. When you say "mm-hmm" to show you are following along, it keeps going. When you cut in with a correction — "no, the 15th, not the 50th" — it stops promptly and answers the new question instead. OpenMOSS says it yields within 1.38 seconds of a genuine interruption, and that it can tell the difference using meaning and context, not just volume.</p>
+<p style="line-height:1.8;"><strong>The background model does the work.</strong> When you ask for something that takes time — a search, a database query, a multi-step task — the background model takes it on and works through it asynchronously. The conversation never freezes while it runs.</p>
+<p style="line-height:1.8;"><strong>A coordination layer keeps the two in sync.</strong> The models share memory, context and task status. When the background job finishes, the coordination layer finds a natural moment in the dialogue to bring the result back, rather than barging in mid-sentence.</p>
+<p style="line-height:1.8;">The honest way to think about it: the foreground is the person on the phone with you, and the background is the colleague they have quietly asked to look something up. You keep talking to the first one while the second one works.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The number that matters most</h2>
+<p style="line-height:1.8;">OpenMOSS evaluated MOSS-Live on six benchmark suites covering 36 interaction metrics, comparing it against GPT Realtime 2.1, GPT-Live-1, Doubao SeedDuplex and Qwen Audio 3.0. Most of the scores are a mixed bag — and the team publishes the ones where it loses, too. On Big-Bench Audio it scored 88.40% accuracy against Doubao's 90.50%, and on multi-turn instruction-following it scored 3.35 out of 5 against GPT-Live-1's 3.72.</p>
+<p style="line-height:1.8;">But one number is genuinely striking. On the FDB v1.5 selective-attention test, which measures how often a system answers speech that was never meant for it — someone else in the room talking, a television in the background — MOSS-Live responded only 2% of the time. GPT-Live-1 answered 68% of the time, and Doubao SeedDuplex 75%. That is the difference between a voice assistant you can use in a real room and one that keeps butting into conversations that are not its business. OpenMOSS also reports 1.14-second turn-taking latency on the Candor test — the pause before it takes its turn in a natural exchange.</p>
+<p style="line-height:1.8;">Take these as the developer's own reported figures, not independent verification. The evaluation results are public, which is more than most closed labs offer, but nobody outside the team has published a replication yet.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>MOSS-Live vs Tofu-1 vs the old cascade</h2>
+<p style="line-height:1.8;">MOSS-Live arrived in the middle of a full-duplex wave. Bland's <a href="${DOMAIN}/text-to-speech/blog/bland-tofu-1-explained" style="color:var(--color-primary);">Tofu-1</a>, unveiled on 15 November 2026, chases the same idea for high-stakes phone calls. The two systems make an instructive pair:</p>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Old cascade voice bot</th>
+<th style="padding:10px; color:var(--color-primary-on);">Bland Tofu-1</th>
+<th style="padding:10px; color:var(--color-primary-on);">MOSS-Live</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">How it works</td>
+<td style="padding:10px;">Speech → text → reply → speech</td>
+<td style="padding:10px;">Audio in, audio out, one model</td>
+<td style="padding:10px;">Foreground + background models</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Interruptions</td>
+<td style="padding:10px;">Talks over you, or loses the thread</td>
+<td style="padding:10px;">Listens while speaking</td>
+<td style="padding:10px;">Yields within 1.38 seconds</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">While it works</td>
+<td style="padding:10px;">Goes silent</td>
+<td style="padding:10px;">Keeps talking while it checks</td>
+<td style="padding:10px;">Background model works, conversation continues</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Background noise</td>
+<td style="padding:10px;">Confuses it</td>
+<td style="padding:10px;">Separates speakers and sounds</td>
+<td style="padding:10px;">Ignores speech not meant for it (2% false-response rate)</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Who can try it</td>
+<td style="padding:10px;">Anyone, today</td>
+<td style="padding:10px;">Enterprise research preview only</td>
+<td style="padding:10px;">Public playground + realtime API</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Openness</td>
+<td style="padding:10px;">Mixed</td>
+<td style="padding:10px;">Closed</td>
+<td style="padding:10px;">Docs and evaluation results public</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">The difference that matters for most readers is the last two rows. Tofu-1 is a closed enterprise preview — you request access and wait. MOSS-Live has a public playground you can open in a browser and a documented realtime API, so a developer can build on it this week.</p>
+<p style="line-height:1.8;">The caveat is real, though. Some coverage describes MOSS-Live as fully open-weight, while other coverage notes the public repository currently carries documentation and the published evaluation results rather than model weights. Until that is settled, treat "open" here as meaning open to try and open to inspect — not necessarily open to download and run yourself.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>How to try MOSS-Live</h2>
+<p style="line-height:1.8;">There are three ways in, in order of effort:</p>
+<ol style="margin:0; padding-left:20px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>The playground.</strong> Open the MOSS-Live playground on the MOSS platform website and talk to it in your browser. No setup, and it is the fastest way to feel what full-duplex actually means — try interrupting it mid-sentence and see what happens.</li><li style="margin-bottom:6px;"><strong>The realtime API.</strong> Developers can connect over WebSocket to the realtime endpoint with the model ID <code>moss-live-1.0</code>, sending 16 kHz mono audio and receiving 48 kHz audio back, along with transcripts of both sides. You will need an API key from the MOSS platform, and the key belongs on your server, not in browser code.</li><li style="margin-bottom:6px;"><strong>The repository.</strong> The public GitHub repository under OpenMOSS carries the project documentation and the published evaluation results for the six benchmark suites — useful if you want to see the numbers in full.</li></ol>
+<p style="line-height:1.8;">A practical tip from the API docs: keep sending silent audio frames after you stop speaking, so the model can detect the pause, and keep capturing microphone audio during playback — that is how it hears you interrupt it.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What MOSS-Live is not — yet</h2>
+<p style="line-height:1.8;">A fair scorecard, because launch write-ups always sound better than the product:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>It trails the leaders on raw accuracy.</strong> Big-Bench Audio and multi-turn instruction scores sit behind Doubao and GPT-Live-1. It is better at behaving in a conversation than at knowing things in one.</li><li style="margin-bottom:6px;"><strong>It is a research system, not a finished product.</strong> There is a playground and an API, but no pricing page, no service-level promises, and no clear statement of what the hosted service costs at scale.</li><li style="margin-bottom:6px;"><strong>The openness is partial.</strong> Documentation and evaluation results are public; full model weights are not confirmed public. If you need to self-host, verify what is actually in the repository before planning around it.</li><li style="margin-bottom:6px;"><strong>The benchmarks are self-reported.</strong> Six suites and 36 metrics is a serious evaluation, and publishing the results helps — but these are the developer's own numbers, and independent replication has not appeared yet.</li></ul>
+<p style="line-height:1.8;">None of that makes it uninteresting. It makes it a system to try in the playground and watch, rather than one to rebuild your product on tomorrow.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Why this matters for text-to-speech users</h2>
+<p style="line-height:1.8;">If you only ever need a voice to read text aloud, full-duplex systems are not your tool — a straightforward text-to-speech voice does that job faster and cheaper. MOSS-Live matters because it shows where voice interaction is heading: away from reading scripts aloud and toward conversations where the machine listens as carefully as it speaks. The same selective-attention trick that stops it answering your television is the trick that will eventually make voice agents usable in noisy rooms, group calls and meetings.</p>
+<p style="line-height:1.8;">For now, the practical move is simple: open the playground, interrupt it a few times, and notice how different a conversation feels when the other side is actually listening. Then come back here and turn any text you need read aloud into speech with a free tool — no sign-up, no waiting list.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste your text into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
   }
