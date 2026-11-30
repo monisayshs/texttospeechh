@@ -9,6 +9,7 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/elevenai-explained", title: "ElevenAI Explained: ElevenLabs' Meeting Notes App", category: "Guides", readingTime: "8 min read", cta: "Read the ElevenAI Guide →" },
   { slug: "text-to-speech/blog/bland-tofu-1-explained", title: "Bland Tofu-1: Full-Duplex Speech-to-Speech Explained", category: "Guides", readingTime: "8 min read", cta: "Read the Tofu-1 Guide →" },
   { slug: "text-to-speech/blog/chariot-1-foundation-models-launched", title: "Chariot-1 Launched: India's Homegrown AI for 11 Languages", category: "Guides", readingTime: "8 min read", cta: "Read the Chariot-1 Guide →" },
   { slug: "text-to-speech/blog/mai-realtime-1-explained", title: "MAI Realtime 1 Explained: Microsoft's $0.01 Voice AI", category: "Guides", readingTime: "9 min read", cta: "Read the MAI Realtime 1 Guide →" },
@@ -12747,6 +12748,123 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <section style="margin-bottom:40px;">
 <h2>The bottom line</h2>
 <p style="line-height:1.8;">Tofu-1 is Bland's bet that the next step for voice AI is not a better text-to-speech voice, but a model that never uses text at all: it hears the whole call, listens while it speaks, and works while it talks. The idea is strong and the target — the messy, high-stakes phone call — is real. The proof is not in yet: no public demo, no independent benchmarks, no price. If the preview results hold up on real calls, it will be the model other voice agents are measured against. Until then, it is the most interesting voice launch of November — and one to judge on your own calls, not on the announcement.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/elevenai-explained": {
+    title: `ElevenAI Explained: ElevenLabs' Meeting Notes App`,
+    h1: `ElevenAI Explained: ElevenLabs' Meeting Notes App`,
+    ogImage: "/images/blog/elevenai-explained/elevenai-hero.webp",
+    metaDesc: `ElevenAI is ElevenLabs' new app for meeting notes and dictation in 90+ languages. What it does, how to get early access, and what it costs.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "What is ElevenAI?", "a": "ElevenAI is an experimental workplace app from ElevenLabs, announced on 11 November 2026. It combines meeting notes and dictation: it records meetings and writes summaries with action items and speaker labels, and it turns speech into cleaned-up text in any app in more than 90 languages. It runs on the Scribe v3 speech-to-text model."}, {"q": "Is ElevenAI free?", "a": "Early access is free, and ElevenLabs opened sign-ups on 11 November 2026. There is no published price for what comes after the preview, so the long-term cost is unknown. You register with a work email and wait for an invite — there is no direct download."}, {"q": "How do I get ElevenAI?", "a": "Sign up for early access on the ElevenAI product page with your organisation's email address, then wait for an invite. It is a Mac desktop app in preview, with Google Meet as the main supported meeting app during the beta. There is no Windows version or public release date announced yet."}, {"q": "What languages does ElevenAI support?", "a": "Dictation works in more than 90 languages, according to ElevenLabs, and the underlying Scribe v3 transcription model covers 102 languages. ElevenLabs also says the app understands industry-specific terms, so it should handle professional jargon better than a general dictation tool."}, {"q": "Is ElevenAI better than Otter or Granola?", "a": "It depends on what you need. ElevenAI's edge is dictation into any app in 90+ languages and agent follow-ups through ElevenAgent. Otter, Fireflies and Granola are generally available today on more platforms, with published free tiers. If you need a notetaker now, pick an available one; ElevenAI is worth joining the early-access list if you are on a Mac."}, {"q": "Does ElevenAI record meetings without telling people?", "a": "No. During a Google Meet call it posts a notice in the meeting chat and shows one on video, so participants know recording is happening. Its usage guide also says not to use it for sensitive meetings — health, financial or legal discussions, or meetings with children — unless your agreement with ElevenLabs expressly permits it."}],
+    datePublished: "November 30, 2026",
+    dateModified: "November 30, 2026",
+    content: `<p style="line-height:1.8;">ElevenAI is a new app from ElevenLabs that takes your meeting notes and handles dictation in one place. Announced on 11 November 2026, it records meetings, writes a summary with action items, and lets you dictate clean text into any app in more than 90 languages. It is still in preview — you request early access rather than downloading it.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: ElevenAI in One Box</h2><p style="margin:0; line-height:1.7;">ElevenAI is ElevenLabs' experimental workplace app, launched at its 11/11 Summit in New York on 11 November 2026. It does two jobs: it listens to meetings and turns them into notes with summaries, speaker labels and action items, and it turns your spoken words into cleaned-up text in any application. Both run on Scribe v3, ElevenLabs' newest speech-to-text model. Early access is free, but you need a work email and a Mac — there is no public download or published price yet.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What ElevenAI actually is</h2>
+<img src="/images/blog/elevenai-explained/elevenai-hero.webp" alt="ElevenAI explained - a laptop showing a video meeting with two gold line silhouettes and a sound wave, with a notepad and checkmark below it for the meeting notes" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">ElevenLabs is best known for AI voices — the text-to-speech engine behind half the internet's voiceovers. ElevenAI is its first app aimed at everyday office work instead of developers and creators. The company calls it "an AI teammate for enterprise teams", and that framing matters: this is the employee-facing half of its business. ElevenAgents handles conversations between a company and its customers; ElevenAI is meant for staff getting their own work done.</p>
+<p style="line-height:1.8;">It is not a finished product you can buy. It is an experimental preview, and ElevenLabs is quite open about that. You sign up with a work email, wait for access, and use it on a Mac. If you want a tool you can install today on any computer, this is not it — yet.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What it does: meeting notes</h2>
+<p style="line-height:1.8;">The first half of ElevenAI is a meeting notetaker. It records meetings — on a call or in person — and when the meeting ends, every attendee gets a summary with action items. Speakers are labelled, so you can see who promised what, and it drafts your follow-up for you.</p>
+<p style="line-height:1.8;">Two things stand out. First, it tells people it is listening: during a Google Meet call it posts a notice in the meeting chat and shows one on video, so nobody is recorded without knowing. Second, it remembers across meetings. You can ask it about something from a call last week and get live assistance during a call happening now — it searches your meeting history instead of making you dig through old transcripts.</p>
+<p style="line-height:1.8;">That cross-meeting memory is the feature that separates it from a plain recorder. Most notetakers give you a transcript of one meeting. ElevenAI is trying to turn all your meetings into one searchable record of what was said and decided.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What it does: dictation</h2>
+<p style="line-height:1.8;">The second half is dictation. Speak, and ElevenAI turns your words into cleaned-up text in any app — an email, a document, a chat window. It supports more than 90 languages, and ElevenLabs says it understands industry-specific terms, so it should cope with the jargon of your field rather than just everyday speech.</p>
+<p style="line-height:1.8;">This is the part most people will actually use day to day. Meeting notes are a team habit; dictation is a personal one. If you write a lot of emails or documents, talking instead of typing is the faster half of the app — and it works even when you have no meeting scheduled.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The engine underneath: Scribe v3</h2>
+<p style="line-height:1.8;">Both features run on Scribe v3, the speech-to-text model ElevenLabs released on 10 November 2026, the day before the summit. It covers 102 languages, and ElevenLabs says it produces 27% fewer word errors than Scribe v2 on its own evaluation — a company claim, not an independent finding, but the direction is clear: this is the most accurate transcription model the company has shipped. If you want the model itself in detail, our <a href="${DOMAIN}/text-to-speech/blog/elevenlabs-scribe-v3-explained" style="color:var(--color-primary);">Scribe v3 explainer</a> walks through what changed in it.</p>
+<p style="line-height:1.8;">There is also a medical variant, Scribe v3 Medical, tuned for healthcare terms. That tells you where ElevenLabs thinks the money is: industries where getting every word right matters, and where a transcription mistake costs more than embarrassment.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>How to get ElevenAI</h2>
+<p style="line-height:1.8;">You cannot download it yet. Here is the honest picture:</p>
+<ol style="margin:0; padding-left:20px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>Sign up for early access.</strong> The ElevenAI product page has a sign-up form. You register with your organisation's email address — personal emails are not the intended route, and the terms say the app is for business or professional use.</li><li style="margin-bottom:6px;"><strong>Wait for an invite.</strong> Early access is free, but access is by request. ElevenLabs has not said how long the wait is or how many people are being let in.</li><li style="margin-bottom:6px;"><strong>Use it on a Mac.</strong> Everything published so far describes a Mac desktop app, and your transcript history stays on your Mac. There is no word yet on a Windows version.</li><li style="margin-bottom:6px;"><strong>Google Meet first.</strong> Google Meet is the main supported meeting app during the beta. If your team lives on Zoom or Teams, check what is supported before you plan around it.</li></ol>
+<p style="line-height:1.8;">No price has been published for what comes after early access. That is normal for a preview, but it means you cannot budget for it yet — you can only try it free and see whether it earns a place in your workflow.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>ElevenAI vs the notetakers you already know</h2>
+<img src="/images/blog/elevenai-explained/elevenai-mid.webp" alt="The ElevenAI workflow - a gold microphone with a sound wave, an arrow into a document with a tick for the notes, and an arrow into an envelope for the drafted follow-up" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">ElevenAI is walking into a crowded room. Fireflies, Wispr Flow and Granola all do versions of this job, and they are all available today. Here is how they stack up on what is actually published:</p>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">ElevenAI</th>
+<th style="padding:10px; color:var(--color-primary-on);">Otter.ai</th>
+<th style="padding:10px; color:var(--color-primary-on);">Fireflies</th>
+<th style="padding:10px; color:var(--color-primary-on);">Granola</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Meeting notes + summaries</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Dictation into any app</td>
+<td style="padding:10px;">Yes, 90+ languages</td>
+<td style="padding:10px;">Limited</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">No</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Cross-meeting search</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Agent follow-ups (draft emails, tasks)</td>
+<td style="padding:10px;">Yes, via ElevenAgent</td>
+<td style="padding:10px;">Some</td>
+<td style="padding:10px;">Some</td>
+<td style="padding:10px;">Limited</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Availability now</td>
+<td style="padding:10px;">Preview, Mac only</td>
+<td style="padding:10px;">Generally available</td>
+<td style="padding:10px;">Generally available</td>
+<td style="padding:10px;">Generally available</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Price published</td>
+<td style="padding:10px;">No — free early access</td>
+<td style="padding:10px;">From free tier</td>
+<td style="padding:10px;">From free tier</td>
+<td style="padding:10px;">From free tier</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">The honest read: on paper, ElevenAI's edge is dictation in 90+ languages plus the agent follow-ups, both running on ElevenLabs' own voice models. In practice, the rivals are downloadable today on any platform, and ElevenAI is a Mac-only preview with no price. If you need a notetaker this week, take the available one. If you already live in ElevenLabs' world and you are on a Mac, the early-access list is worth joining. And if you want the wider field compared side by side, our roundup of the <a href="${DOMAIN}/text-to-speech/blog/best-free-speech-to-text-tools" style="color:var(--color-primary);">best free speech-to-text tools</a> covers the free options you can start with today.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What ElevenAI is not — yet</h2>
+<p style="line-height:1.8;">A fair scorecard, because launch coverage always sounds better than the product:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>It is a preview, not a product.</strong> No general release date, no pricing, no platform beyond Mac, and access by request only. You are joining a queue, not buying software.</li><li style="margin-bottom:6px;"><strong>The Scribe v3 accuracy claim is the company's own.</strong> 27% fewer word errors than Scribe v2 comes from ElevenLabs' evaluation. Independent testing has not appeared yet, and real-world accuracy in noisy rooms and accented speech is always worse than a benchmark.</li><li style="margin-bottom:6px;"><strong>Consent is on you, not just the app.</strong> ElevenAI notifies participants and its usage guide says not to use it for meetings involving health information, financial information, privileged legal discussions, meetings with children, or other sensitive meetings unless your agreement expressly permits it. Recording laws vary by place — the notice in the chat does not replace knowing your local rules.</li><li style="margin-bottom:6px;"><strong>Your notes live on your Mac.</strong> That is good for privacy and bad for teams that expect shared, cloud-synced notes. If your team needs one shared record, check how sharing works before you commit.</li></ul>
+<p style="line-height:1.8;">None of that makes it uninteresting. It makes it an app to try free in early access and watch, rather than one to rebuild your team's workflow on tomorrow.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Why this matters for text-to-speech users</h2>
+<p style="line-height:1.8;">ElevenAI is a speech-to-text story, not a text-to-speech one — it turns your voice into writing, not writing into voice. But it points at the same shift: voice is becoming the way work gets done, in both directions. The meeting you talk through becomes notes; the notes you write become speech.</p>
+<p style="line-height:1.8;">And there is a practical link. Once your meeting notes exist as text, you can do something with them — including turning them back into speech. A summary that nobody reads is a dead document; the same summary read aloud in a natural voice is something you can listen to on the way home. That is the loop voice AI is closing: talk, write, listen, repeat.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a meeting summary, a script, a chapter — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
   }
