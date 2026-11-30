@@ -9,6 +9,7 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/roblox-text-to-speech", title: "Roblox Text to Speech: Voices, Chat & Video Guide 2026", category: "Guides", readingTime: "8 min read", cta: "Read the Roblox TTS Guide →" },
   { slug: "text-to-speech/blog/how-to-transcribe-audio-to-text-free", title: "How to Transcribe Audio to Text Free Online (2026)", category: "Guides", readingTime: "8 min read", cta: "Read the Transcription Guide →" },
   { slug: "text-to-speech/blog/ai-voiceover-guide", title: "AI Voiceover: Make Free Voiceovers for Video in 2026", category: "Guides", readingTime: "8 min read", cta: "Read the AI Voiceover Guide →" },
   { slug: "text-to-speech/blog/moss-live-full-duplex-voice-ai-explained", title: "MOSS-Live: The Open Voice AI That Listens and Speaks", category: "Guides", readingTime: "8 min read", cta: "Read the MOSS-Live Guide →" },
@@ -13139,6 +13140,108 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <h2>From transcript to speech</h2>
 <p style="line-height:1.8;">Transcription turns talk into text, but the job often runs the other way too. The interview you transcribed becomes quotes in an article. The meeting becomes notes nobody reads, until you turn the summary into audio and listen to it on the way home. Text and speech are two ends of the same work, and free tools now cover both directions.</p>
 <p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a cleaned-up transcript, meeting notes, a script — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/roblox-text-to-speech": {
+    title: `Roblox Text to Speech: Voices, Chat & Video Guide 2026`,
+    h1: `Roblox Text to Speech: Voices, Chat & Video Guide 2026`,
+    ogImage: "/images/blog/roblox-text-to-speech/roblox-text-to-speech-hero.webp",
+    metaDesc: `Roblox text to speech explained: Roblox has no built-in TTS, so here is voice chat setup (13+), plus free AI voices for your Roblox videos.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "Does Roblox have text to speech?", "a": "No — not for players. Roblox has no setting that reads your chat out loud. Developers do have an official text-to-speech API for voicing characters inside their own games, but that is not something players can switch on. What players usually mean is voice chat, or AI voices added to videos afterwards."}, {"q": "How do I turn on voice chat in Roblox?", "a": "First pass the age check: Settings, then Account Info, then Age Group, and choose Continue with selfie or Continue with ID. Then open Settings, Privacy and content maturity, Communication, and turn on Use microphone to chat with voice. Finally, join a voice-enabled experience and tap the headphone icon."}, {"q": "Can I use a voice changer in Roblox?", "a": "Yes, in two different ways. Inside the game, voice chat uses your real microphone, and a desktop voice changer app can sit between your mic and Roblox on PC. For videos, most creators skip live changers and generate the character voice with a text-to-speech tool, then add it while editing."}, {"q": "Is Roblox voice chat free?", "a": "Yes. Voice chat itself costs nothing and needs no Robux or Premium subscription. What it does need is an account that has passed Roblox's age check as 13 or older, a supported country, and a microphone. Some experiences are voice-enabled and some are not, but joining a voice-enabled one is free."}, {"q": "What age do you need for Roblox voice chat?", "a": "You need to be 13 or older, and Roblox checks it properly: a birthday typed on the account is not enough. You pass an age check with a selfie-based age estimate or a government photo ID. Under-13 accounts cannot use voice chat, and there is no setting that changes that rule."}],
+    datePublished: "November 30, 2026",
+    dateModified: "November 30, 2026",
+    content: `<p style="line-height:1.8;">Roblox does not have text to speech. There is no setting that reads your chat out loud, and no button that turns typed messages into a voice. When players search "roblox text to speech", they almost always mean one of two different things: voice chat, where you talk live into a microphone, or AI voices for Roblox videos, where a generated voice narrates your recording. This guide covers both, starting with the honest answer.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Roblox Text to Speech in One Box</h2><p style="margin:0; line-height:1.7;">Roblox has no built-in text-to-speech feature, so it cannot read chat aloud for you. What you probably want is one of these: Roblox voice chat, live voice for players aged 13+ who have passed an age check, or an AI voice for a Roblox video, made with a text-to-speech tool and added while you edit. Below you will find the voice chat setup steps and the video workflow, plus the age and safety rules that apply to both.</p></div>
+<section style="margin-bottom:40px;">
+<h2>Does Roblox have text to speech?</h2>
+<img src="/images/blog/roblox-text-to-speech/roblox-text-to-speech-hero.webp" alt="Roblox text to speech explained - a gold game controller and headset with a microphone on the left for live voice chat, and a speech bubble turning into a sound wave on the right for AI voices in videos, over simple blocky game-world shapes" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">No. Roblox has never given players a text-to-speech setting. Chat in Roblox is text on screen, and if you want a voice, it has to be a real human voice through voice chat or a generated voice you add yourself outside the game.</p>
+<p style="line-height:1.8;">One honest caveat: Roblox does offer an official Text-to-Speech API for developers, announced at RDC 2025 and now in beta. It lets game creators voice NPC dialogue and narration inside their own experiences, with a small set of preset voices. That is a tool for the people who build games, not a setting you can switch on as a player — your chat still will not be read aloud.</p>
+<p style="line-height:1.8;">That surprises people because the platform is enormous. Roblox averaged 111.8 million daily active users in the second quarter of 2025, up 41% year over year, according to Roblox's Q2 2025 earnings release. With that many players typing that much chat, a built-in read-aloud voice sounds like an obvious feature. It just is not there.</p>
+<p style="line-height:1.8;">So if a video or a website promises a hidden Roblox TTS setting, be careful. There is no secret toggle. What exists is voice chat, and the rest of this guide separates the two so you can get the one you actually want.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Voice chat vs text to speech: what the search really means</h2>
+<p style="line-height:1.8;">These two get mixed up because both involve voices and Roblox. They are not the same thing:</p>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Voice chat</th>
+<th style="padding:10px; color:var(--color-primary-on);">Text to speech</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">What it is</td>
+<td style="padding:10px;">You talk live into a microphone</td>
+<td style="padding:10px;">A tool turns written text into a voice</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Where it happens</td>
+<td style="padding:10px;">Inside Roblox, in supported experiences</td>
+<td style="padding:10px;">Outside Roblox, in a TTS tool or app</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Who hears it</td>
+<td style="padding:10px;">Players near you in the experience</td>
+<td style="padding:10px;">Whoever watches your finished video</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">What you need</td>
+<td style="padding:10px;">Age check (13+), a microphone</td>
+<td style="padding:10px;">A script and any TTS tool</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Cost</td>
+<td style="padding:10px;">Free</td>
+<td style="padding:10px;">Free tools exist, including ours</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">If you want to talk to friends while you play, you want voice chat. If you want a funny voice narrating your gameplay video, a character voice for a roleplay scene, or a voiceover because you do not want to record your own voice, you want text to speech, and you add it after recording. Most "Roblox TTS" searches from creators mean the second one.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>How to turn on Roblox voice chat (13+, age verification, mobile and PC)</h2>
+<p style="line-height:1.8;">Voice chat is free, but it is gated. You need to be 13 or older and pass Roblox's age check. That is a safety rule, and there is no workaround for it: if the age check places your account under 13, voice chat stays off, full stop.</p>
+<p style="line-height:1.8;"><strong>Step 1: Pass the age check.</strong></p>
+<ol style="margin:0 0 16px; padding-left:20px; line-height:1.8;"><li style="margin-bottom:6px;">Open <strong>Settings</strong>. On a computer, click the gear icon at the top right. On mobile, tap <strong>More</strong>, then <strong>Settings</strong>.</li><li style="margin-bottom:6px;">Go to <strong>Account Info</strong> and find <strong>Age Group</strong>.</li><li style="margin-bottom:6px;">Choose <strong>Continue with selfie</strong> for facial age estimation, or <strong>Continue with ID</strong> to verify with a government photo ID. Follow the prompts; the selfie route takes a short video and estimates your age from it.</li></ol>
+<p style="line-height:1.8;">Two honest notes here. Typing a birthday on your account is not the same as passing the age check; Roblox goes by the check, not the typed date. And phone verification no longer unlocks voice chat on its own. Older guides still say it does, but Roblox has changed the rule.</p>
+<p style="line-height:1.8;"><strong>Step 2: Turn voice chat on.</strong></p>
+<ol style="margin:0 0 16px; padding-left:20px; line-height:1.8;"><li style="margin-bottom:6px;">Go back to <strong>Settings</strong>.</li><li style="margin-bottom:6px;">Open <strong>Privacy and content maturity</strong>.</li><li style="margin-bottom:6px;">Select <strong>Communication</strong>, then <strong>Voice Chat</strong>.</li><li style="margin-bottom:6px;">Turn on <strong>Use microphone to chat with voice</strong>, and confirm <strong>Enable</strong> in the pop-up.</li></ol>
+<p style="line-height:1.8;"><strong>Step 3: Use it in a game.</strong></p>
+<p style="line-height:1.8;">Voice only works in experiences whose developers have turned it on, so it will not appear in every game. Join a voice-enabled experience, tap the <strong>headphone icon</strong> to connect, and use the <strong>microphone icon</strong> at the top left of the screen to mute or unmute. If Roblox asks your device for microphone permission, allow it, or nobody will hear you.</p>
+<p style="line-height:1.8;">If the Voice Chat option is missing from your settings entirely, the age check is almost always the reason. Finish that first, then look again.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Using AI voices for Roblox videos (script → voice → edit)</h2>
+<img src="/images/blog/roblox-text-to-speech/roblox-text-to-speech-mid.webp" alt="The Roblox video voice workflow in three panels - a game screen with a play button for recording gameplay, a document for writing the script, and a speaker with a sound wave for generating the voice" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">This is the workflow most Roblox creators actually mean by "text to speech", and it needs nothing from Roblox itself. You record your gameplay first, then give it a voice.</p>
+<ol style="margin:0 0 16px; padding-left:20px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>Record your gameplay.</strong> Play and record as normal, with game audio on or off depending on your style. The voice gets added later, so do not worry about talking while you record.</li><li style="margin-bottom:6px;"><strong>Write a short script.</strong> Write the lines the voice will say, one idea per line. Short lines sound far more natural than long paragraphs, and they are easier to time against your footage.</li><li style="margin-bottom:6px;"><strong>Generate the voice.</strong> Paste each line into a text-to-speech tool, pick a voice that fits the character, and download the audio as an MP3. Our <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> does this in the browser: 30 voices in 15 languages, no sign-up, MP3 download included.</li><li style="margin-bottom:6px;"><strong>Edit it in.</strong> Drop the MP3 clips onto your video's timeline where each line belongs, trim the gaps, and lower the game audio slightly under the voice. Export as usual.</li></ol>
+<p style="line-height:1.8;">This setup is why so many Roblox videos sound the way they do. The creator never recorded their own voice at all. A generated voice also keeps your real voice private, which matters if you are young or just not comfortable on a microphone yet.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>TTS voices for Roblox roleplay and streams</h2>
+<p style="line-height:1.8;">Roleplayers have a slightly different problem: the voice has to match a character, and it has to keep up with a scene. A few setups that work:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>Pre-made lines for roleplay videos.</strong> If you roleplay the same character often, generate their catchphrases and common lines once, save the MP3s, and reuse them across videos. The character sounds identical every time, which viewers notice.</li><li style="margin-bottom:6px;"><strong>A different voice per character.</strong> Record one character with your own voice and generate the others, or generate all of them in different voices. It reads clearly on screen and saves you doing accents.</li><li style="margin-bottom:6px;"><strong>Live voice changing on PC.</strong> For live streams, a voice changer app sits between your microphone and the game or stream, changing your voice as you speak. It only works live on a computer setup, and quality varies a lot between apps. Our guide to the <a href="${DOMAIN}/text-to-speech/blog/best-voice-changers-for-discord" style="color:var(--color-primary);">best voice changers for Discord</a> covers the main options, and most of them work the same way with Roblox on PC. If you stream on Discord too, our <a href="${DOMAIN}/text-to-speech/blog/discord-text-to-speech-guide" style="color:var(--color-primary);">Discord text-to-speech guide</a> shows the chat-side setup.</li></ul>
+<p style="line-height:1.8;">One caution: a voice changer does not get you around the age check. In-game voice chat still needs an age-checked 13+ account, changer or not.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Safety: age rules, moderation, and what Roblox records</h2>
+<p style="line-height:1.8;">Voice features on a platform full of young players come with rules worth knowing before you switch anything on:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>The 13+ rule is real.</strong> Voice chat, including voice chat with friends, is closed to under-13 accounts. It is based on the age check, not on what birthday is typed into the account, and accounts aged 13 to 15 can have voice restricted by a linked parent account.</li><li style="margin-bottom:6px;"><strong>Roblox can record voice chat.</strong> Roblox says it may record voice audio for safety and moderation. Treat voice chat like a moderated public space, because that is what it is: behave the way you would in front of a moderator, and expect rule-breaking to have consequences, up to losing voice access.</li><li style="margin-bottom:6px;"><strong>Age groups limit who you talk to.</strong> Your age check places you in an age group, and by default you chat with your own group and the ones next to it. That is deliberate, and it is part of how Roblox keeps younger players separated from adults.</li><li style="margin-bottom:6px;"><strong>The hours are huge, the rules still apply.</strong> Players spent 27.4 billion hours on Roblox in Q2 2025, up 58% year over year (Roblox Q2 2025 earnings release). A platform that busy is actively moderated, not loosely watched.</li></ul>
+<p style="line-height:1.8;">For parents: the controls sit in the same place as the setup. The age check result, the Communication settings, and the linked parent account are where voice access is decided.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Why this matters for text-to-speech users</h2>
+<p style="line-height:1.8;">Roblox is a neat snapshot of where voices online are heading. Inside the game, voice means real people talking live, tightly age-checked and moderated. Outside the game, in the videos players make about it, voice increasingly means generated speech: scripted, editable, and private. Knowing which one a searcher wants is the whole trick, and now you have both.</p>
+<p style="line-height:1.8;">If yours is the video kind, the practical move is simple: write your lines, generate them in a voice that fits your character, and edit them in. Your viewers get a clear, consistent voice, and you never have to record yourself.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste your script into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
   }
