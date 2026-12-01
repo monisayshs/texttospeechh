@@ -9,6 +9,7 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/tencent-chatterfly-explained", title: "Tencent Chatterfly Explained: Talk, It Writes", category: "Guides", readingTime: "8 min read", cta: "Read the Chatterfly Guide \u2192" },
   { slug: "text-to-speech/blog/is-there-a-truly-free-text-to-speech", title: "Is There a Truly Free Text to Speech? (No Sign-Up)", category: "Guides", readingTime: "8 min read", cta: "Read the Truly Free TTS Guide →" },
   { slug: "text-to-speech/blog/roblox-text-to-speech", title: "Roblox Text to Speech: Voices, Chat & Video Guide 2026", category: "Guides", readingTime: "8 min read", cta: "Read the Roblox TTS Guide →" },
   { slug: "text-to-speech/blog/how-to-transcribe-audio-to-text-free", title: "How to Transcribe Audio to Text Free Online (2026)", category: "Guides", readingTime: "8 min read", cta: "Read the Transcription Guide →" },
@@ -13353,6 +13354,139 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <p style="line-height:1.8;"><strong>Try it free:</strong> paste your text into the <a href="${DOMAIN}/text-to-speech/free-text-to-speech" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/tencent-chatterfly-explained": {
+    title: `Tencent Chatterfly Explained: Talk, It Writes`,
+    h1: `Tencent Chatterfly Explained: Talk, It Writes`,
+    ogImage: "/images/blog/tencent-chatterfly-explained/chatterfly-hero.webp",
+    metaDesc: `Tencent's Chatterfly turns rambling speech into finished text. Its six Skills, platforms, price, and how to try voice-to-text free today.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "What is Tencent Chatterfly?", "a": "Chatterfly is Tencent's AI-native voice assistant, officially launched on 30 November 2026 for Windows, macOS and Android. You hold the Fn key and talk, and it turns loose speech into finished text shaped for the task \u2014 meeting notes, work reports, emails or coding prompts \u2014 using six built-in Skills, with a voice command mode on a double Fn press."}, {"q": "Is Chatterfly free?", "a": "Yes, for now. It is free during the beta, and Tencent has not published any pricing for what comes after the beta ends. Downloads are from the official site, chatterfly.tencent.com. There is no subscription to buy yet, so the only cost of trying it is the time to set it up."}, {"q": "What are Chatterfly's six Skills?", "a": "The six Skills are meeting notes, work reports, project updates, marketing copy, email polish and VibeCoding prompt optimisation. Each has its own toggle, so you can switch on only the ones you use. They tell Chatterfly how to shape your spoken words for a particular job instead of giving you a raw transcript."}, {"q": "How is Chatterfly different from normal dictation?", "a": "Normal dictation writes down exactly what you said, filler words and false starts included. Chatterfly rewrites your speech for the app and the task before the text lands, removing fillers, reordering sentences and fixing terms. It also takes voice commands, recognises only your enrolled voice, and remembers your personal vocabulary."}, {"q": "Which platforms does Chatterfly support?", "a": "Windows and macOS since the desktop beta opened on 18 September 2026, Android since 22 November 2026, and the official launch was 30 November 2026. The iOS version was still rolling out on launch day, and a HarmonyOS version is marked as coming soon. Check the official site for the current state of each platform."}, {"q": "Is Chatterfly available in English?", "a": "The dictation and Skills work with spoken input, and translation mode turns spoken Chinese into English, but the product is Chinese-first: its site and screens are in Chinese. English-speaking users can try the dictation and Skills, but should expect a Chinese-language interface and a translation story aimed at Chinese speakers first."}],
+    datePublished: "December 1, 2026",
+    dateModified: "December 1, 2026",
+    content: `<p style="line-height:1.8;">Chatterfly is Tencent's new AI voice assistant that turns loosely spoken thoughts into finished, send-ready text. Launched on 30 November 2026, it listens while you talk, removes the filler words, puts your sentences in order, and shapes the result for the job at hand \u2014 a meeting note, a work report, an email \u2014 before anything reaches the page.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Chatterfly in One Box</h2><p style="margin:0; line-height:1.7;">Chatterfly is Tencent's AI-native voice assistant, launched 30 November 2026 for Windows, macOS and Android. You hold the Fn key and talk; it transcribes your speech, then rewrites it for the app you are in and the task you picked \u2014 meeting notes, work reports, project updates, marketing copy, email polish or coding prompts \u2014 using six built-in "Skills". A double press of Fn opens a voice command mode for searching the web, translating, summarising and editing by voice. It is free during the beta, with no pricing published yet.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What Chatterfly actually is</h2>
+<img src="/images/blog/tencent-chatterfly-explained/chatterfly-hero.webp" alt="Tencent Chatterfly explained - a gold microphone with sound waves above a laptop and a phone, with a finished document and checkmark below" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Most dictation tools do one dumb job: they write down exactly what you said, ums and false starts included, and leave the cleaning to you. Chatterfly's bet is that the cleaning is the product. Tencent calls it an AI-native voice assistant, and its launch slogan says the idea in one line: "If you can speak, never lift a finger."</p>
+<p style="line-height:1.8;">You do not think a sentence through before you speak it. You mumble your way through a half-formed idea, correct yourself mid-sentence, add a detail you forgot \u2014 and what lands in the document is a finished piece you could send. The transcript is rewritten before it reaches the page, not after. That is the difference from ordinary dictation, and it is the whole pitch.</p>
+<p style="line-height:1.8;">It is also a sign of where voice tools are heading. ElevenLabs' ElevenAI does the same kind of thinking for meeting notes, and Microsoft's MAI Realtime 1 turns speech into action in real time. The direction is consistent: voice stops being a keyboard replacement and starts being the work itself.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>How it works: hold Fn, talk, get finished text</h2>
+<img src="/images/blog/tencent-chatterfly-explained/chatterfly-mid.webp" alt="The Chatterfly workflow in three panels - a finger pressing a key with a sound wave, a document with its lines being reordered, and a checkmark badge for the finished text" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">The core interaction is deliberately small. You hold the Fn key and talk, in whatever app you happen to be in. Chatterfly transcribes, then restructures the text for the current app and the intent it reads \u2014 filler words out, sentences reordered, points arranged \u2014 and only then puts text on screen.</p>
+<p style="line-height:1.8;">Three details matter here. First, it works from the full recording, not word by word, so a correction you make at the end of a sentence can fix the beginning of it. Second, it normalises the fiddly bits by context: spoken web addresses, symbols and codes become proper text, so saying an email address out loud lands as the address, not as a sentence about it. Third, it is built to hold up in real rooms \u2014 Tencent says it keeps recognising reliably when you speak softly, when there is noise around you, or when the connection is weak.</p>
+<p style="line-height:1.8;">That last claim is the vendor's, not an independent test, and it is the one to be most sceptical about. Every voice product claims it works in noise. The honest check is to try it in your actual room, with your actual accent, before you trust it with anything important.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The six Skills</h2>
+<p style="line-height:1.8;">Chatterfly ships with six scenario Skills, each with its own toggle. They are the closest thing it has to a feature list:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>Meeting notes</strong> \u2014 turns a spoken recap into structured notes.</li><li style="margin-bottom:6px;"><strong>Work reports</strong> \u2014 shapes rambling updates into a report format.</li><li style="margin-bottom:6px;"><strong>Project updates</strong> \u2014 status in plain, organised language.</li><li style="margin-bottom:6px;"><strong>Marketing copy</strong> \u2014 punchier wording for promotional text.</li><li style="margin-bottom:6px;"><strong>Email polish</strong> \u2014 tidies a dictated draft into a sendable email.</li><li style="margin-bottom:6px;"><strong>VibeCoding prompt optimisation</strong> \u2014 cleans up prompts for AI coding tools.</li></ul>
+<p style="line-height:1.8;">The Skill matters because the same spoken words should land differently in a status report and in a marketing line. A generic transcript cannot know which one you want; a Skill is how you tell it. If you only ever use one of these, you can leave the rest switched off.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Voice commands: press Fn twice</h2>
+<p style="line-height:1.8;">A double press of Fn opens a second mode: voice commands. Instead of dictating text, you tell Chatterfly to do something \u2014 search for recent news and summarise it, translate a selected passage, generate a piece of text, or keep following up on the previous turn. It retrieves an answer and returns it structured, without you switching apps.</p>
+<p style="line-height:1.8;">This is where Chatterfly stops being a dictation tool and starts being an assistant. The dictation half writes for you; the command half acts for you. Both run on Tencent's Hunyuan multimodal model, with the speech recognition built on the company's Tianlai voice technology.</p>
+<p style="line-height:1.8;">One honest limit: the translation story is Chinese-first. Translation mode turns spoken Chinese into English, and the product's own site and screens are in Chinese. If your working language is English, the dictation and Skills are the parts to judge it on \u2014 the translation angle is aimed at Chinese-speaking users first.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Voiceprint and your own words</h2>
+<p style="line-height:1.8;">Two features target the conditions where dictation usually falls apart. Voiceprint enhancement records your voice once and then recognises only that voice, so a colleague talking nearby does not leak into your transcript. A personal dictionary remembers project codenames, colleague names and places you have corrected, with CSV import \u2014 and you can import a Sogou Pinyin personal dictionary from the past year.</p>
+<p style="line-height:1.8;">That is a practical touch, not a gimmick. Dictation fails most often on exactly the words that matter to you: names, product codes, internal jargon. A tool that learns those once and stops asking is worth more than a slightly more accurate model that forgets them every session.</p>
+<p style="line-height:1.8;">Tencent also says transcripts and recordings stay on the local machine rather than going to the cloud. That is the company's word, and it is a strong claim if it holds \u2014 voice data is about as personal as data gets. Until an independent check confirms it, treat it as a stated policy, not a verified fact.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Platforms, availability and price</h2>
+<p style="line-height:1.8;">The rollout has been staged. A desktop beta opened on 18 September 2026 for Windows and macOS, Android followed on 22 November, and the official launch was 30 November 2026. The iOS version was still reading as coming soon on launch day in the most careful review, though some launch reports list it as available \u2014 expect TestFlight or a staged rollout rather than a finished App Store listing. A HarmonyOS version is marked coming soon.</p>
+<p style="line-height:1.8;">It is free during the beta, and Tencent has not published pricing for what comes after. That is normal for a launch like this, but it means you cannot budget for it yet \u2014 you can only try it free and see whether it earns a place in your workflow. Downloads are from the official site, chatterfly.tencent.com.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Chatterfly vs plain dictation</h2>
+<p style="line-height:1.8;">Chatterfly is walking into a room full of tools that already turn speech into text. Here is how it stacks up on what is actually published:</p>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Chatterfly</th>
+<th style="padding:10px; color:var(--color-primary-on);">Windows Voice Typing</th>
+<th style="padding:10px; color:var(--color-primary-on);">Apple Dictation</th>
+<th style="padding:10px; color:var(--color-primary-on);">Wispr Flow</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Rewrites speech for the task</td>
+<td style="padding:10px;">Yes, six Skills</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">Yes, some</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Voice commands (search, edit, translate)</td>
+<td style="padding:10px;">Yes, double Fn</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">Limited</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Voiceprint \u2014 only your voice</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">No</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Personal dictionary</td>
+<td style="padding:10px;">Yes, CSV import</td>
+<td style="padding:10px;">Limited</td>
+<td style="padding:10px;">Limited</td>
+<td style="padding:10px;">Yes</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Works in any app</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Availability now</td>
+<td style="padding:10px;">Beta, free</td>
+<td style="padding:10px;">Built in</td>
+<td style="padding:10px;">Built in</td>
+<td style="padding:10px;">Generally available</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Price published</td>
+<td style="padding:10px;">No \u2014 free in beta</td>
+<td style="padding:10px;">Free with OS</td>
+<td style="padding:10px;">Free with OS</td>
+<td style="padding:10px;">From free tier</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">The honest read: on paper, Chatterfly's edge is the rewrite \u2014 the text that lands is already shaped for the job \u2014 plus the voiceprint filtering and the command mode. In practice, the built-in tools on your computer are free forever and already installed, and Wispr Flow is available today with a published free tier. If you dictate every day and you are tired of cleaning transcripts, Chatterfly is worth trying free in the beta. If you dictate once a week, the tool you already have is fine.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What Chatterfly is not \u2014 yet</h2>
+<p style="line-height:1.8;">A fair scorecard, because launch coverage always sounds better than the product:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>It is a beta, not a finished product.</strong> No pricing, a staged platform rollout, and an iOS version that was still pending on launch day. You are trying a preview, not buying software.</li><li style="margin-bottom:6px;"><strong>It is Chinese-first.</strong> The site and screens are in Chinese, and the translation mode is aimed at Chinese-to-English. English-speaking users should judge it on dictation and Skills, not on the translation story.</li><li style="margin-bottom:6px;"><strong>The accuracy claims are the company's own.</strong> Reliable recognition in noise, soft speech and weak connections comes from Tencent's launch material. Independent testing has not appeared yet, and real-world accuracy in noisy rooms and accented speech is always worse than a launch demo.</li><li style="margin-bottom:6px;"><strong>The local-storage claim needs verifying.</strong> "Transcripts stay on your machine" is a stated policy, not an independently checked fact. If you dictate anything sensitive, check the privacy terms yourself before you rely on it.</li></ul>
+<p style="line-height:1.8;">None of that makes it uninteresting. It makes it a free beta to try and watch, rather than a tool to rebuild your writing workflow on tomorrow.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Why this matters for text-to-speech users</h2>
+<p style="line-height:1.8;">Chatterfly is a speech-to-text story, not a text-to-speech one \u2014 it turns your voice into writing, not writing into voice. But it points at the same shift: voice is becoming the way work gets done, in both directions. The meeting you talk through becomes notes; the notes you write become speech.</p>
+<p style="line-height:1.8;">There is a number behind that shift. According to Analysys, in its "Annual Research on China's Mobile Third-Party Input Method Market 2026", voice input is now the most frequently used input method for 64% of users in China \u2014 nearly level with pinyin typing at 69%. Voice is not a niche input any more; it is how most people in the world's largest phone market already write.</p>
+<p style="line-height:1.8;">And there is a practical link. Once your spoken notes exist as text, you can do something with them \u2014 including turning them back into speech. A summary that nobody reads is a dead document; the same summary read aloud in a natural voice is something you can listen to on the way home. That is the loop voice AI is closing: talk, write, listen, repeat.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text \u2014 a meeting summary, a script, a chapter \u2014 into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages \u2014 no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish \u2014 I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed \u2014 tell me and I'll fix the guide.</em></p>`
   }
 };
 module.exports = {
