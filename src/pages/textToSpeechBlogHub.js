@@ -884,7 +884,7 @@ const BLOG_ARTICLES_MAP = {
 
   // ARTICLE 2: How Text-to-Speech Works
   "text-to-speech/blog/how-text-to-speech-works": {
-    title: `How Text-to-Speech Works: Neural Guide | ${BRAND_NAME}`,
+    title: `How Text-to-Speech Works: Neural Guide`,
     h1: `How Text-to-Speech Works: Neural Architecture Deep Dive`,
     ogImage: "/images/blog/how-text-to-speech-works/how-text-to-speech-works-hero.webp",
     metaDesc: `Learn how modern neural Text-to-Speech engines work. Deep dive into G2P phonemizers, mel-spectrogram acoustic models, and neural vocoders like HiFi-GAN.`,
@@ -3407,7 +3407,7 @@ const BLOG_ARTICLES_MAP = {
 
 
   "text-to-speech/blog/free-text-to-speech-pdf-to-audio": {
-    title: `Free Text to Speech: Convert PDF to Audio | ${BRAND_NAME}`,
+    title: `Free Text to Speech: Convert PDF to Audio`,
     h1: `Free Text to Speech: Convert PDF to Audio`,
     ogImage: "/images/blog/free-text-to-speech-pdf-to-audio/pdf-to-audio-hero.webp",
     metaDesc: `Convert any PDF to audio free: upload your document, pick a voice, download MP3. Compare free PDF-to-speech limits of TTSMaker, NaturalReader and more.`,
