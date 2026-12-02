@@ -9,6 +9,7 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/seed-tts-3-explained", title: "Seed TTS 3.0 Explained: 82 Tags, 1,000 Voices", category: "Guides", readingTime: "8 min read", cta: "Read the Seed TTS 3.0 Guide →" },
   { slug: "text-to-speech/blog/tencent-chatterfly-explained", title: "Tencent Chatterfly Explained: Talk, It Writes", category: "Guides", readingTime: "8 min read", cta: "Read the Chatterfly Guide \u2192" },
   { slug: "text-to-speech/blog/is-there-a-truly-free-text-to-speech", title: "Is There a Truly Free Text to Speech? (No Sign-Up)", category: "Guides", readingTime: "8 min read", cta: "Read the Truly Free TTS Guide →" },
   { slug: "text-to-speech/blog/roblox-text-to-speech", title: "Roblox Text to Speech: Voices, Chat & Video Guide 2026", category: "Guides", readingTime: "8 min read", cta: "Read the Roblox TTS Guide →" },
@@ -13487,6 +13488,119 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <p style="line-height:1.8;"><strong>Try it free:</strong> paste any text \u2014 a meeting summary, a script, a chapter \u2014 into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages \u2014 no account, no card, MP3 download included.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish \u2014 I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed \u2014 tell me and I'll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/seed-tts-3-explained": {
+    title: `Seed TTS 3.0 Explained: 82 Tags, 1,000 Voices`,
+    h1: `Seed TTS 3.0 Explained: 82 Tags, 1,000 Voices`,
+    ogImage: "/images/blog/seed-tts-3-explained/seed-tts-hero.webp",
+    metaDesc: `ByteDance's Seed TTS 3.0 turns text into acted speech with 82 emotion tags, 1,000+ voices and 100+ languages. Price, platforms, and how to try it free.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "What is Seed TTS 3.0?", "a": "Seed TTS 3.0 is ByteDance's expressive text-to-speech model, launched on 1 December 2026 through Volcano Engine. It turns written text into spoken audio and lets you direct the performance with 82 inline tags \u2014 emotions, delivery cues and non-speech sounds \u2014 across 100+ languages and more than 1,000 preset voices."}, {"q": "How do Seed TTS 3.0 tags work?", "a": "You write tags in square brackets inside your script, always spelled in English. Emotion tags like [happy] and delivery tags like [whispering] go before the words they shape; vocal tags like [laughs] or [sighs] go where the sound should occur. The model then performs that line with the feeling, pace or sound you asked for."}, {"q": "How much does Seed TTS 3.0 cost?", "a": "BytePlus lists Seed TTS 3.0 at $20 per million characters, and fal.ai charges $0.02 per 1,000 characters. Every character counts toward billing, including the tags themselves, so a heavily directed script costs slightly more than a plain read of the same words. There is no free API tier announced yet."}, {"q": "Where can I try Seed TTS 3.0?", "a": "It is live in ByteDance's own apps \u2014 Dreamina, CapCut (Jianying), LibTV and TapNow \u2014 and through the Volcano Engine and BytePlus APIs, plus fal.ai under bytedance/seed-tts/v3. Independent platforms such as OpenArt and Segmind also serve it, so the free way to hear it is inside Dreamina or CapCut."}, {"q": "How many voices and languages does Seed TTS 3.0 have?", "a": "Volcano Engine lists 1,000+ official voices, 100+ languages and 17 Chinese dialects, though API catalogues show around 495 to 600 preset voices depending on the platform. Every preset voice can speak every supported language, and a voice cloned from one recording can speak any of them too."}, {"q": "Is Seed TTS 3.0 better than ElevenLabs?", "a": "It depends on the job. Seed TTS 3.0 wins on price \u2014 $20 against $80 per million characters \u2014 and on its fixed set of 82 documented tags for directed acting. Language coverage is close: 100+ against 90+. ElevenLabs v4 still leads on voice maturity, studio tools and long-form narration polish."}],
+    datePublished: "December 2, 2026",
+    dateModified: "December 2, 2026",
+    content: `<p style="line-height:1.8;">Seed TTS 3.0 is ByteDance's new text-to-speech model, launched 1 December 2026, that reads your script the way a voice actor would. You write the emotion, pace and sound cues straight into the text — [happy], [whispering], [laughs] — and the voice follows them, across 100+ languages and more than 1,000 preset voices. It costs $20 per million characters through BytePlus, and you can try it inside Dreamina and CapCut.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Seed TTS 3.0 in One Box</h2><p style="margin:0; line-height:1.7;">Seed TTS 3.0 is ByteDance's expressive text-to-speech model, released 1 December 2026 through Volcano Engine. Instead of picking a mood from a menu, you direct the performance with 82 inline tags written in square brackets inside your script: 31 emotion tags, 23 delivery tags and 28 vocal tags for laughs, sighs and gasps. It ships 1,000+ official voices, speaks 100+ languages plus 17 Chinese dialects, and every voice can speak every language. API access costs $20 per million characters via BytePlus, or $0.02 per 1,000 characters on fal.ai.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What Seed TTS 3.0 actually is</h2>
+<img src="/images/blog/seed-tts-3-explained/seed-tts-hero.webp" alt="Seed TTS 3.0 explained - a document with gold bracket marks and a sound wave flowing into a microphone" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Most text-to-speech tools give you two controls: pick a voice, pick a speed. The acting is fixed — the voice reads every line the same way, and if a sentence needs to sound worried, you are out of luck. Seed TTS 3.0 moves the direction into the script itself. You write the performance as part of the text, and the model performs it.</p>
+<p style="line-height:1.8;">That is the whole idea, and it is a real shift. A podcast intro, a game character, an audiobook chapter and a dubbing line all need different deliveries, and until now getting that from AI speech meant either accepting a flat read or paying a voice actor. Seed TTS 3.0 tries to close that gap with tags: small bracketed instructions that tell the voice how to say the words that follow.</p>
+<p style="line-height:1.8;">ByteDance is not new to this. Its Doubao speech models already power the voice features in CapCut and Dreamina, and Seed TTS is the model family behind them. Version 3.0 is the first one built around performance direction as its headline feature — and it arrives at a moment when every voice company is racing the same direction: ElevenLabs with its v4 model, OpenAI's voice work, and a wave of open models.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The 82 tags: how directing works</h2>
+<img src="/images/blog/seed-tts-3-explained/seed-tts-mid.webp" alt="The Seed TTS 3.0 workflow in three panels - a document with a bracket mark, a slider shaping a sound wave, and a speaker playing acted speech" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">The tags fall into three groups, and the split is worth knowing because each group does a different job:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>31 emotion tags</strong> — colour the feeling of the words after them: [happy], [sad], [curious], [nervous], [sarcastic], [reassuring]. Put [sarcastic] in front of a line and you can hear the eye-roll.</li><li style="margin-bottom:6px;"><strong>23 delivery tags</strong> — set pitch, pace and volume: [whispering], [shouting], [very slow], [very fast], [trembling], [quiet], [stammering], [hurried]. These do the work that used to need numeric sliders.</li><li style="margin-bottom:6px;"><strong>28 vocal tags</strong> — drop a single non-speech sound exactly where it stands: [laughs], [gasps], [sighs], [clears throat], [yawns], [chuckles]. The sound lands at that exact spot in the audio.</li></ul>
+<p style="line-height:1.8;">Placement is the skill. Emotion and delivery tags go before the words they direct; vocal tags go where the sound should happen. Tag names are always spelled in English, even inside non-English text, and they must match the documented spelling exactly. Segmind's own walkthrough shows what one directed line looks like: "[whispering] Shh — hide, he's almost here. [gasps] [excited] Surprise! Happy 10th birthday, Theo! [laughs] [curious] Wait... are you crying? [reassuring] Oh, happy tears. Come here, buddy." — one voice, a hush, a gasp, an excited shout, a laugh and a gentle reassurance in a single take.</p>
+<p style="line-height:1.8;">The honest caveat is that tags are a direction system, not a guarantee. A tag tells the model what you want; how well it lands depends on the voice, the language and the line. The way to learn it is the same as with any direction tool: write one tag, generate, listen, move the tag, generate again. A five-minute test with two or three tags tells you more than any launch announcement.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Voices and languages</h2>
+<p style="line-height:1.8;">The headline numbers are big: 1,000+ official voices in Volcano Engine's offering, 100+ languages, and 17 Chinese dialects. The number you will actually see depends on where you use it — API catalogues list around 495 to 600 preset voices by platform — but the important part is not the count. It is that every preset voice speaks every supported language, so one voice can carry a whole production across English, Spanish, Japanese, Chinese and more, and a voice cloned from a single recording can speak any of them too.</p>
+<p style="line-height:1.8;">That matters for dubbing and localisation more than for a single-language voiceover. Keep the same character's voice, switch the language mid-paragraph, and the audience hears the same person. It is also why the model suits character dialogue for games and animation: one script can carry a whole cast of moods without swapping voices for every line.</p>
+<p style="line-height:1.8;">For everyday use, the practical list is shorter than the headline. Audiobook and e-learning narration, podcast intros, character lines, dubbing, and voice assistants are the jobs the model is built for. If you only need a clean, flat read of a document, the tags are overkill — a simple free tool does that faster.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Price and where to try it</h2>
+<p style="line-height:1.8;">Seed TTS 3.0 is live now in ByteDance's own products: Dreamina (Jimeng), Jianying — the app the rest of the world knows as CapCut — plus LibTV and TapNow. For developers, API access is open through Volcano Engine and BytePlus, and through fal.ai under the model id bytedance/seed-tts/v3. Independent platforms such as OpenArt and Segmind also serve it.</p>
+<p style="line-height:1.8;">Pricing is where it gets interesting. BytePlus lists Seed TTS 3.0 at $20 per million characters, against $80 per million for ElevenLabs v4 on Artificial Analysis' price list — a quarter of the price of the best-known expressive model. On fal.ai the same text costs $0.02 per 1,000 characters, and every character in the tags counts toward billing, so a heavily directed script costs a little more than a plain one. One honest wrinkle: on fal.ai, direction leans more on a plain-language voice instruction than on the bracket tags themselves — the fullest tag-by-tag control is on ByteDance's own platforms.</p>
+<p style="line-height:1.8;">That price gap is the real story for small creators. A 10,000-word audiobook chapter is roughly 60,000 characters: about $1.20 on Seed TTS 3.0's BytePlus price, against about $4.80 on ElevenLabs v4's listed price. For a hobbyist or a small channel, that difference decides whether a project happens at all. The catch is that price is not quality — ElevenLabs' voices are the benchmark for a reason, and a cheaper model that sounds worse is not a bargain. The only honest test is to generate the same paragraph on both and listen.</p>
+<p style="line-height:1.8;">There is no free tier announced for the API itself, but the consumer apps are the free way in: Dreamina and CapCut both carry the model, so you can hear what the tags do before spending anything.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Seed TTS 3.0 vs ElevenLabs v4</h2>
+<p style="line-height:1.8;">The comparison people will actually make is against ElevenLabs v4, the current expressive-voice benchmark. Here is how they stack up on what is published:</p>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Seed TTS 3.0</th>
+<th style="padding:10px; color:var(--color-primary-on);">ElevenLabs v4</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Inline emotion/delivery tags</td>
+<td style="padding:10px;">Yes, 82 tags in the text</td>
+<td style="padding:10px;">Yes — inline audio tags (stackable), plus plain-language direction</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Non-speech sounds (laughs, sighs)</td>
+<td style="padding:10px;">Yes, 28 vocal tags</td>
+<td style="padding:10px;">Yes, via tags</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Preset voices</td>
+<td style="padding:10px;">1,000+ official voices</td>
+<td style="padding:10px;">Thousands, plus voice library</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Languages</td>
+<td style="padding:10px;">100+, 17 Chinese dialects</td>
+<td style="padding:10px;">90+ languages</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Voice cloning</td>
+<td style="padding:10px;">Yes, speaks any language</td>
+<td style="padding:10px;">Yes</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">API price</td>
+<td style="padding:10px;">$20 per million chars</td>
+<td style="padding:10px;">$80 per million chars</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Try it free</td>
+<td style="padding:10px;">In Dreamina / CapCut</td>
+<td style="padding:10px;">Free tier on elevenlabs.io</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Best for</td>
+<td style="padding:10px;">Directed acting, dubbing, games</td>
+<td style="padding:10px;">Polished narration, long-form</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">The honest read: both models take direction, but they package it differently. Seed TTS 3.0's edge is its fixed, documented set of 82 tags — you always know exactly which cues exist — and its price, a quarter of ElevenLabs'. Language coverage is close now: 100+ against 90+. ElevenLabs wins on the maturity of its voices, its studio tools, and the sheer number of creators already using it. If you need a character to whisper, gasp and laugh in one line, Seed TTS 3.0 is the more direct tool. If you need a flawless hour-long narration, ElevenLabs is still the safer bet.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What Seed TTS 3.0 is not — yet</h2>
+<p style="line-height:1.8;">A fair scorecard, because launch coverage always sounds better than the product:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;"><li style="margin-bottom:6px;"><strong>It is one day old.</strong> Launched 1 December 2026, so there is no independent testing yet. The tag demos come from the vendor and its API partners, not from creators who have used it for a month.</li><li style="margin-bottom:6px;"><strong>The voice counts disagree by platform.</strong> Volcano Engine says 1,000+ voices; API catalogues list 495 to 600. The model is the same, but the catalogue you see depends on where you open it — check the platform you actually plan to use.</li><li style="margin-bottom:6px;"><strong>It is ByteDance's model, with ByteDance's availability.</strong> Access runs through Volcano Engine, BytePlus and fal.ai, and the consumer apps are CapCut and Dreamina. If you need a Western-hosted API with a published SLA, check the terms before building on it.</li><li style="margin-bottom:6px;"><strong>Tags cost characters.</strong> Every bracketed tag counts toward billing, so a heavily directed script is slightly more expensive than a plain read of the same words. Small money, but worth knowing before you tag every line.</li></ul>
+<p style="line-height:1.8;">None of that makes it uninteresting. It makes it a model to try free in CapCut or Dreamina this week, and to judge with your own ears, rather than a tool to rebuild your voice workflow on tomorrow.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Why this matters for text-to-speech users</h2>
+<p style="line-height:1.8;">Seed TTS 3.0 points at where text-to-speech is going: from reading words aloud to performing them. The tags are the interesting part, not the voice count — they turn a script into a set of stage directions, and that is a genuinely new way to work with synthetic speech. If the direction holds up in real use, the next generation of audiobooks, games and dubbed video will sound acted, not read.</p>
+<p style="line-height:1.8;">There is a number behind that shift. BytePlus lists Seed TTS 3.0 at $20 per million characters, against $80 per million for ElevenLabs v4 on Artificial Analysis' price list. When expressive speech costs a quarter of what it did, more creators can afford to make it — and more of what you hear will be performed rather than flat.</p>
+<p style="line-height:1.8;">And there is a practical link. You do not need Seed TTS 3.0 to hear what good synthetic speech sounds like today. The same loop — write, listen, fix, listen again — works with any voice tool, and the fastest way to learn it is to try it on your own text.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a podcast intro — into the <a href="${DOMAIN}/text-to-speech/free-text-to-speech" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
   }
 };
 module.exports = {
