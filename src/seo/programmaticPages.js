@@ -514,7 +514,7 @@ const PROGRAMMATIC_ROUTER = {
     "h1": "تولیدکننده صدای فارسی رایگان با هوش مصنوعی — تبدیل متن به گفتار",
     "metaDesc": "تبدیل متن به گفتار فارسی رایگان: متن فارسی را با صداهای عصبی دیلارا و فرید به صدای طبیعی تبدیل کنید و MP3 را فوری دانلود کنید؛ بدون ثبت‌نام.",
     "readingTime": "7 min read",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-02",
     "faqs": [
       {
         "q": "آیا تبدیل متن به گفتار فارسی در TextToSpeechH AI رایگان است؟ محدودیتی هم دارد؟",
@@ -705,15 +705,11 @@ const PROGRAMMATIC_ROUTER = {
     "title": "Ücretsiz Yapay Zeka Metin Okuma Ses Oluşturucu",
     "h1": "Ücretsiz Türkçe Metinden Sese Yapay Zeka Oluşturucu",
     "metaDesc": "Türkçe metinleri gerçekçi yapay zeka sesine dönüştürün. Emel ve Ahmet nöral sesleri ile ücretsiz MP3 indirme olanağı TextToSpeechH AI'de.",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-02",
     "faqs": [
       {
         "q": "TextToSpeechH AI gerçekten ücretsiz mi? Sınırı nedir?",
         "a": "Evet, tamamen ücretsizdir; kayıt da kredi kartı da gerekmez. Tek seferde en fazla 10.000 kelime seslendirilir, biten dosya MP3 olarak indirilir ve üretim sayısında sınır yoktur. Böylece parçaları özgürce düzeltip farklı okunuşları karşılaştırarak, sonucu içinize sinene kadar yeniden deneyebilirsiniz. Ücret sonradan da çıkmaz; aracın gizli bir tarifesi yoktur."
-      },
-      {
-        "q": "10.000 kelimeden uzun bir kitabı nasıl seslendiririm?",
-        "a": "Kitabı bölümlere ayırın ve ses ile hız ayarlarını değiştirmeden her bölümü ayrı ayrı üretin; bütün parçalar aynı tonda çıkar. Sonra MP3 dosyalarını, aralarında kısa duraklar bırakarak bölüm sırasına göre herhangi bir ses düzenleyicide birleştirin. Ayarlar sabit kaldığında bölüm geçişlerindeki ek yerleri neredeyse hiç duyulmaz; dosyaları bölüm numaralarıyla adlandırmak da sırayı karıştırmanızı önler."
       },
       {
         "q": "Metnim 10.000 kelimeden uzunsa nasıl seslendirebilirim?",
@@ -777,10 +773,181 @@ const OLD_BLOG_REDIRECTS = {
   "text-topeech/blog/elevenlabs-alternatives": "text-to-speech/blog/elevenlabs-alternatives"
 };
 
+// Per-language profile data (added 2026-12-02, core-update quality pass).
+// renderSeoPage() in src/api/seoHandler.js uses this to append a genuinely
+// page-specific section to every /language/* page: language facts written in
+// the page's own language (script, writing direction, characters to watch),
+// a link to the matching tested tools guide where one exists, and
+// cross-links to the other language pages. Facts are plain linguistic
+// facts about each writing system — no statistics, no invented claims.
+const LANGUAGE_PROFILES = {
+  "language/english": {
+    "nativeName": "English",
+    "englishName": "English",
+    "script": "Latin alphabet",
+    "direction": "Left to right",
+    "factsHeading": "Worth knowing about English text",
+    "factNote": "English spelling often does not match pronunciation — the same letters can sound different in different words — so the neural voices use the surrounding sentence to pick the right sound. Numbers, dates and abbreviations are read most reliably when they are written the way they should sound, for example spelling a year out in words when it is narrated.",
+    "guideSlug": null,
+    "guideLabel": "Our tested guide:"
+  },
+  "language/hindi": {
+    "nativeName": "हिंदी",
+    "englishName": "Hindi",
+    "script": "Devanagari",
+    "direction": "Left to right",
+    "factsHeading": "हिंदी टेक्स्ट के बारे में ज़रूरी बातें",
+    "factNote": "हिंदी देवनागरी लिपि में लिखी जाती है, जो बाएँ से दाएँ चलती है। मात्राएँ और संयुक्त अक्षर (जैसे क्ष, त्र, ज्ञ) आवाज़ की स्पष्टता तय करते हैं, इसलिए साफ़ टाइप किया हुआ टेक्स्ट सबसे अच्छा परिणाम देता है। अंग्रेज़ी शब्द हिंदी वाक्यों में आम हैं; जहाँ उच्चारण पक्का चाहिए, वहाँ उन्हें देवनागरी में लिखना ज़्यादा स्थिर रहता है।",
+    "guideSlug": null,
+    "guideLabel": "हमारी टेस्ट की हुई गाइड:"
+  },
+  "language/urdu": {
+    "nativeName": "اردو",
+    "englishName": "Urdu",
+    "script": "Nastaliq (Arabic-based script)",
+    "direction": "Right to left",
+    "factsHeading": "اردو متن کے بارے میں ضروری باتیں",
+    "factNote": "اردو نستعلیق رسم الخط میں دائیں سے بائیں لکھی جاتی ہے۔ اعراب عام طور پر نہیں لکھے جاتے، اس لیے نیورل آوازیں سیاق و سباق سے تلفظ کا اندازہ لگاتی ہیں؛ جہاں غلطی کا خدشہ ہو وہاں لفظ کو واضح انداز میں لکھنا مدد دیتا ہے۔ انگریزی اصطلاحات اردو جملوں میں عام ہیں اور آوازیں انہیں بھی پڑھ لیتی ہیں۔",
+    "guideSlug": null,
+    "guideLabel": "ہماری آزمودہ گائیڈ:"
+  },
+  "language/spanish": {
+    "nativeName": "Español",
+    "englishName": "Spanish",
+    "script": "Latin alphabet",
+    "direction": "Left to right",
+    "factsHeading": "Datos útiles sobre el texto en español",
+    "factNote": "El español se escribe con el alfabeto latino, de izquierda a derecha, y su ortografía refleja la pronunciación con bastante fidelidad. Los signos ¡ y ¿ abren las frases exclamativas e interrogativas, y la ñ es una letra propia del idioma. Las voces distinguen variantes regionales — por ejemplo, de México, de España o de Estados Unidos — así que conviene elegir la variante de tu público.",
+    "guideSlug": "best-spanish-text-to-speech-tools",
+    "guideLabel": "Nuestra guía probada:"
+  },
+  "language/arabic": {
+    "nativeName": "العربية",
+    "englishName": "Arabic",
+    "script": "Arabic script",
+    "direction": "Right to left",
+    "factsHeading": "معلومات مفيدة عن النص العربي",
+    "factNote": "العربية تُكتب من اليمين إلى اليسار بالحروف العربية. التشكيل (الحركات) لا يُكتب عادةً في النصوص اليومية، فتعتمد الأصوات العصبية على السياق لتحديد النطق الصحيح؛ وإضافة التشكيل على الكلمات الملتبسة تحسّن النتيجة بوضوح. الأرقام قد تظهر بالمشرقية (١٢٣) أو الغربية (123)، وكلاهما يُقرأ بشكل صحيح.",
+    "guideSlug": "best-arabic-text-to-speech-tools",
+    "guideLabel": "دليلنا المجرّب:"
+  },
+  "language/french": {
+    "nativeName": "Français",
+    "englishName": "French",
+    "script": "Latin alphabet",
+    "direction": "Left to right",
+    "factsHeading": "À savoir sur le texte en français",
+    "factNote": "Le français s'écrit avec l'alphabet latin, de gauche à droite. Les accents (é, è, ê, ç) changent la prononciation et parfois le sens, donc un texte bien accentué donne une voix plus juste. Les liaisons entre les mots sont gérées automatiquement par les voix neuronales, et les nombres se lisent de façon plus fiable écrits en toutes lettres dans les textes formels.",
+    "guideSlug": "best-french-text-to-speech-tools",
+    "guideLabel": "Notre guide testé :"
+  },
+  "language/german": {
+    "nativeName": "Deutsch",
+    "englishName": "German",
+    "script": "Latin alphabet",
+    "direction": "Left to right",
+    "factsHeading": "Wissenswertes zum deutschen Text",
+    "factNote": "Deutsch wird mit dem lateinischen Alphabet von links nach rechts geschrieben. Umlaute (ä, ö, ü) und das ß gehören zum Standard; wer sie durch ae, oe oder ue ersetzt, verändert Klang und manchmal Bedeutung. Lange zusammengesetzte Wörter spricht die Stimme am Stück — kurze Sätze und klare Zeichensetzung helfen der Betonung.",
+    "guideSlug": "best-german-text-to-speech-tools",
+    "guideLabel": "Unser getesteter Ratgeber:"
+  },
+  "language/japanese": {
+    "nativeName": "日本語",
+    "englishName": "Japanese",
+    "script": "Kanji, hiragana and katakana",
+    "direction": "Left to right (modern text)",
+    "factsHeading": "日本語テキストの基礎知識",
+    "factNote": "日本語は漢字・ひらがな・カタカナを組み合わせて書きます。漢字には複数の読み方があるため、読みは文脈で決まります。読み間違いやすい固有名詞や数字は、ひらがなで書き直すと確実です。句読点（、。）が間の取り方を左右するので、聞かせたい区切りで入れてください。",
+    "guideSlug": "best-japanese-text-to-speech-tools",
+    "guideLabel": "実際に試したガイド："
+  },
+  "language/portuguese": {
+    "nativeName": "Português",
+    "englishName": "Portuguese",
+    "script": "Latin alphabet",
+    "direction": "Left to right",
+    "factsHeading": "O que saber sobre o texto em português",
+    "factNote": "O português usa o alfabeto latino, da esquerda para a direita. Os sinais nasais (ã, õ) e a cedilha (ç) fazem parte da pronúncia padrão e não devem ser removidos do texto. As variantes do Brasil e de Portugal diferem no vocabulário e no sotaque, por isso escolha a voz da região do seu público.",
+    "guideSlug": null,
+    "guideLabel": "O nosso guia testado:"
+  },
+  "language/italian": {
+    "nativeName": "Italiano",
+    "englishName": "Italian",
+    "script": "Latin alphabet",
+    "direction": "Left to right",
+    "factsHeading": "Da sapere sul testo in italiano",
+    "factNote": "L'italiano si scrive con l'alfabeto latino, da sinistra a destra. Le vocali accentate (è, é, à, ù) indicano dove cade l'accento e vanno mantenute nel testo. Le consonanti doppie cambiano il significato delle parole, e la voce le rende con una durata appena più lunga, come nella pronuncia naturale.",
+    "guideSlug": "best-italian-text-to-speech-tools",
+    "guideLabel": "La nostra guida testata:"
+  },
+  "language/russian": {
+    "nativeName": "Русский",
+    "englishName": "Russian",
+    "script": "Cyrillic",
+    "direction": "Left to right",
+    "factsHeading": "Что стоит знать о русском тексте",
+    "factNote": "Русский язык пишется кириллицей слева направо. Ударение в словах на письме не обозначается, поэтому нейросетевые голоса определяют его по контексту; в редких словах с двойным смыслом результат стоит проверить прослушиванием. Числа и даты читаются надёжнее, если записать их прописью.",
+    "guideSlug": "best-russian-text-to-speech-tools",
+    "guideLabel": "Наш проверенный гид:"
+  },
+  "language/persian": {
+    "nativeName": "فارسی",
+    "englishName": "Persian (Farsi)",
+    "script": "Perso-Arabic script",
+    "direction": "Right to left",
+    "factsHeading": "نکته‌هایی دربارهٔ متن فارسی",
+    "factNote": "فارسی با خطی بر پایهٔ الفبای عربی، از راست به چپ نوشته می‌شود و چهار حرف ویژهٔ خودش را دارد: پ، چ، ژ و گ. مصوت‌های کوتاه معمولاً نوشته نمی‌شوند، پس صداهای عصبی تلفظ را از روی بافت جمله حدس می‌زنند؛ در واژه‌های مبهم، اول نمونه را گوش کنید. فارسیِ ایران، دریِ افغانستان و تاجیکیِ تاجیکستان سه گونهٔ منطقه‌ای از یک زبان‌اند و این صفحه بر گونهٔ ایران تمرکز دارد.",
+    "guideSlug": "best-persian-text-to-speech-tools",
+    "guideLabel": "راهنمای آزموده‌شدهٔ ما:"
+  },
+  "language/korean": {
+    "nativeName": "한국어",
+    "englishName": "Korean",
+    "script": "Hangul",
+    "direction": "Left to right",
+    "factsHeading": "한국어 텍스트에 대해 알아둘 점",
+    "factNote": "한국어는 한글로 왼쪽에서 오른쪽으로 씁니다. 한글은 소리를 그대로 적는 문자라 입력한 대로 읽히는 편이지만, 숫자와 영어 약어는 원하는 읽는 법으로 풀어 쓰는 것이 안전합니다. 높임말과 반말은 문장 끝에서 드러나므로, 대본의 말투를 하나로 통일하면 목소리도 자연스럽게 이어집니다.",
+    "guideSlug": "best-korean-text-to-speech-tools",
+    "guideLabel": "직접 테스트한 가이드:"
+  },
+  "language/dutch": {
+    "nativeName": "Nederlands",
+    "englishName": "Dutch",
+    "script": "Latin alphabet",
+    "direction": "Left to right",
+    "factsHeading": "Goed om te weten over Nederlandse tekst",
+    "factNote": "Het Nederlands gebruikt het Latijnse alfabet, van links naar rechts. De lettercombinatie ij telt als één klank, en de g klinkt relatief hard vergeleken met het Engels. Getallen en datums worden het betrouwbaarst voorgelezen als ze voluit zijn geschreven, precies zoals ze moeten klinken.",
+    "guideSlug": "best-dutch-text-to-speech-tools",
+    "guideLabel": "Onze geteste gids:"
+  },
+  "language/chinese": {
+    "nativeName": "中文（繁體）",
+    "englishName": "Chinese (Traditional)",
+    "script": "Chinese characters (Traditional)",
+    "direction": "Left to right",
+    "factsHeading": "關於中文文字的實用知識",
+    "factNote": "本頁面使用繁體中文，書寫方向由左至右。漢字是表意文字，同一個字可能有多種讀音，語音會依上下文判斷；遇到人名或專有名詞時，建議先試聽確認。數字與日期若寫成完整的唸法，朗讀會更穩定。",
+    "guideSlug": "best-chinese-text-to-speech-tools",
+    "guideLabel": "我們實測的指南："
+  },
+  "language/turkish": {
+    "nativeName": "Türkçe",
+    "englishName": "Turkish",
+    "script": "Latin alphabet",
+    "direction": "Left to right",
+    "factsHeading": "Türkçe metin hakkında bilinmesi gerekenler",
+    "factNote": "Türkçe, Latin alfabesiyle soldan sağa yazılır. Noktalı i ile noktasız ı farklı seslerdir; ş, ğ, ç, ö ve ü harfleri standart yazımın parçasıdır ve bunları sadeleştirmeden yazmak telaffuzu doğru tutar. Sayılar ve tarihler, duyulması istendiği gibi yazıldığında en güvenilir şekilde okunur.",
+    "guideSlug": null,
+    "guideLabel": "Test edilmiş rehberimiz:"
+  }
+};
+
 module.exports = {
   DOMAIN,
   BRAND_NAME,
   PROGRAMMATIC_ROUTER,
+  LANGUAGE_PROFILES,
   KEYWORD_REDIRECTS,
   OLD_BLOG_REDIRECTS
 };
