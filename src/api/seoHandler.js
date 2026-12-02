@@ -1,4 +1,4 @@
-const { PROGRAMMATIC_ROUTER, KEYWORD_REDIRECTS, OLD_BLOG_REDIRECTS } = require('../seo/programmaticPages');
+const { PROGRAMMATIC_ROUTER, LANGUAGE_PROFILES, KEYWORD_REDIRECTS, OLD_BLOG_REDIRECTS } = require('../seo/programmaticPages');
 const { LEGAL_PAGES } = require('../pages/legalPages');
 const { AUTHOR_PAGES } = require('../pages/authorPages');
 const { TEXT_TO_SPEECH_PILLAR_PAGE } = require('../pages/textToSpeechPillar');
@@ -109,6 +109,45 @@ function renderSeoPage(pageData, pathSlug) {
         </div>`).join("")}
       </div>`;
     }
+  }
+  // Language-page quality pass 2026-12-02: every /language/* page gets a
+  // page-specific closing section built from LANGUAGE_PROFILES — language
+  // facts in the page's own language (script, direction, characters), a
+  // link to the matching tested tools guide where one exists and is not
+  // already linked in the body, and cross-links to all other language
+  // pages (previously the language cluster had no in-body cross-linking).
+  let languageExtrasHtml = "";
+  if (pathSlug.startsWith("language/") && LANGUAGE_PROFILES && LANGUAGE_PROFILES[pathSlug]) {
+    const profile = LANGUAGE_PROFILES[pathSlug];
+    const bodyHtml = pageData.content || "";
+    let guideBoxHtml = "";
+    if (profile.guideSlug) {
+      const guideKey = `text-to-speech/blog/${profile.guideSlug}`;
+      const guideArticle = BLOG_ARTICLES_MAP && BLOG_ARTICLES_MAP[guideKey];
+      if (guideArticle && !bodyHtml.includes(profile.guideSlug)) {
+        guideBoxHtml = `
+      <div style="background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-radius: 12px; padding: 24px; margin: 32px 0;">
+        <h3 style="margin-top: 0; color: var(--color-primary);">${profile.guideLabel}</h3>
+        <p style="margin: 0; line-height: 1.7;"><a href="/${guideKey}" style="color: var(--color-primary); font-weight: 600;">${guideArticle.title}</a></p>
+      </div>`;
+      }
+    }
+    const otherLanguages = Object.keys(LANGUAGE_PROFILES)
+      .filter(slug => slug !== pathSlug)
+      .map(slug => `<a href="/${slug}" style="display: inline-block; padding: 6px 14px; border: 1px solid var(--color-border); border-radius: 20px; color: var(--color-primary); text-decoration: none; font-size: 0.9rem; background: var(--color-bg-secondary);">${LANGUAGE_PROFILES[slug].nativeName}</a>`)
+      .join("\n          ");
+    languageExtrasHtml = `
+      <div style="background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-left: 4px solid var(--color-primary); padding: 20px; border-radius: 8px; margin: 32px 0 8px;">
+        <h2 style="font-size: 1.15rem; margin-top: 0; color: var(--color-primary);">${profile.factsHeading}</h2>
+        <p style="margin: 0 0 12px; line-height: 1.7;">${profile.factNote}</p>
+        <p style="margin: 0; line-height: 1.7; font-size: 0.92rem; color: var(--color-text-muted);"><strong>Script:</strong> ${profile.script} &nbsp;·&nbsp; <strong>Writing direction:</strong> ${profile.direction}</p>
+      </div>${guideBoxHtml}
+      <div style="margin: 28px 0 8px;">
+        <h2 style="font-size: 1.15rem; margin-top: 0; color: var(--color-primary);">Text to Speech in Other Languages</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px;">
+          ${otherLanguages}
+        </div>
+      </div>`;
   }
   // E-E-A-T 2026-10-06: author profile pages emit Person JSON-LD.
   const personSchemaJsonLd = pageData.isAuthorPage
@@ -306,6 +345,7 @@ ${trackingHtml}
       <div class="page-body-content">
         ${pageData.content || ""}
         ${visibleFaqHtml}
+        ${languageExtrasHtml}
       </div>
       ${referencesHtml}
       <div style="margin-top:32px; display:flex; gap:12px; flex-wrap:wrap;">
