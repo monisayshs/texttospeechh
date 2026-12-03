@@ -9,6 +9,7 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/gemini-4-live-explained", title: "Gemini 4 Live Explained: 0.39s Voice, 70+ Languages", category: "Guides", readingTime: "8 min read", cta: "Read the Gemini 4 Live Guide \u2192" },
   { slug: "text-to-speech/blog/seed-tts-3-explained", title: "Seed TTS 3.0 Explained: 82 Tags, 1,000 Voices", category: "Guides", readingTime: "8 min read", cta: "Read the Seed TTS 3.0 Guide →" },
   { slug: "text-to-speech/blog/tencent-chatterfly-explained", title: "Tencent Chatterfly Explained: Talk, It Writes", category: "Guides", readingTime: "8 min read", cta: "Read the Chatterfly Guide \u2192" },
   { slug: "text-to-speech/blog/is-there-a-truly-free-text-to-speech", title: "Is There a Truly Free Text to Speech? (No Sign-Up)", category: "Guides", readingTime: "8 min read", cta: "Read the Truly Free TTS Guide →" },
@@ -13550,6 +13551,122 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a podcast intro — into the <a href="${DOMAIN}/text-to-speech/free-text-to-speech" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/gemini-4-live-explained": {
+    title: `Gemini 4 Live Explained: 0.39s Voice, 70+ Languages`,
+    h1: `Gemini 4 Live Explained: 0.39s Voice, 70+ Languages`,
+    ogImage: "/images/blog/gemini-4-live-explained/gemini-4-live-hero.webp",
+    metaDesc: `Google's Gemini 4 Live answers in 0.39 seconds with 2,000+ voices and live translation in 70+ languages. What it is, what it costs, and how to try it.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "What is Gemini 4 Live?", "a": "Gemini 4 Live is Google\u2019s real-time voice AI model, launched on 2 December 2026 as part of the Gemini 4 Audio family. It is built for spoken conversation: it starts answering in 0.39 seconds, adjusts how hard it thinks based on the request, watches live video, and speaks in one of more than 2,000 preset voices."}, {"q": "How fast is Gemini 4 Live?", "a": "Google reports 0.39 seconds to first audio on the Artificial Analysis Big Bench Audio evaluation, more than three times faster than Gemini 3.8 Live, which took over a second. At its highest thinking level it also scores 79.6% on the Tau Voice v2 task-completion test, up from 65.1% for the previous model."}, {"q": "What is Gemini 4 Live Translate?", "a": "Gemini 4 Live Translate is the sibling model for live speech translation across 70+ languages. It starts translating in under two seconds, down from over three seconds before, and it is rolling out in Google Translate, Google Meet and the Gemini app, with the Gemini Live API for developers."}, {"q": "How much does Gemini 4 Live cost?", "a": "Google kept pricing at the previous generation\u2019s rates. VentureBeat reports active audio at roughly $0.023 per minute combined, though long sessions with video input and high thinking levels use more tokens, so the total depends on usage. The consumer features in the Gemini app, Translate and Meet carry no extra charge."}, {"q": "Where can I try Gemini 4 Live?", "a": "It is available now in Google AI Studio and the Gemini Live API for developers, and rolling out in the Gemini app, Search Live, Antigravity, Google Translate and Google Meet. It also powers the voice features in Google\u2019s smart glasses, which ship on 10 December 2026."}, {"q": "Is Gemini 4 Live better than OpenAI\u2019s voice model?", "a": "It depends on the job. Gemini 4 Live leads on speed \u2014 0.39 seconds to first audio \u2014 and on proactive video and live translation. OpenAI\u2019s GPT-Live-1 still narrowly leads on complex agentic task completion, and Qwen edges Google on translation accuracy, so the race is not settled yet."}],
+    datePublished: "December 3, 2026",
+    dateModified: "December 3, 2026",
+    content: `<p style="line-height:1.8;">Gemini 4 Live is Google’s new real-time voice AI, launched 2 December 2026, that starts speaking in 0.39 seconds — more than three times faster than the previous Gemini 3.8 Live. It comes with a sibling model, Gemini 4 Live Translate, that translates live speech across 70+ languages in under two seconds, and a library of more than 2,000 preset voices. Both are live now in Google AI Studio and the Gemini Live API.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Gemini 4 Live in One Box</h2><p style="margin:0; line-height:1.7;">Gemini 4 Live is Google’s fastest voice model yet, released 2 December 2026 as part of the Gemini 4 Audio family. It cuts time to first audio from over one second to 0.39 seconds, adds adjustable thinking levels so it can reason harder on complex requests without going silent, and watches live video so it can speak up when something on screen changes. Its companion, Gemini 4 Live Translate, handles two-way speech translation in 70+ languages with translation starting in under two seconds. Pricing stays at the previous generation’s rates — about $0.023 per minute of active audio, according to VentureBeat.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What Gemini 4 Live actually is</h2>
+<img src="/images/blog/gemini-4-live-explained/gemini-4-live-hero.webp" alt="Gemini 4 Live explained - a smartphone with a gold sound wave flowing into a globe" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">The problem with voice assistants has always been the pause. You ask a question, the model thinks, and you wait in silence — sometimes for a second or more. That pause is what makes talking to AI feel like talking to a machine. Gemini 4 Live is Google’s attempt to close it.</p>
+<p style="line-height:1.8;">The headline number is 0.39 seconds to first audio, measured on Artificial Analysis’ Big Bench Audio evaluation — down from over a second on Gemini 3.8 Live. That is not a small trim; it is the difference between a conversation that flows and one that stutters. Google also reports a Tau Voice v2 task-completion score of 79.6% at the highest thinking level, up from 65.1% on the previous model, so the faster answers are also more likely to finish the job.</p>
+<p style="line-height:1.8;">The clever part is how it handles hard questions. Older voice models forced a trade-off: either answer fast or think properly. Gemini 4 Live lets developers set a thinking level — MINIMAL, LOW, MEDIUM or HIGH — and at the higher levels it talks while it works. Google puts it plainly: "When a request requires multi-step tool calls behind the scenes, the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel." You hear "let me check that for you" while it actually checks, instead of dead air.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The two models: Live and Live Translate</h2>
+<p style="line-height:1.8;">They share a family name but do different jobs:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>Gemini 4 Live</strong> — the conversational voice model. Real-time spoken dialogue with adjustable thinking, proactive video, 2,000+ preset voices and custom voice replication for eligible developers.</li>
+<li style="margin-bottom:6px;"><strong>Gemini 4 Live Translate</strong> — two-way speech translation across 70+ languages. It starts translating in under two seconds (1.83 seconds in VentureBeat’s reporting), down from over three seconds before, and keeps the speaker’s voice character in the translation.</li></ul>
+<p style="line-height:1.8;">Live Translate is the one most people will notice first, because it is rolling out in places they already use: Google Translate, Google Meet and the Gemini app. A meeting where everyone speaks their own language and hears the other side in theirs is the obvious use — and the honest caveat is that real-time translation still needs a human check when accuracy matters, as ReaderSpice notes in its launch coverage.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Proactive video: the model that speaks first</h2>
+<img src="/images/blog/gemini-4-live-explained/gemini-4-live-mid.webp" alt="The Gemini 4 Live flow in three panels - an instant spoken reply, the model watching live video, and live translation between two speech bubbles" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">The strangest new feature is proactive video. With a toggle in Google AI Studio (and in preview through the Live API), the model watches a live camera or screen feed and speaks up only when the scene calls for it — spotting a dropped object, flagging a change on screen, or reacting to something that just happened.</p>
+<p style="line-height:1.8;">This is a real shift in how voice AI behaves. Until now, every voice assistant waited to be spoken to. A model that decides when to speak is useful — a cooking assistant that warns you the pot is boiling over, a coding helper that spots an error as you type — but it is also the feature most likely to feel intrusive if it gets the timing wrong. Google is shipping it as an opt-in preview, which is the right call while the behaviour is still being tuned.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Voices, languages and where you can use it</h2>
+<p style="line-height:1.8;">The voice library is large: more than 2,000 preset voices for developers through AI Studio and the Live API, plus local accents in the Gemini app for the US, UK, India, Indonesia, South Korea and Brazil. Custom voice replication exists but is restricted to Tier 3 projects and requires verified verbal consent from the person being cloned.</p>
+<p style="line-height:1.8;">Where it shows up depends on who you are. Developers get it in Google AI Studio and the Gemini Live API. Everyone else meets it in the Gemini app, Search Live, Antigravity’s voice mode, Google Translate, Google Meet — and, from 10 December, in Google’s new smart glasses, where it powers on-demand camera-and-voice help for the world around you.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Price: what it actually costs</h2>
+<p style="line-height:1.8;">Google is keeping pricing at the previous generation’s rates. VentureBeat reports active audio at roughly $0.023 per minute combined — a number that undercuts flagship voice models from ElevenLabs and OpenAI by about three times, which is the comparison Google clearly wants made. The honest read is that per-minute pricing is only part of the bill: long sessions with video input and high thinking levels burn through more tokens than a plain chat. The rate is cheap; the total depends on how you use it.</p>
+<p style="line-height:1.8;">For most people, though, the price that matters is zero — because the consumer side (Gemini app, Translate, Meet, Search Live) is included in the products they already use. The API pricing matters to developers building voice agents, and for them the 0.39-second latency is the real selling point: a voice agent that answers instantly is worth more than one that answers cheaply.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Gemini 4 Live vs the field</h2>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Gemini 4 Live</th>
+<th style="padding:10px; color:var(--color-primary-on);">OpenAI GPT-Live-1</th>
+<th style="padding:10px; color:var(--color-primary-on);">Fish Audio S3 Pro</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Launched</td>
+<td style="padding:10px;">2 Dec 2026</td>
+<td style="padding:10px;">2026</td>
+<td style="padding:10px;">2 Dec 2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Time to first audio</td>
+<td style="padding:10px;">0.39 seconds</td>
+<td style="padding:10px;">Not published here</td>
+<td style="padding:10px;">Built for live agents</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Task completion (Tau Voice v2)</td>
+<td style="padding:10px;">79.6%</td>
+<td style="padding:10px;">Slightly ahead of Gemini 4 Live</td>
+<td style="padding:10px;">Pronunciation focus</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Live translation</td>
+<td style="padding:10px;">70+ languages, under 2s</td>
+<td style="padding:10px;">Not published here</td>
+<td style="padding:10px;">Not its job</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Preset voices</td>
+<td style="padding:10px;">2,000+</td>
+<td style="padding:10px;">Not published</td>
+<td style="padding:10px;">Cloning + preset voices</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Best for</td>
+<td style="padding:10px;">Fast general voice + translation</td>
+<td style="padding:10px;">Complex agentic tasks</td>
+<td style="padding:10px;">Accurate number/address reading</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">The honest scorecard, from VentureBeat’s launch analysis: Gemini 4 Live leads on raw responsiveness and proactive video, but it still trails voice-agent specialist Phonic AI by up to 7.5 points on complex agentic task completion and narrowly trails OpenAI’s GPT-Live-1 on the same evaluation. On translation, Qwen still edges Google on raw accuracy and vocal naturalness, though Google starts faster. Speed is the win; the reasoning race is not settled.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What Gemini 4 Live is not — yet</h2>
+<p style="line-height:1.8;">A fair scorecard, because launch coverage always sounds better than the product:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>It is one day old.</strong> Launched 2 December 2026, so there is no independent long-term testing yet. The 0.39-second and 79.6% figures are Google’s own measurements on vendor benchmarks, not independent results.</li>
+<li style="margin-bottom:6px;"><strong>Rollout is gradual.</strong> "Rolling out" does not mean every feature appears on every account today. Proactive video is a preview, custom voice replication is Tier 3 only, and the glasses arrive 10 December.</li>
+<li style="margin-bottom:6px;"><strong>It is a live voice model, not a text-to-speech tool.</strong> Gemini 4 Live is built for back-and-forth conversation. If you need a clean MP3 of a script read aloud — a voiceover, an audiobook chapter, a narration — a simple TTS tool is still the faster, cheaper route.</li>
+<li style="margin-bottom:6px;"><strong>Proactive video is unproven.</strong> A model that decides when to speak is a new behaviour, and the line between helpful and intrusive is thin. Expect the first version to interrupt at the wrong moments.</li></ul>
+<p style="line-height:1.8;">None of that makes it uninteresting. It makes it a model to try in the Gemini app this week and judge with your own ears, rather than a tool to rebuild your voice workflow on tomorrow.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Why this matters for text-to-speech users</h2>
+<p style="line-height:1.8;">Gemini 4 Live points at where voice AI is going: from answering questions to holding a conversation, and from waiting to be asked to noticing things itself. The 0.39-second latency is the number that matters most — once voice answers arrive instantly, the pause that made AI feel robotic starts to disappear, and every other voice product has to match that speed or feel slow.</p>
+<p style="line-height:1.8;">There is a number behind that shift. Google reports 0.39 seconds to first audio and a 79.6% Tau Voice v2 score, up from 65.1% on Gemini 3.8 Live. When the fastest voice model also gets smarter, the bar for every voice tool — including simple text-to-speech — moves up with it.</p>
+<p style="line-height:1.8;">And there is a practical link. You do not need a live voice model to hear what good synthetic speech sounds like today. If your job is turning a script into audio — a voiceover, a narration, a podcast intro — the fastest route is still a plain text-to-speech tool, and the same loop applies: write, listen, fix, listen again.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a voiceover line — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
   }
 };
 module.exports = {
