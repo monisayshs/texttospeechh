@@ -12,7 +12,7 @@ const BRAND_NAME = "TextToSpeechH AI";
 const TEXT_TO_SPEECH_PILLAR_PAGE = {
   title: "Text to Speech: AI Voice Synthesis Guide | TextToSpeechH AI",
   h1: "Text to Speech: The Definitive Guide to AI Voice Generation",
-  metaDesc: "The ultimate guide to Text to Speech (TTS). Learn how neural AI voice synthesis works, compare top engines, and generate realistic audio free.",
+  metaDesc: "Free text to speech with 30 natural AI voices — paste text, pick a voice, download the MP3. No sign-up. Plus how neural TTS actually works.",
   category: "Master Pillar Guide",
   readingTime: "25 min read",
   content: `
