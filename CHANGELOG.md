@@ -28,6 +28,11 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Changed (2026-12-03, daily SEO improvement batch — report section 3, items 2 + 3)
+
+- **Homepage gains a "Text to Speech in Your Language" block:** a new editorial section (same pattern as the existing use-case blocks) linking /language/english, /language/persian, /language/hindi, /language/spanish, /language/arabic and /language/french, plus the /text-to-speech pillar in the intro and the best-Persian tools guide in the closing line. The Persian page previously had no body link from the homepage at all despite pulling 32 users in 7 days (GA4) — now it has one; the English page (GSC position 2, starved of impressions) gains its first editorial homepage link. Thor first pass FAIL on one word (the closing line said the Persian guide "tests 7 free options" — the article itself says Google Translate is not a free option and several picks are paid-leaning) — fixed to "tests 7 options", Thor re-check PASS. Live-verified: block + all links render on the homepage.
+- **Meta refresh for the two starved page-1 pages:** /language/english meta 144 → 129 chars, keyword-first ("Free English text to speech online — natural Jenny, Guy and Aria voices, free MP3 download, no sign-up. 10,000 words per session."), dateModified → 2026-12-03; /text-to-speech pillar meta 142 → 139 chars, free-tool-first ("Free text to speech with 30 natural AI voices — paste text, pick a voice, download the MP3. No sign-up. Plus how neural TTS actually works."). Titles unchanged (53 / 59 chars). Thor PASS; both new metas live-verified in the rendered pages. Note from Thor (not a fail): the English dateModified bump has no visible effect — language pages emit no Article schema or "Last Updated" byline, so the freshness signal never reaches the rendered page. Also pre-existing, noted for later: languagesHandler.js voiceCounts sum to 34 vs the actual 30 voices (en-US/en-GB/fr-FR/ar-SA overstated).
+
 ### Changed (2026-12-02, title/meta audit follow-up — owner's "Jo karna h karo yaar" full delegation)
 
 - **Brand suffix removed from the last 2 titles:** `free-text-to-speech-pdf-to-audio` (60 → 41 chars) and `how-text-to-speech-works` (57 → 38 chars) were the only articles still carrying " | TextToSpeechH AI"; all 115 audited titles are now suffix-free and ≤60 chars.
