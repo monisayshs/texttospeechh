@@ -9,6 +9,7 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/higgs-tts-3-1-explained", title: "Higgs TTS 3.1 Explained: 197 Languages, 76ms Voice", category: "Guides", readingTime: "9 min read", cta: "Read the Higgs TTS 3.1 Guide \u2192" },
   { slug: "text-to-speech/blog/gemini-4-live-explained", title: "Gemini 4 Live Explained: 0.39s Voice, 70+ Languages", category: "Guides", readingTime: "8 min read", cta: "Read the Gemini 4 Live Guide \u2192" },
   { slug: "text-to-speech/blog/seed-tts-3-explained", title: "Seed TTS 3.0 Explained: 82 Tags, 1,000 Voices", category: "Guides", readingTime: "8 min read", cta: "Read the Seed TTS 3.0 Guide →" },
   { slug: "text-to-speech/blog/tencent-chatterfly-explained", title: "Tencent Chatterfly Explained: Talk, It Writes", category: "Guides", readingTime: "8 min read", cta: "Read the Chatterfly Guide \u2192" },
@@ -13665,6 +13666,126 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <p style="line-height:1.8;">Gemini 4 Live points at where voice AI is going: from answering questions to holding a conversation, and from waiting to be asked to noticing things itself. The 0.39-second latency is the number that matters most — once voice answers arrive instantly, the pause that made AI feel robotic starts to disappear, and every other voice product has to match that speed or feel slow.</p>
 <p style="line-height:1.8;">There is a number behind that shift. Google reports 0.39 seconds to first audio and a 79.6% Tau Voice v2 score, up from 65.1% on Gemini 3.8 Live. When the fastest voice model also gets smarter, the bar for every voice tool — including simple text-to-speech — moves up with it.</p>
 <p style="line-height:1.8;">And there is a practical link. You do not need a live voice model to hear what good synthetic speech sounds like today. If your job is turning a script into audio — a voiceover, a narration, a podcast intro — the fastest route is still a plain text-to-speech tool, and the same loop applies: write, listen, fix, listen again.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a voiceover line — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/higgs-tts-3-1-explained": {
+    title: `Higgs TTS 3.1 Explained: 197 Languages, 76ms Voice`,
+    h1: `Higgs TTS 3.1 Explained: 197 Languages, 76ms Voice`,
+    ogImage: "/images/blog/higgs-tts-3-1-explained/higgs-hero.webp",
+    metaDesc: `Boson AI’s Higgs TTS 3.1 speaks 197 languages, starts in 76ms and tops Cekura’s naturalness chart. What it is, what it costs, and how to try TTS free.`,
+    category: "Guides",
+    readingTime: "9 min read",
+    faqs: [{"q": "What is Higgs TTS 3.1?", "a": "Higgs TTS 3.1 is Boson AI\u2019s text-to-speech model, launched in December 2026 and built for live voice agents. It speaks while a language model is still writing, starts audio in 76 milliseconds, covers 197 languages, and streams word timestamps so an agent knows exactly what the caller heard when they interrupt."}, {"q": "How fast is Higgs TTS 3.1?", "a": "Boson reports 76 milliseconds to first sound after the last word, against 131 milliseconds for ElevenLabs v4 Turbo. In a streamed voice-agent call, first audio arrives after 0.67 seconds, compared with 2.35 seconds if the same reply is sent as one finished request."}, {"q": "How many languages does Higgs TTS 3.1 speak?", "a": "It speaks 197 languages, with 110 of them benchmarked. Boson reports 92.1% accuracy on its Higgs-Multilingual test, which covers those 110 languages, and 12% fewer word errors than the next-best of the 9 systems it tested. The other 87 languages are supported but not measured the same way, so test your language in Voice Studio first."}, {"q": "How much does Higgs TTS 3.1 cost?", "a": "Boson\u2019s API billed $15 per million input characters for Higgs TTS 3, and 3.1 runs on the same API with only the model name changed, so the same rate is expected. New accounts get a $10 trial credit. Confirm the current rate on Boson\u2019s pricing page before building on it."}, {"q": "Is Higgs TTS 3.1 better than Fish Audio S3 Pro?", "a": "It depends on the job. Higgs TTS 3.1 leads on speed and naturalness \u2014 76ms first sound and #1 of 36 on Cekura\u2019s naturalness benchmark. Fish Audio S3 Pro, launched the same week, is the sharper tool for reading names, numbers, dates and addresses correctly."}, {"q": "Where can I try Higgs TTS 3.1?", "a": "It is available now in Boson\u2019s Voice Studio, where you can type a sentence, pick a voice and listen with no code, and through the API by setting the model to higgs-tts-3.1. The API works with the OpenAI SDK pointed at https://api.boson.ai/v1."}],
+    datePublished: "December 4, 2026",
+    dateModified: "December 4, 2026",
+    content: `<p style="line-height:1.8;">Higgs TTS 3.1 is Boson AI’s new text-to-speech model, launched in December 2026, built for voice agents rather than for reading articles aloud. It speaks 197 languages, starts making sound 76 milliseconds after the last word arrives, and ranks first of 36 models for naturalness on Cekura’s TTS benchmark. It is available now through Boson’s Voice Studio and API.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Higgs TTS 3.1 in One Box</h2><p style="margin:0; line-height:1.7;">Higgs TTS 3.1 is a text-to-speech model from Boson AI, released in December 2026, designed for live voice agents. Instead of waiting for a full reply, it speaks while your language model is still writing — first audio in 76ms — and it knows exactly what the caller heard when they interrupt. It covers 197 languages with 110 benchmarked, keeps the tag controls for emotion and pace from Higgs TTS 3, and works through the same API, so existing code only needs the model name changed.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What Higgs TTS 3.1 actually is</h2>
+<img src="/images/blog/higgs-tts-3-1-explained/higgs-hero.webp" alt="Higgs TTS 3.1 explained - a phone handset with a gold sound wave streaming out beside a fast clock" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Most text-to-speech models are built for the same job: take a finished block of text and read it out cleanly. That works fine for audiobooks and voiceovers. It breaks down on a phone call, where the reply is still being written while the caller is waiting in silence.</p>
+<p style="line-height:1.8;">Higgs TTS 3.1 is built for that second job. Its headline feature is not a voice or a language count — it is a speech WebSocket that takes language-model tokens as they arrive and starts speaking at the first clause. Boson puts the difference in plain numbers: in their example, first audio arrives after 0.67 seconds streamed, against 2.35 seconds if the same reply is sent as one finished POST. On a live call, that is the gap between a conversation and a voicemail.</p>
+<p style="line-height:1.8;">The second feature is what happens when the caller cuts in, which callers do constantly. Streaming word timestamps tell the agent exactly which tokens finished playing, so the next turn starts from what the caller actually heard — not from the full reply the model wrote. Until this release, timestamps only came with the finished clip; asking for them on a stream returned an error. Now they stream with the audio, on long input, with normalisation on.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The numbers that matter</h2>
+<p style="line-height:1.8;">Boson tested the model through its own production API against eight other systems on one harness and one scorer. The headline figures, all from that launch post:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>76ms to first sound</strong> after the last word, against 131ms for ElevenLabs v4 Turbo.</li>
+<li style="margin-bottom:6px;"><strong>#1 of 36 for naturalness</strong> on Cekura’s independent TTS benchmark, with leaderboard data dated 2 December 2026.</li>
+<li style="margin-bottom:6px;"><strong>Fewest word errors of the 9 systems tested</strong> — 12% fewer than the next best, and 92.1% accuracy on Higgs-Multilingual, which covers 110 of the 197 languages it speaks.</li>
+<li style="margin-bottom:6px;"><strong>96.7% average accuracy</strong> across five benchmarks in Boson’s own harness, ahead of Fish Audio S3 Pro at 95.1% and Cartesia Sonic 3.6 at 91.4%.</li></ul>
+<p style="line-height:1.8;">Boson sums up the trade-off in its own words: “no model reads more accurately, and every model that starts sooner reads less accurately.” That is a vendor claim about its own benchmark, and the accuracy table is Boson’s own harness — but the naturalness ranking comes from Cekura, which tested 36 models independently, so the two strongest claims do not both rest on Boson’s word.</p>
+<p style="line-height:1.8;">The honest caveat is that speed and accuracy numbers always depend on the test. Cekura’s test used 104 sentences a phone agent would say, each read three times, with text sent word by word — a fair test for a voice agent, and a narrow one for anyone judging audiobook narration. If your job is reading a finished script aloud, these numbers matter less than how the voice sounds on your text.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>197 languages, 110 of them benchmarked</h2>
+<p style="line-height:1.8;">The language count is the other headline: 197 languages spoken, with 110 of them benchmarked. Boson shades a world map by the share of each country’s people who speak a benchmarked language, using Unicode CLDR figures — second-language speakers count, so those shares are upper estimates, and Boson says so itself.</p>
+<p style="line-height:1.8;">For most users the count matters less than the coverage of the languages they actually need. The benchmarked set is where the accuracy claims hold; the other 87 languages are supported but not measured in the same way. If you work in a less common language, try a sample in Voice Studio before trusting the headline number.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Tags, voices and longer input</h2>
+<p style="line-height:1.8;">Higgs TTS 3.1 keeps the control tags from Higgs TTS 3, including 21 emotions, and they combine more smoothly now. One small change: a sound-effect tag no longer needs the sound spelled out after it — &lt;|sfx:laughter|&gt; on its own is enough. Speed tags, pauses and delivery tags can be combined mid-line, and &lt;|reset|&gt; returns to neutral.</p>
+<p style="line-height:1.8;">Ten preset voices are new and work only with 3.1: adam, alex, becky, celine, erik, jonah, lindsey, mary, murdock and ruskin. Code written for Higgs TTS 3 works as it is — only the model name changes — and the API stays OpenAI SDK compatible at https://api.boson.ai/v1.</p>
+<p style="line-height:1.8;">Long input gets a real upgrade too. The model holds its quality for up to 60 seconds of audio per chunk, up from about 225 characters in Higgs TTS 3, and a request with streaming on takes up to 50,000 characters. That matters for agents that read long confirmations or summaries without breaking them into pieces first.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Higgs TTS 3.1 vs the field</h2>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Higgs TTS 3.1</th>
+<th style="padding:10px; color:var(--color-primary-on);">Fish Audio S3 Pro</th>
+<th style="padding:10px; color:var(--color-primary-on);">ElevenLabs v4 Turbo</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Launched</td>
+<td style="padding:10px;">Dec 2026</td>
+<td style="padding:10px;">2 Dec 2026</td>
+<td style="padding:10px;">2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Languages</td>
+<td style="padding:10px;">197 (110 benchmarked)</td>
+<td style="padding:10px;">Expressive set</td>
+<td style="padding:10px;">32+</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">First sound</td>
+<td style="padding:10px;">76ms</td>
+<td style="padding:10px;">Built for live agents</td>
+<td style="padding:10px;">131ms</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Accuracy (Boson’s harness)</td>
+<td style="padding:10px;">96.7%</td>
+<td style="padding:10px;">95.1%</td>
+<td style="padding:10px;">Not in this table</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Naturalness (Cekura)</td>
+<td style="padding:10px;">#1 of 36</td>
+<td style="padding:10px;">Not ranked here</td>
+<td style="padding:10px;">Not ranked here</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Best for</td>
+<td style="padding:10px;">Live voice agents</td>
+<td style="padding:10px;">Accurate number/address reading</td>
+<td style="padding:10px;">General TTS + voice agents</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">The accuracy column is Boson’s own harness, so read it as a vendor comparison, not an independent verdict. The naturalness column is Cekura’s independent benchmark, and that is where Higgs 3.1’s lead is hardest to argue with. Fish Audio S3 Pro, launched the same week, is the sharper tool for reading names, numbers, dates and addresses correctly — it topped Artificial Analysis’ Pronunciation Robustness test at 95.8%.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Price: what it actually costs</h2>
+<p style="line-height:1.8;">Boson’s API billed $15 per million input characters for Higgs TTS 3, and 3.1 runs on the same API with only the model name changed, so the same rate is the reasonable expectation — but Boson’s launch post does not restate pricing, so confirm the current rate on their pricing page before you build anything on it. There is a $10 trial credit for new accounts, which is enough to test the streaming and timestamp behaviour properly.</p>
+<p style="line-height:1.8;">The weights question matters if you wanted to self-host. Higgs TTS 3 shipped open weights for research and non-commercial use, with a commercial licence needed for products. The 3.1 launch post does not say the new weights are open, so do not assume they are — treat 3.1 as an API model until Boson says otherwise.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What Higgs TTS 3.1 is not — yet</h2>
+<p style="line-height:1.8;">A fair scorecard, because launch posts always sound better than the product:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>It is days old.</strong> Launched in December 2026, so there is no independent long-term testing yet beyond Cekura’s benchmark. The 76ms and accuracy figures are Boson’s measurements on its own harness.</li>
+<li style="margin-bottom:6px;"><strong>It is a voice-agent model, not a general TTS tool.</strong> If you need a clean MP3 of a script read aloud — a voiceover, an audiobook chapter, a narration — a simple text-to-speech tool is still the faster, cheaper route. Higgs 3.1 earns its keep when the text is being written live and the caller might interrupt.</li>
+<li style="margin-bottom:6px;"><strong>The licence is unclear for 3.1.</strong> The 3.0 weights were research and non-commercial only; nothing in the launch post confirms the same for 3.1. Check before building a product on it.</li>
+<li style="margin-bottom:6px;"><strong>197 languages is a headline, not a guarantee.</strong> Only 110 are benchmarked. Test your language in Voice Studio first.</li></ul>
+<p style="line-height:1.8;">None of that makes it uninteresting. It makes it the model to watch if you build voice agents — and the benchmark to beat if you build anything that speaks.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Why this matters for text-to-speech users</h2>
+<img src="/images/blog/higgs-tts-3-1-explained/higgs-mid.webp" alt="The Higgs TTS 3.1 flow in three panels - text still being written, a speaker starting at the first clause, and scissors cutting the reply where the caller interrupted" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Higgs TTS 3.1 points at where voice AI is going: from reading finished text to speaking while the reply is still being written, and from guessing what the caller heard to knowing it exactly. The 76ms first sound is the number that matters most — once a voice agent answers that fast, the pause that made AI calls feel robotic starts to disappear, and every other voice product has to match that speed or feel slow.</p>
+<p style="line-height:1.8;">There is a number behind that shift. Boson reports 76 milliseconds to first sound and the top naturalness score of 36 models on Cekura’s benchmark, dated 2 December 2026. When the fastest voice model is also the most natural-sounding one in independent testing, the bar for every voice tool — including simple text-to-speech — moves up with it.</p>
+<p style="line-height:1.8;">And there is a practical link. You do not need a voice-agent API to hear what good synthetic speech sounds like today. If your job is turning a script into audio — a voiceover, a narration, a podcast intro — the fastest route is still a plain text-to-speech tool, and the same loop applies: write, listen, fix, listen again.</p>
 <p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a voiceover line — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
