@@ -419,6 +419,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (downloadBtn) downloadBtn.disabled = true;
     if (pauseBtn) pauseBtn.disabled = true;
     if (stopBtn) stopBtn.disabled = true;
+    // Dead-click fix 2026-12-05: hide player controls again until the new
+    // generation succeeds (style.css keeps them display:none without .audio-ready)
+    [pauseBtn, stopBtn, downloadBtn].forEach(btn => { if (btn) btn.classList.remove('audio-ready'); });
     if (audioPlayer) audioPlayer.pause();
     resetReadAlong(); // Read-Along: new generation never auto-starts highlighting
     if (soundwave) {
@@ -650,6 +653,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (pauseBtn) pauseBtn.disabled = false;
     if (stopBtn) stopBtn.disabled = false;
     if (downloadBtn) downloadBtn.disabled = false;
+    // Dead-click fix 2026-12-05: audio exists now — reveal the player controls
+    [pauseBtn, stopBtn, downloadBtn].forEach(btn => { if (btn) btn.classList.add('audio-ready'); });
   }
 
   // === Read-Along: word-by-word highlighting (toggle-gated, hidden by default) ===
