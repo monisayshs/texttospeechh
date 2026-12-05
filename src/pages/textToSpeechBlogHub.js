@@ -9,6 +9,7 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/fish-audio-s3-pro-explained", title: "Fish Audio S3 Pro Explained: 95.8% Pronunciation", category: "Guides", readingTime: "8 min read", cta: "Read the Fish Audio S3 Pro Guide \u2192" },
   { slug: "text-to-speech/blog/higgs-tts-3-1-explained", title: "Higgs TTS 3.1 Explained: 197 Languages, 76ms Voice", category: "Guides", readingTime: "9 min read", cta: "Read the Higgs TTS 3.1 Guide \u2192" },
   { slug: "text-to-speech/blog/gemini-4-live-explained", title: "Gemini 4 Live Explained: 0.39s Voice, 70+ Languages", category: "Guides", readingTime: "8 min read", cta: "Read the Gemini 4 Live Guide \u2192" },
   { slug: "text-to-speech/blog/seed-tts-3-explained", title: "Seed TTS 3.0 Explained: 82 Tags, 1,000 Voices", category: "Guides", readingTime: "8 min read", cta: "Read the Seed TTS 3.0 Guide →" },
@@ -13787,6 +13788,127 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <p style="line-height:1.8;">There is a number behind that shift. Boson reports 76 milliseconds to first sound and the top naturalness score of 36 models on Cekura’s benchmark, dated 2 December 2026. When the fastest voice model is also the most natural-sounding one in independent testing, the bar for every voice tool — including simple text-to-speech — moves up with it.</p>
 <p style="line-height:1.8;">And there is a practical link. You do not need a voice-agent API to hear what good synthetic speech sounds like today. If your job is turning a script into audio — a voiceover, a narration, a podcast intro — the fastest route is still a plain text-to-speech tool, and the same loop applies: write, listen, fix, listen again.</p>
 <p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a voiceover line — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/fish-audio-s3-pro-explained": {
+    title: `Fish Audio S3 Pro Explained: 95.8% Pronunciation`,
+    h1: `Fish Audio S3 Pro Explained: The TTS Model Built to Read Messy Text Right`,
+    ogImage: "/images/blog/fish-audio-s3-pro-explained/fish-audio-s3-pro-hero.webp",
+    metaDesc: `Fish Audio S3 Pro explained: 95.8% pronunciation accuracy, 80ms first sound, $15 per million bytes and a free tier — and how it compares with Higgs TTS 3.1.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "What is Fish Audio S3 Pro?", "a": "Fish Audio S3 Pro is Fish Audio’s flagship text-to-speech model, launched on 2 December 2026 and available in the API as s3-pro. It is built for live voice agents: it reads names, numbers, dates, codes and addresses the way a person would, starts speaking almost at once, and stays natural over a long call."}, {"q": "How accurate is Fish Audio S3 Pro?", "a": "On Artificial Analysis’ Pronunciation Robustness benchmark, human reviewers judged 95.8% of S3 Pro’s hard spans correct — the top score, ahead of ElevenLabs v4 at 91.7% and S2.1 Pro at 88.1%. It also scored 100% on Cekura’s voice-agent test, which checks the phone numbers, prices and codes agents actually say."}, {"q": "How much does Fish Audio S3 Pro cost?", "a": "Production access costs $15.00 per million UTF-8 bytes, the same price as S2.1 Pro, and Fish Audio estimates one million bytes makes about 12 hours of English speech. The s3-pro-free endpoint serves the same model at no cost until 31 December 2026, without the production guarantees, so you can test your hardest lines before paying anything."}, {"q": "How many languages does Fish Audio S3 Pro support?", "a": "It lists 68 languages, but the full context-aware normalisation that reads messy text correctly covers 11 languages at native tier. Another 29 sit in fluent and conversational tiers, and only 28 are in the extended tier aimed at short phrases. Test a real script before trusting the headline number for your language."}, {"q": "Is Fish Audio S3 Pro better than Higgs TTS 3.1?", "a": "They solve different halves of the live-call problem. S3 Pro leads where the text is hostile — names, numbers, codes — with 95.8% pronunciation accuracy and 80ms to first sound. Higgs TTS 3.1 leads on language count with 197 languages and on naturalness. Pick S3 Pro for messy data, Higgs for reach and sound."}, {"q": "Where can I try Fish Audio S3 Pro?", "a": "Inside Fish Audio’s API: set the model header to s3-pro for production, or to s3-pro-free to test the same model with no payment needed. Fish Audio’s own app and website also run it. If you want to hear what any text-to-speech voice does with your own messy text first, a free browser tool works too."}],
+    datePublished: "December 5, 2026",
+    dateModified: "December 5, 2026",
+    content: `<p style="line-height:1.8;">Fish Audio S3 Pro is Fish Audio’s new flagship text-to-speech model, launched on 2 December 2026, built for live voice agents rather than for reading finished scripts aloud. It scores 95.8% on Artificial Analysis’ Pronunciation Robustness test, starts speaking in about 80 milliseconds, and costs the same $15 per million bytes as S2.1 Pro — with a free endpoint that serves the same model.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Fish Audio S3 Pro in One Box</h2><p style="margin:0; line-height:1.7;">Fish Audio S3 Pro is a text-to-speech model built for live voice agents, launched on 2 December 2026. It scores 95.8% on Artificial Analysis’ Pronunciation Robustness test — the highest score published — starts speaking in about 80 milliseconds, and costs $15 per million bytes, with a free s3-pro-free endpoint for testing. Its bet: in a live call, the words that matter most are the messy ones — order numbers, names, prices, email addresses — and it reads those right.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What Fish Audio S3 Pro actually is</h2>
+<img src="/images/blog/fish-audio-s3-pro-explained/fish-audio-s3-pro-hero.webp" alt="Fish Audio S3 Pro explained - a phone handset with a gold sound wave flowing toward an order tag, for reading live call data correctly" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Most text-to-speech launches compete on how human the voice sounds. S3 Pro competes on something narrower and, for a phone call, more important: whether the voice reads the text in front of it correctly. Fish Audio’s own launch post opens with the pitch in plain words: “S3 Pro is our new flagship text-to-speech model. It is built for the place where a wrong word costs the most: a live call.”</p>
+<p style="line-height:1.8;">That framing matters because of what a voice agent actually reads. A finished script is clean. A live call is not. The agent reads text it has never seen before — an order number, a street address, a refund of $1,249.50, a medication name, an email address spelled out for a caller. Most of a sentence is easy for any modern model. The call goes wrong on the one part that is not, and the caller hears the mistake, not the average.</p>
+<p style="line-height:1.8;">S3 Pro is Fish Audio’s answer to that failure mode. It is a hosted API model — set the model header to s3-pro — and it carries over the controls Fish Audio users already know from S2.1 Pro: square-bracket direction such as [warm, reassuring], paired tags such as whisper markers, multi-speaker dialogue in a single request, and instant voice cloning from a short clip. Switching from S2.1 Pro is one header change. It is not open-weight: the model is available through Fish Audio’s API only.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The numbers that matter</h2>
+<p style="line-height:1.8;">Four figures carry the launch. Each is Fish Audio’s own reported number or an independent benchmark’s, and each has a limit worth knowing.</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>95.8% Pronunciation Robustness.</strong> Artificial Analysis puts hard spans into English sentences — brand and technical names, words whose reading depends on context, shorthand such as numbers, dates and units, and exact sequences such as codes, file paths and emails — and human reviewers check each span. S3 Pro scored 95.8% overall, first on the board: ahead of ElevenLabs v4 at 91.7%, Fish Audio’s own S2.1 Pro at 88.1% and Cartesia Sonic 3.6 at 74.4%. The biggest gains over S2.1 Pro are on exact sequences (91.1%, up from 79.4%) and on context-dependent words (97.1%, up from 86.1%). The limit: the test is English. It proves the model reads hard English text, not that it reads hard text in every language it lists.</li>
+<li style="margin-bottom:6px;"><strong>100% on Cekura’s voice-agent benchmark.</strong> Cekura tests models on the sentences a voice agent actually says — phone numbers and prices, codes and addresses, medical terms — and transcribes the audio back with independent speech-to-text systems. A hard part counts only when it was heard right. S3 Pro scored 100% in every category, the top score; S2.1 Pro and Drama 3 scored 97.3%. One caution: the top four models on that benchmark all tie at 100%, so the test may simply be too easy at the top end to separate them.</li>
+<li style="margin-bottom:6px;"><strong>About 40ms to first audio at the server, 80ms to a caller’s ear.</strong> Fish Audio reports a median server-side time to first audio of about 40 milliseconds with its low-latency setting. Measured from US West over the public internet — the number a caller actually experiences — S3 Pro’s first audible sound lands at 80 milliseconds, against 169 milliseconds for S2.1 Pro. Fish Audio also reports a throughput of 158 characters per second, about twice the speed of its sibling Drama 3, which manages 78. The limit: these are Fish Audio’s own measurements on its own test setup, not an independent lab’s.</li>
+<li style="margin-bottom:6px;"><strong>Tied for first on Artificial Analysis’ Speech Arena</strong>, with an Elo of 1,342 from more than 1,000 votes — listeners choosing between two voices blind put it in the top group, sharing a rank range of 1–4 with Qwen, ElevenLabs v4 Turbo and ElevenLabs v4. That is the naturalness check: accuracy did not come at the cost of sounding robotic.</li></ul>
+<p style="line-height:1.8;">Taken together, the pattern is consistent. This is not a model claiming to be the most expressive or the most multilingual. It is a model claiming to be the most reliable reader of difficult text at call speed — and on the published evidence, that claim holds up.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What “context-aware normalisation” means in practice</h2>
+<p style="line-height:1.8;">“Normalisation” is the unglamorous step where written text becomes speakable text. Raw application data is full of things no human would read literally: 12/02, $1,249.50, Rx #A7-3051, ext. 42, care@brightline-dental.com. Somebody — or some model — has to decide that 12/02 is “December second” in a US call and not “twelve slash zero two”, that $1,249.50 is “one thousand two hundred forty-nine dollars and fifty cents”, and that the email is read as “care at brightline dash dental dot com”.</p>
+<p style="line-height:1.8;">Older pipelines make you do that work yourself, pre-processing every string before it reaches the voice. S3 Pro’s pitch is that you send the text exactly as your application already has it — digits, symbols, emails, abbreviations — and the model uses the sentence around each hard part to decide how to read it. Fish Audio’s launch examples lean on the hardest cases they could write: a finance line where “10” appears twelve times and is read twelve different ways — as a date, a percentage, a price, seconds, part of a form name, a fraction, millions, years and basis points — and a healthcare line mixing a doctor’s name, a street address, a prescription code and a phone extension. Each take, Fish Audio says, is straight from the API with default settings: no markup, no spelling out, no retakes.</p>
+<p style="line-height:1.8;">The honest limit is the language list. S3 Pro lists 68 languages in four tiers, but the full normalisation that reads messy text correctly covers the 11 native-tier languages. Below them sit 15 fluent and 14 conversational languages, and only 28 are in the extended tier aimed at short phrases. If your callers speak one of the 11, the headline accuracy applies. If they speak one of the other 57, test a real call script before trusting the number.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Price: what it actually costs</h2>
+<p style="line-height:1.8;">Production access to s3-pro costs $15.00 per million UTF-8 bytes — the same price as S2.1 Pro, so existing Fish Audio users get the accuracy jump at no extra cost. One billing detail is easy to miss: Fish Audio charges per byte of UTF-8 text, not per character. For plain English the two are nearly the same, but text in scripts such as Hindi, Arabic or Chinese uses multiple bytes per character, so the same call costs more per spoken word in those languages. Fish Audio estimates one million bytes makes about 12 hours of English speech. The production guarantees callers care about — time-to-first-audio, data-processing and zero-data-retention commitments — come only under an enterprise agreement, not on the standard endpoint.</p>
+<p style="line-height:1.8;">There is also a free way in. The s3-pro-free endpoint serves the same model at no cost, without those guarantees, and it runs through 31 December 2026 — enough to test your hardest lines before paying. That is the right way to judge this model: not on a demo sentence, but on your own order numbers, names and addresses.</p>
+<p style="line-height:1.8;">Two more launch-week facts complete the picture. S3 Pro is a closed, API-only model — there are no weights to download, unlike Fish Audio’s Drama 3, released on 13 October 2026 with open weights and the architecture S3 Pro shares. And the older S1 model retires on 31 December 2026: requests sent to it after that date are served by s3-pro, so S1 users are being migrated onto this model whether they planned it or not. S2.1 Pro, meanwhile, stays available as Fish Audio’s default model.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Fish Audio S3 Pro vs the field</h2>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Fish Audio S3 Pro</th>
+<th style="padding:10px; color:var(--color-primary-on);">Higgs TTS 3.1</th>
+<th style="padding:10px; color:var(--color-primary-on);">ElevenLabs v4</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Launched</td>
+<td style="padding:10px;">2 Dec 2026</td>
+<td style="padding:10px;">Dec 2026</td>
+<td style="padding:10px;">2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Built for</td>
+<td style="padding:10px;">Live voice agents</td>
+<td style="padding:10px;">Live voice agents</td>
+<td style="padding:10px;">General TTS + agents</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Pronunciation (Artificial Analysis)</td>
+<td style="padding:10px;">95.8%</td>
+<td style="padding:10px;">Not ranked here</td>
+<td style="padding:10px;">91.7%</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">First audible sound</td>
+<td style="padding:10px;">80ms (Fish US West test)</td>
+<td style="padding:10px;">76ms (Boson test)</td>
+<td style="padding:10px;">275ms (v4 Turbo, Fish US West test)</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Languages</td>
+<td style="padding:10px;">68 (11 native-tier)</td>
+<td style="padding:10px;">197 (110 benchmarked)</td>
+<td style="padding:10px;">90+</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Price</td>
+<td style="padding:10px;">$15 per 1M bytes</td>
+<td style="padding:10px;">$15 per 1M chars (expected)</td>
+<td style="padding:10px;">$80 per 1M chars (v4)</td>
+</tr>
+<tr>
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Open weights</td>
+<td style="padding:10px;">No — API only</td>
+<td style="padding:10px;">Unclear for 3.1</td>
+<td style="padding:10px;">No</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">Read the table as a guide to jobs, not a ranking — and one caution on the speed row: those figures come from different makers’ own tests (Fish Audio’s US West run, Boson’s harness), so treat them as ballparks, not a head-to-head. Higgs TTS 3.1, launched the same week, leads on language count and naturalness. S3 Pro leads on the one axis neither rival is even measured on in public: whether the hard words come out right. ElevenLabs v4 remains the established all-rounder with the deepest platform around it — and it costs about five times more per character. If your text is clean and your scripts are written by humans, all three will sound fine. If your text is machine-generated data read aloud live, S3 Pro is the one built for exactly that.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What S3 Pro is not — yet</h2>
+<p style="line-height:1.8;">A launch post is a claim, not a verdict. Four things S3 Pro does not settle:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>68 languages is a headline, not a guarantee.</strong> Only 11 get the full native-tier normalisation; 15 more sit in the fluent tier, 14 in conversational, and only 28 are extended tier, aimed at short phrases — test your language with a real script first.</li>
+<li style="margin-bottom:6px;"><strong>The speed numbers are the maker’s own.</strong> The 40ms server figure and the 80ms US West figure come from Fish Audio’s test setup. They are plausible and specific, but no independent lab has published the same measurement yet.</li>
+<li style="margin-bottom:6px;"><strong>Per-byte billing quietly raises non-English costs.</strong> A Hindi or Arabic call burns through a million bytes faster than an English one. The $15 headline is an English price.</li>
+<li style="margin-bottom:6px;"><strong>It is closed and hosted.</strong> No weights, no self-hosting. Teams that need the model inside their own walls — or that cannot send call text to a third-party API — are not this launch’s audience.</li></ul>
+<p style="line-height:1.8;">None of that undoes the central result. On the one benchmark that measures reading hard text correctly, S3 Pro is first, and the margin over its own predecessor is wide. The open question is only how much of that lead survives contact with your language, your data and your callers.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Why this matters for text-to-speech users</h2>
+<img src="/images/blog/fish-audio-s3-pro-explained/fish-audio-s3-pro-mid.webp" alt="The Fish Audio S3 Pro flow in three panels - a messy document with a price tag, a speaker with a sound wave, and a tick in a circle for text read correctly" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">S3 Pro launched the same week as a wave of voice-agent tooling — Fish Audio shipped a streaming transcription model alongside it, and the model is wired into the major voice-agent platforms from day one. That is not a coincidence. The industry’s centre of gravity is moving from “a voice that sounds nice reading a script” to “a voice that survives a live conversation with real data in it”. S3 Pro is the clearest statement of that shift so far: a flagship model whose headline feature is not emotion, not cloning, not even speed — but reading.</p>
+<p style="line-height:1.8;">For anyone building or buying a voice agent, the practical lesson is to change what you test. Do not audition models on a polished paragraph. Audition them on your ugliest real text: your longest order numbers, your customers’ actual names, your prices with tax included, an email address read over a bad phone line. That is the test S3 Pro was built to pass, and it is the test your callers will run on whichever model you choose.</p>
+<p style="line-height:1.8;">And if you are not building anything — if you just need text read aloud well — the same shift reaches you. The models competing to read messy text right are the ones that will read your documents, articles and messages back to you with fewer stumbles over the numbers and names inside them.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste your messiest real text — an order confirmation, a bill, a page of names and numbers — into our <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear how a modern voice handles it, no signup needed.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
   }
