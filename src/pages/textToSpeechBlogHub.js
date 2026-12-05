@@ -197,16 +197,22 @@ function getBlogHubPage() {
       <div style="margin: 10px 0 30px; padding: 20px 22px; background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-radius: 12px;">
         <h3 style="margin: 0 0 10px; font-size: 1.05em;">Browse voices by language</h3>
         <p style="margin: 0; line-height: 2;">
-          <a href="${DOMAIN}/language/english" style="color:var(--color-primary);">English</a> &middot;
-          <a href="${DOMAIN}/language/hindi" style="color:var(--color-primary);">Hindi</a> &middot;
-          <a href="${DOMAIN}/language/urdu" style="color:var(--color-primary);">Urdu</a> &middot;
           <a href="${DOMAIN}/language/arabic" style="color:var(--color-primary);">Arabic</a> &middot;
-          <a href="${DOMAIN}/language/spanish" style="color:var(--color-primary);">Spanish</a> &middot;
+          <a href="${DOMAIN}/language/chinese" style="color:var(--color-primary);">Chinese</a> &middot;
+          <a href="${DOMAIN}/language/dutch" style="color:var(--color-primary);">Dutch</a> &middot;
+          <a href="${DOMAIN}/language/english" style="color:var(--color-primary);">English</a> &middot;
           <a href="${DOMAIN}/language/french" style="color:var(--color-primary);">French</a> &middot;
           <a href="${DOMAIN}/language/german" style="color:var(--color-primary);">German</a> &middot;
+          <a href="${DOMAIN}/language/hindi" style="color:var(--color-primary);">Hindi</a> &middot;
+          <a href="${DOMAIN}/language/italian" style="color:var(--color-primary);">Italian</a> &middot;
           <a href="${DOMAIN}/language/japanese" style="color:var(--color-primary);">Japanese</a> &middot;
+          <a href="${DOMAIN}/language/korean" style="color:var(--color-primary);">Korean</a> &middot;
+          <a href="${DOMAIN}/language/persian" style="color:var(--color-primary);">Persian</a> &middot;
           <a href="${DOMAIN}/language/portuguese" style="color:var(--color-primary);">Portuguese</a> &middot;
-          <a href="${DOMAIN}/language/italian" style="color:var(--color-primary);">Italian</a>
+          <a href="${DOMAIN}/language/russian" style="color:var(--color-primary);">Russian</a> &middot;
+          <a href="${DOMAIN}/language/spanish" style="color:var(--color-primary);">Spanish</a> &middot;
+          <a href="${DOMAIN}/language/turkish" style="color:var(--color-primary);">Turkish</a> &middot;
+          <a href="${DOMAIN}/language/urdu" style="color:var(--color-primary);">Urdu</a>
         </p>
       </div>
 
