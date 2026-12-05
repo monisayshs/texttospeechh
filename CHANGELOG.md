@@ -28,6 +28,12 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Changed (2026-12-05, daily SEO improvement batch — report section 3, item 5 + keyword pick 5)
+
+- **Blog hub language list now covers all 16 language pages:** the "Browse voices by language" section on `/text-to-speech/blog` listed only 10 languages — Russian (GSC position 91), Persian (the site's #2 page by GA4, 23 users/7d), Turkish, Chinese, Dutch and Korean had no hub link at all. All six added, list reordered alphabetically (Arabic → Urdu). Verified: the 16 links match `LANGUAGE_PROFILES` in `src/seo/programmaticPages.js` exactly, all 16 routes render 200 locally.
+- **AI audiobook generator guide refreshed:** the "AI disclosure" trap now links the live `audible-ai-audiobook-features` guide ("Our Audible AI audiobooks guide explains what Audible currently asks authors to disclose") instead of leaving the rule as a vague "check the policy" — the Audible article (published 30 Nov) is the concrete source for that rule. `dateModified` → December 5, 2026. Thor PASS on all 5 checks (report `~/workspace/thor/reports/daily-improvement-2026-12-05.md`); no new article, no URL/redirect change, no fabricated claim. Commits ece468c + 02ebec0, pushed, live-verified with cache-bust (hub 200 with all 6 new links, guide 200 with Audible link + new dateModified). Thor notes parked for a later sweep: (1) the hub language list is hand-written — generate it from `LANGUAGE_PROFILES` so a 17th language cannot drift again; (2) "15 languages" still appears in places (e.g. best-ai-voices FAQ Q6) while the site now has 16 language pages — verify the count before changing copy.
+- Checked first, not changed: the discord / pdf-reader / canva guides DO already link the homepage tool (report item 3 — `href="${DOMAIN}/"` in each), so no edit there; /language/english at GSC position 1.0 with 0 clicks is 3 impressions of noise, no snippet change; a new Persian article (report item 2) is out of scope for this job — no new articles.
+
 ### Fixed (2026-12-05, factual-error sweep — owner: "Theek kardo jaha tumhe kami dekhe")
 
 - **Higgs TTS 3.1 article — ElevenLabs v4 Turbo languages "32+" → "90+"** (comparison table, `src/pages/textToSpeechBlogHub.js`): the 32 figure belongs to ElevenLabs Flash/Turbo v2.5; ElevenLabs' published model specs list v4/v4 Turbo at 90+ languages. The live Fish Audio S3 Pro article already said 90+, so the two live articles disagreed — now consistent. (Same parked follow-up noted in the Fish Audio entry below, now closed.)
