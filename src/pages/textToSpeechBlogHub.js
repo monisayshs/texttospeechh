@@ -9,6 +9,7 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/gradium-new-tts-model-explained", title: "Gradium TTS Explained: New Model, 50ms, Voice Arena #3", category: "Guides", readingTime: "8 min read", cta: "Read the Gradium TTS Guide \u2192" },
   { slug: "text-to-speech/blog/fish-audio-s3-pro-explained", title: "Fish Audio S3 Pro Explained: 95.8% Pronunciation", category: "Guides", readingTime: "8 min read", cta: "Read the Fish Audio S3 Pro Guide \u2192" },
   { slug: "text-to-speech/blog/higgs-tts-3-1-explained", title: "Higgs TTS 3.1 Explained: 197 Languages, 76ms Voice", category: "Guides", readingTime: "9 min read", cta: "Read the Higgs TTS 3.1 Guide \u2192" },
   { slug: "text-to-speech/blog/gemini-4-live-explained", title: "Gemini 4 Live Explained: 0.39s Voice, 70+ Languages", category: "Guides", readingTime: "8 min read", cta: "Read the Gemini 4 Live Guide \u2192" },
@@ -13917,6 +13918,134 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <p style="line-height:1.8;"><strong>Try it free:</strong> paste your messiest real text — an order confirmation, a bill, a page of names and numbers — into our <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear how a modern voice handles it, no signup needed. New to text to speech? Our <a href=\"${DOMAIN}/text-to-speech\" style=\"color:var(--color-primary);\">text to speech guide</a> explains how it works and how to pick a voice.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/gradium-new-tts-model-explained": {
+    title: `Gradium TTS Explained: New Model, 50ms, Voice Arena #3`,
+    h1: `Gradium's New TTS Model Explained: More Natural at the Same 50ms`,
+    ogImage: "/images/blog/gradium-new-tts-model-explained/gradium-new-tts-model-hero.webp",
+    metaDesc: `Gradium TTS explained: the new default model reads 91% of number-heavy sentences right, starts in ~50ms and ranks #3 on Voice Arena. Free tier included.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "What is Gradium's new TTS model?", "a": "Gradium's new text-to-speech model launched on 2 December 2026 and became the default the same day. Every request with model_name set to default, or with no model name, now runs on it, with the same voices and voice IDs as before, including clones. It covers English, French, German, Spanish and Portuguese, and it is built for live voice agents."}, {"q": "How fast is Gradium's new TTS model?", "a": "Gradium puts time to first audio at about 50ms as a product-typical figure. Voice Arena measured a 68ms median from one cloud region, and Artificial Analysis averages 74ms, ranking it first of the 21 models it times. The figures differ because each tester measures from a different place and scope, so read them as a range, not a contradiction."}, {"q": "How accurate is it on numbers and prices?", "a": "Speko tested the model on 198 English sentences full of numbers, dates, currencies and codes, and it read 91% correctly, up from 83% for the previous model — 18 misread sentences instead of 33. That is a vendor-cited third-party test, and it covers English only, so test your own language with a real script before trusting the number."}, {"q": "How much does Gradium TTS cost?", "a": "The free tier gives 20,000 credits a month with no credit card. One credit is one character, so that is roughly 25 minutes of audio, for non-commercial use. Paid plans run from $9 a month for 180,000 credits to $800 for 22 million, which works out at about $36 to $50 per million characters depending on the plan."}, {"q": "Is Gradium's new model better than Fish Audio S3 Pro?", "a": "It depends on the job. Gradium leads on speed at about 50ms to first audio and on the naturalness jump, ranking #3 on Voice Arena. Fish Audio S3 Pro, launched the same day, leads where the text is hostile, scoring 95.8% on Artificial Analysis' Pronunciation Robustness test. Gradium covers 5 languages; S3 Pro lists 68."}, {"q": "Where can I try Gradium's new TTS model?", "a": "It is available now through Gradium's API and Studio — the new model is the default, so any request with model_name set to default or no model name uses it. The free tier needs no credit card. Its on-device sibling Phonon is a separate open-weight model for offline use, not the same model."}],
+    datePublished: "December 6, 2026",
+    dateModified: "December 6, 2026",
+    content: `<p style="line-height:1.8;">Gradium's new text-to-speech model became the default on 2 December 2026. It ranks #3 of 19 real-time models on Voice Arena's US English board, reads 91% of number-heavy sentences correctly, and starts speaking in about 50 milliseconds — with the same voices and voice IDs as before, so existing users got the upgrade without changing a line of code.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Gradium's New Model in One Box</h2><p style="margin:0; line-height:1.7;">Gradium released a new text-to-speech model on 2 December 2026 and made it the default the same day: every request with model_name set to default, or with no model name at all, now runs on it. Blind listener votes on Voice Arena moved it from #8 to #3 of 19 real-time models, Speko measured 91% correct on sentences full of numbers, dates and prices (up from 83%), and Gradium puts time to first audio at about 50ms. It covers English, French, German, Spanish and Portuguese, and a free tier gives 20,000 credits a month with no credit card.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What Gradium actually shipped</h2>
+<img src="/images/blog/gradium-new-tts-model-explained/gradium-new-tts-model-hero.webp" alt="Gradium's new TTS model explained - line number shapes flowing as a sound wave into a stopwatch with a speaker at its centre, for a voice that starts in about 50 milliseconds" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">This was not a new product with a new name. It was a quiet swap under the same API. Gradium's launch post says it plainly: “Today we're releasing a new Text-to-Speech model that pushes the Pareto frontier of latency and quality further: more natural voices at the lowest latency on the market, confirmed by three independent benchmarks.” Starting 2 December, every request runs on the new model, with no change needed on your side — the beta id gradium-tts-beta-202611 now points to the default too.</p>
+<p style="line-height:1.8;">That matters because most model launches ask you to migrate. This one did not. Your voice agents sound more natural and read more accurately, and they still start speaking in about 50ms, according to Gradium. The catch, if you use Gradium, is the other way round: the model changed under you automatically on 2 December, so if you had tuned prompts or pacing around the old model's quirks, test again before assuming nothing moved.</p>
+<p style="line-height:1.8;">Gradium is a young company — founded in September 2025 by the researchers behind Kyutai — and it builds voice AI for real-time use: support agents, clinic assistants, apps that read articles aloud, characters in games. The same company also ships Phonon, its open-weight on-device TTS, which launched on 21 October 2026 and passed 500,000 downloads on Hugging Face by mid-November, by Gradium's own figures page.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The numbers that matter</h2>
+<p style="line-height:1.8;">Three independent benchmarks measured the new model, each with its own method. The figures below are Gradium's launch-post numbers, with the source named each time:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>#3 of 19 on Voice Arena's US English board</strong> — blind, head-to-head votes by native speakers. Elo rose from 1,011 to 1,051, moving the model from #8 to #3 and ahead of ElevenLabs' Eleven v4 Turbo. On Gradium's latency chart, only Cartesia Sonic 3.6 rates higher — and it takes about five times as long to start speaking, at 341ms. Gradium is also top 3 for naturalness on Voice Arena's English, French, Spanish and Portuguese boards.</li>
+<li style="margin-bottom:6px;"><strong>91% on Speko's number-heavy sentences</strong> — 198 English sentences full of numbers, dates, currencies and codes, read correctly 91% of the time, up from 83% for the previous model. That is 18 misread sentences instead of 33. Speko's native listeners also rated the new model +113 Elo more natural on average across five language variants.</li>
+<li style="margin-bottom:6px;"><strong>~50ms to first audio</strong> — Gradium's product-typical figure. Voice Arena measured a 68ms median from one cloud region (gcp-us-central1), and Artificial Analysis averages 74ms and ranks it first of the 21 models it times, by Gradium's figures page. Read those as different measurement scopes, not contradictions.</li>
+<li style="margin-bottom:6px;"><strong>Tied first on Cekura naturalness</strong> — among the 30 voices on Cekura's text-to-speech benchmark, the new model tied for first on naturalness (predicted by UTMOS) and also tied first on reading medical terms and words read from context. That figure comes from a beta dated 21 November, before the launch.</li></ul>
+<p style="line-height:1.8;">Two of those numbers deserve a caveat. The “lowest latency on the market” claim is limited to Voice Arena's US English real-time board — it is not a claim about every voice model everywhere. And Gradium chose which boards and comparisons to show, so the picture is the vendor's best case, fairly measured by third parties but still selected. The numbers still point the same way: this is a real step up in naturalness at the same speed, not a rebrand.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What “more natural at the same speed” means in practice</h2>
+<p style="line-height:1.8;">Latency and naturalness usually pull in opposite directions: the models that sound most human take longest to start. Gradium's claim is that it moved the trade-off itself — Voice Arena's scatter plot shows the same 68ms with 40 Elo more than the previous model. For a voice agent, that combination is the whole job: the caller hears a natural voice almost instantly, and the agent reads the awkward text right.</p>
+<p style="line-height:1.8;">The 91% number is the one that changes real calls. A support agent reads order numbers, appointment dates, prices and phone numbers all day, and every misread costs a “sorry, could you repeat that?” Speko's test is built from exactly that kind of text, and 91% against 83% means roughly half as many misreads as before. It is still not 100% — about one sentence in eleven still goes wrong — so a careful builder still confirms the numbers that matter, but the gap to “good enough” is now small.</p>
+<p style="line-height:1.8;">The honest limit is the language list. Five languages — English, French, German, Spanish and Portuguese — get the new model. If your callers speak anything else, this launch changes nothing for you yet, and the 91% figure is an English-only test. Gradium's other bet, the on-device Phonon model, is the one aimed at wider coverage and offline use, and it runs on its own track.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Price: what it actually costs</h2>
+<p style="line-height:1.8;">Gradium's free tier gives <strong>20,000 credits a month with no credit card</strong>. For text-to-speech, one credit is one character, and a minute of audio typically uses about 750 credits — so the free tier is roughly 25 minutes of audio, with up to 3 custom voices, restricted to non-commercial use. That is enough to test the new model on your real scripts before paying anything — and because the model is the default, the free tier tests the same model paying customers get.</p>
+<p style="line-height:1.8;">Paid plans are credit-based too: $9 a month for 180,000 credits, $39 for 1 million, $299 for 8 million and $800 for 22 million. On Gradium's own pricing page, the effective price per million credits runs from $50 on the smallest plan down to $36 on the largest — so read Gradium TTS as roughly $36 to $50 per million characters, depending on the plan you land on. The free tier is the honest starting point either way: 20,000 credits a month is a real test budget, not a demo.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Gradium's new model vs the field</h2>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Gradium new TTS</th>
+<th style="padding:10px; color:var(--color-primary-on);">Fish Audio S3 Pro</th>
+<th style="padding:10px; color:var(--color-primary-on);">ElevenLabs v4 Turbo</th>
+<th style="padding:10px; color:var(--color-primary-on);">Cartesia Sonic 3.6</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Launched</td>
+<td style="padding:10px;">2 Dec 2026</td>
+<td style="padding:10px;">2 Dec 2026</td>
+<td style="padding:10px;">2026</td>
+<td style="padding:10px;">Aug 2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Built for</td>
+<td style="padding:10px;">Live voice agents</td>
+<td style="padding:10px;">Live voice agents</td>
+<td style="padding:10px;">General TTS + agents</td>
+<td style="padding:10px;">Live voice agents</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Voice Arena (US English, real-time)</td>
+<td style="padding:10px;">#3 of 19, Elo 1,051</td>
+<td style="padding:10px;">Not ranked here</td>
+<td style="padding:10px;">Below Gradium</td>
+<td style="padding:10px;">#1 on the board</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">First audible sound</td>
+<td style="padding:10px;">~50ms (Gradium)</td>
+<td style="padding:10px;">80ms (Fish US West test)</td>
+<td style="padding:10px;">~100ms (ElevenLabs docs)</td>
+<td style="padding:10px;">~90ms (Cartesia)</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Numbers accuracy</td>
+<td style="padding:10px;">91% (Speko, 198 sentences)</td>
+<td style="padding:10px;">95.8% pronunciation (Artificial Analysis)</td>
+<td style="padding:10px;">91.7% pronunciation (Artificial Analysis)</td>
+<td style="padding:10px;">Not ranked here</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Languages</td>
+<td style="padding:10px;">5</td>
+<td style="padding:10px;">68 (11 native-tier)</td>
+<td style="padding:10px;">90+</td>
+<td style="padding:10px;">44</td>
+</tr>
+<tr>
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Free tier</td>
+<td style="padding:10px;">20,000 credits/mo, no card</td>
+<td style="padding:10px;">Free endpoint to 31 Dec 2026</td>
+<td style="padding:10px;">10,000 credits/mo</td>
+<td style="padding:10px;">20,000 credits/mo</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">Read the table as a guide to jobs, not a ranking — and one caution on the speed row: those figures come from different makers' own tests and different measurement scopes, so treat them as ballparks, not a head-to-head. Gradium leads on speed and on the naturalness jump; Fish Audio S3 Pro, launched the same day, leads where the text is hostile, with 95.8% pronunciation; Cartesia leads the blind-vote board; ElevenLabs leads on language count and voice catalogue. The two 2 December launches are rivals only in the sense that both want the same phone call; they are built for different halves of it.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What Gradium's new model is not — yet</h2>
+<p style="line-height:1.8;">A fair scorecard, because launch posts always sound better than the product:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>It is five languages, not fifty.</strong> English, French, German, Spanish and Portuguese get the new model. If your users speak Hindi, Arabic, Japanese or anything outside that list, this launch does not help you — and the 91% number is English-only, so do not assume it travels.</li>
+<li style="margin-bottom:6px;"><strong>It is an API model, not a free tool.</strong> There is a free tier, but no open weights and no self-hosting for the new model — that is Phonon's job, the on-device sibling, which is a different model with different quality. If you wanted to run this exact model on your own servers, you cannot.</li>
+<li style="margin-bottom:6px;"><strong>It is days old.</strong> Launched 2 December 2026, so there is no independent long-term testing yet beyond the three benchmarks Gradium cites. The #3 rank and 91% figure are launch measurements, and other reviewers have not had time to repeat them.</li>
+<li style="margin-bottom:6px;"><strong>The free tier is small.</strong> 20,000 credits a month is about 25 minutes of audio — enough to test, not enough to run a service on. The moment you go past testing, you are on a paid plan.</li></ul>
+<p style="line-height:1.8;">None of that makes it uninteresting. It makes it the model to watch if you build voice agents in one of its five languages — and the benchmark to beat if you build anything that has to sound natural in under a tenth of a second.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Why this matters for text-to-speech users</h2>
+<img src="/images/blog/gradium-new-tts-model-explained/gradium-new-tts-model-mid.webp" alt="The Gradium flow in three panels - a messy document with a price tag, a speaker with a sound wave, and a three-step podium for the number 3 Voice Arena rank" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Gradium's launch points at where voice AI is going: from reading clean scripts beautifully to sounding natural on messy, real-world text, instantly. The number that matters most is the 91% — once a voice agent reads dates, prices and codes right the first time, the “let me spell that for you” loop starts to disappear, and every other voice product has to match that accuracy or feel careless.</p>
+<p style="line-height:1.8;">There is a number behind that shift. Speko's test, cited in Gradium's launch post of 2 December 2026, puts the new model at 91% on number-heavy sentences against 83% for its predecessor — misreads cut from 33 to 18 in a single generation, at the same speed. When accuracy improves that fast without latency moving, the bar for every voice tool — including simple text-to-speech — moves up with it.</p>
+<p style="line-height:1.8;">And there is a practical link. You do not need a voice-agent API to hear what good synthetic speech sounds like today. If your job is turning a script into audio — a voiceover, a narration, a podcast intro — the fastest route is still a plain text-to-speech tool, and the same loop applies: write, listen, fix, listen again.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a voiceover line — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included. New to text to speech? Our <a href=\"${DOMAIN}/text-to-speech\" style=\"color:var(--color-primary);\">text to speech guide</a> explains how it works and how to pick a voice.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
   }
 };
 module.exports = {
