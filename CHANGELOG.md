@@ -28,6 +28,12 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Changed (2026-12-06, daily SEO improvement batch — report section 3, items 1 + 2)
+
+- **Homepage Latest Guides now surfaces the 5 December explainers:** Fish Audio S3 Pro, Higgs TTS 3.1, Gemini 4 Live, Seed TTS 3.0 and Tencent Chatterfly cards added at the top of the grid in `public/index.html` (grid 8 → 13 cards; existing cards untouched). Card titles match the blog hub LIST exactly; one-line descriptions reuse only the articles' own Thor-verified facts (95.8% pronunciation; 197 languages / 76ms; 0.39s / 70+ languages; 82 tags / 1,000 voices; hold Fn and talk). The five articles were live since 1–5 Dec but had no homepage link.
+- **The 5 December explainers now link the /text-to-speech pillar:** each article's closing "Try it free" paragraph gained "New to text to speech? Our text to speech guide explains how it works and how to pick a voice." linking `${DOMAIN}/text-to-speech` (`src/pages/textToSpeechBlogHub.js`). Before this, all five linked only the homepage (Seed: free-text-to-speech) — the pillar at GSC position 95 for "text to speech generator" had zero inbound links from the December launch cluster. Thor PASS on all 6 checks (report `~/workspace/thor/reports/daily-improvement-2026-12-06.md`); no new article, no URL/redirect change, no fabricated claim. Commit 68037ba, pushed, live-verified with cache-bust (homepage 200 with new cards; all 5 articles 200 with the pillar sentence).
+- Checked first, not changed: the Persian tool page ↔ best-Persian article ↔ /language/persian links already exist both ways (report item 3 — no edit needed); pillar title (57 chars) + meta (139 chars) were refreshed 3 Dec and are already free-tool-first. Thor note parked: new links in the JS template literals use the file's existing `\"` escapes — render is identical, style is consistent with the file.
+
 ### Changed (2026-12-05, daily SEO improvement batch — report section 3, item 5 + keyword pick 5)
 
 - **Blog hub language list now covers all 16 language pages:** the "Browse voices by language" section on `/text-to-speech/blog` listed only 10 languages — Russian (GSC position 91), Persian (the site's #2 page by GA4, 23 users/7d), Turkish, Chinese, Dutch and Korean had no hub link at all. All six added, list reordered alphabetically (Arabic → Urdu). Verified: the 16 links match `LANGUAGE_PROFILES` in `src/seo/programmaticPages.js` exactly, all 16 routes render 200 locally.
