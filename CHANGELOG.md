@@ -28,6 +28,10 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Changed (2026-12-08, daily SEO improvement batch — report section 3, items 1 + 5)
+
+- **Canva + Discord guides now link the /text-to-speech pillar:** the Canva guide (Bing 751 impressions / 12 clicks) gained the house pillar sentence in its bottom-line box plus the house "Return to Master Text to Speech Guide" footer link; the two Discord-cluster guides (`best-voice-changers-for-discord` and `best-text-to-speech-discord-bots`, serving the Bing "text to speech bot discord" queries at 69 impressions / 0 clicks) each gained the same in-body pillar sentence and footer link — all three had zero pillar links before. `dateModified` → December 8, 2026 on all three. Thor PASS on all 6 checks (report `~/workspace/thor/reports/daily-improvement-2026-12-08.md`); commit 41023b6, pushed, live-verified with cache-bust (all three pages 200 with new markers + new dateModified on the first check). No new article, no URL/redirect/title/meta change, no fabricated claim. Thor notes parked: Canva meta sits at 154/155 — shorten it 5–10 characters before the next edit to that page; the footer div needs a blank line above it; in-body pillar sentences belong outside the bottom-line box. Not done today: Clarity dead-click recording review (Monis's side), Azure voice-fail spike (20 fails of 60 on 7 Dec — watch for a repeat), Toolzaio YouTube Thumbnail refresh (different repo).
+
 ### Changed (2026-12-07, daily SEO improvement batch — report section 3, items 1 + 3)
 
 - **Discord + PDF-reader guides now link the December explainers:** the Discord guide (Bing's top page, 2,312 impressions / 82 clicks) gained one sentence in the soundboard section linking the Fish Audio S3 Pro explainer (95.8% pronunciation accuracy) and the Gradium explainer (~50ms to first audio, #3 on Voice Arena); the PDF-reader guide (Bing 683 impressions / 33 clicks) gained the same two links in its bottom-line box. Both claims verified verbatim against the live explainer articles. `dateModified` → December 7, 2026 on both.
