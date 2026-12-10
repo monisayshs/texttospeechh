@@ -11,9 +11,9 @@ const SINGLE_OFFICIAL_EMAIL = "hello@texttospeechh.com";
 
 const LEGAL_PAGES = {
   about: {
-    title: `About TextToSpeechH AI: Free Neural Text to Speech`,
+    title: `About TextToSpeechH: Free AI Text to Speech, No Signup`,
     h1: `About ${BRAND_NAME}`,
-    metaDesc: `Discover ${BRAND_NAME}, the free neural text-to-speech platform. Our story, AI architecture, mission, and official support hub.`,
+    metaDesc: `TextToSpeechH turns text into natural AI speech, free — no signup, no card, 30 voices in 15 languages. Meet the tool, the testing and the person behind it.`,
     content: `
       <div class="legal-hero-card glass-panel">
         <h2>Our Story & Mission</h2>
