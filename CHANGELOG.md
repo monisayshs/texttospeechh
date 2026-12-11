@@ -28,6 +28,10 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Changed (2026-12-11, daily SEO improvement batch — report section 3, item 1)
+
+- **ElevenLabs alternatives article now answers the "11 labs" query directly:** new FAQ "What is the best 11 labs free alternative?" added to both the `faqs` array (FAQPage schema, 10 → 11) and the visible FAQ section of `elevenlabs-alternatives` in `src/pages/textToSpeechBlogHub.js`, reusing only claims already in the article (ElevenLabs free cap 10,000 characters/month; TextToSpeechH unlimited free web use, no sign-up, free MP3, commercial rights; Piper offline with no usage cap). Quick Answer now notes ElevenLabs is often searched as "11 labs"; `dateModified` → December 11, 2026. The best-free-tools guide's in-body link anchor to this article now reads "best 11 labs free alternative options". Target: the "11 labs free alternative" query at GSC position 16. Thor PASS on all 5 checks; no new article, no URL/redirect/title/meta change, no fabricated claim. Commit b223103, pushed, live-verified with cache-bust (both pages 200 with new FAQ + anchor). Thor notes parked: align the Quick Answer "Updated September 2026" line with the December dateModified on the next edit; the 5-vs-10-minute wording alignment from 10 Dec is still open.
+
 ### Changed (2026-12-10, daily SEO improvement batch — report section 3, items 1 + 2)
 
 - **Homepage Latest Guides now surfaces the ElevenLabs alternatives article:** a new card at the top of the grid in `public/index.html` (grid 13 → 14 cards) linking `/text-to-speech/blog/elevenlabs-alternatives`; the card title matches the article H1 and the one-line description reuses only the article's own Quick Answer fact (ElevenLabs free tier: 10,000 characters/month, about 5 minutes of audio). The article targets the "11 labs free alternative" query at GSC position 16. Checked first: the v4 guide already links the alternatives article in-body, so no duplicate link was added; the paragraph link below the grid was kept.
