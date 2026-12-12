@@ -28,6 +28,11 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Changed (2026-12-12, daily SEO improvement batch — report section 3, item 3 + Bing top page)
+
+- **ElevenLabs free-cap figure aligned site-wide:** the alternatives article and the homepage card said ElevenLabs' 10,000-character free cap is "about 5 minutes of audio"; it now reads "about/roughly 10 minutes" in the schema FAQs, Quick Answer, body and visible FAQs (~1,500 words at ~150 wpm, consistent with the podcast and other guides). Quick Answer freshness line updated to "Updated December 2026" without a re-test claim; `dateModified` -> December 12, 2026.
+- **Discord guide now links the voice pitch changer:** closing paragraph on `discord-text-to-speech-guide` (Bing's top page for the site) points readers to the free in-browser `/voice-pitch-changer` for soundboard announcements; `dateModified` -> December 12, 2026.
+
 ### Changed (2026-12-11, daily SEO improvement batch — report section 3, item 1)
 
 - **ElevenLabs alternatives article now answers the "11 labs" query directly:** new FAQ "What is the best 11 labs free alternative?" added to both the `faqs` array (FAQPage schema, 10 → 11) and the visible FAQ section of `elevenlabs-alternatives` in `src/pages/textToSpeechBlogHub.js`, reusing only claims already in the article (ElevenLabs free cap 10,000 characters/month; TextToSpeechH unlimited free web use, no sign-up, free MP3, commercial rights; Piper offline with no usage cap). Quick Answer now notes ElevenLabs is often searched as "11 labs"; `dateModified` → December 11, 2026. The best-free-tools guide's in-body link anchor to this article now reads "best 11 labs free alternative options". Target: the "11 labs free alternative" query at GSC position 16. Thor PASS on all 5 checks; no new article, no URL/redirect/title/meta change, no fabricated claim. Commit b223103, pushed, live-verified with cache-bust (both pages 200 with new FAQ + anchor). Thor notes parked: align the Quick Answer "Updated September 2026" line with the December dateModified on the next edit; the 5-vs-10-minute wording alignment from 10 Dec is still open.
