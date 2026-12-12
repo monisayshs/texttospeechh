@@ -28,6 +28,10 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Added (2026-12-12, six pending articles published on Monis's go)
+
+- **Six new blog articles live** under `/text-to-speech/blog/`: `cartesia-sonic-3-6-explained`, `spero-1-tts-explained`, `qwen-audio-3-1-tts-plus-explained`, `elevenlabs-audio-effects-explained`, `bayan-voice-ai-explained`, `elevenlabs-voice-changer-v2-explained` (drafts of 7–12 Dec 2026, all previously unpublished). House pattern in `src/pages/textToSpeechBlogHub.js` (list top newest-first, map appended), hero+mid 1600x533 WebP images in the house flat-vector style with ogImage on the hero, titles 48–58 chars, metas 147–155 chars, FAQ answers 40–60 words, "By Mauhnish" byline, sitemap auto-includes the new slugs. Thor PASS on every article. Commit 074dd0a, pushed, live-verified with cache-bust (all six pages and all twelve images HTTP 200, slugs present in sitemap-main.xml).
+
 ### Changed (2026-12-12, daily SEO improvement batch — report section 3, item 3 + Bing top page)
 
 - **ElevenLabs free-cap figure aligned site-wide:** the alternatives article and the homepage card said ElevenLabs' 10,000-character free cap is "about 5 minutes of audio"; it now reads "about/roughly 10 minutes" in the schema FAQs, Quick Answer, body and visible FAQs (~1,500 words at ~150 wpm, consistent with the podcast and other guides). Quick Answer freshness line updated to "Updated December 2026" without a re-test claim; `dateModified` -> December 12, 2026.
