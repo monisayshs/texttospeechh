@@ -9,6 +9,12 @@ const DOMAIN = "https://www.texttospeechh.com";
 const BRAND_NAME = "TextToSpeechH AI";
 
 const BLOG_ARTICLES_LIST = [
+  { slug: "text-to-speech/blog/elevenlabs-voice-changer-v2-explained", title: "ElevenLabs Voice Changer v2: Singing, 17,000 Voices", category: "Guides", readingTime: "5 min read", cta: "Read the Voice Changer v2 Guide →" },
+  { slug: "text-to-speech/blog/bayan-voice-ai-explained", title: "Bayan Voice AI Explained: Gulf Arabic TTS Launch", category: "Guides", readingTime: "6 min read", cta: "Read the Bayan Voice AI Guide →" },
+  { slug: "text-to-speech/blog/elevenlabs-audio-effects-explained", title: "ElevenLabs Audio Effects Explained: 5 Controls, Free Route", category: "Guides", readingTime: "9 min read", cta: "Read the ElevenLabs Audio Effects Guide →" },
+  { slug: "text-to-speech/blog/qwen-audio-3-1-tts-plus-explained", title: "Qwen-Audio-3.1-TTS-Plus Explained: New #1 Voice Model", category: "Guides", readingTime: "9 min read", cta: "Read the Qwen-Audio-3.1-TTS-Plus Guide →" },
+  { slug: "text-to-speech/blog/spero-1-tts-explained", title: "Spero-1 Explained: Open TTS That Tops the Realism Board", category: "Guides", readingTime: "8 min read", cta: "Read the Spero-1 Guide →" },
+  { slug: "text-to-speech/blog/cartesia-sonic-3-6-explained", title: "Cartesia Sonic 3.6 Explained: Fast 44-Language Voice", category: "Guides", readingTime: "8 min read", cta: "Read the Cartesia Sonic 3.6 Guide →" },
   { slug: "text-to-speech/blog/gradium-new-tts-model-explained", title: "Gradium TTS Explained: New Model, 50ms, Voice Arena #3", category: "Guides", readingTime: "8 min read", cta: "Read the Gradium TTS Guide \u2192" },
   { slug: "text-to-speech/blog/fish-audio-s3-pro-explained", title: "Fish Audio S3 Pro Explained: 95.8% Pronunciation", category: "Guides", readingTime: "8 min read", cta: "Read the Fish Audio S3 Pro Guide \u2192" },
   { slug: "text-to-speech/blog/higgs-tts-3-1-explained", title: "Higgs TTS 3.1 Explained: 197 Languages, 76ms Voice", category: "Guides", readingTime: "9 min read", cta: "Read the Higgs TTS 3.1 Guide \u2192" },
@@ -14058,6 +14064,661 @@ document.getElementById('listen-btn').addEventListener('click', function () {
 <p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a voiceover line — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included. New to text to speech? Our <a href=\"${DOMAIN}/text-to-speech\" style=\"color:var(--color-primary);\">text to speech guide</a> explains how it works and how to pick a voice.</p>
 </section>
 <p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn't work the way I described, the tool changed — tell me and I'll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/cartesia-sonic-3-6-explained": {
+    title: `Cartesia Sonic 3.6 Explained: Fast 44-Language Voice`,
+    h1: `Cartesia Sonic 3.6 Explained: The Fast Voice Model With One Weak Spot`,
+    ogImage: "/images/blog/cartesia-sonic-3-6-explained/cartesia-sonic-3-6-hero.webp",
+    metaDesc: `Cartesia Sonic 3.6 speaks 44 languages with first audio in under 90ms and a free 20K-credit tier. What changed, what it costs, and its one weak spot.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "What is Cartesia Sonic 3.6?", "a": "Cartesia Sonic 3.6 is a streaming text-to-speech model from Cartesia, generally available since 27 August 2026. It converts written text into natural-sounding spoken audio as it is generated, so a voice agent can start talking before the full sentence is written. It speaks 44 languages from one model and offers 500+ preset voices."}, {"q": "How fast is Cartesia Sonic 3.6?", "a": "Cartesia claims first audio in under 90 milliseconds, measured as model latency. Artificial Analysis, which times the full round trip, measured 304 milliseconds on average. Vapi's live-trial measurement of the previous model, Sonic 3.5, was a 128-millisecond median. The model is genuinely fast, but the headline figure is a best-case scope."}, {"q": "How much does Sonic 3.6 cost?", "a": "The free tier gives 20,000 credits a month, about 26 minutes of audio, with no commercial licence and no voice cloning. Pro costs $5 a month for 100,000 credits, roughly $0.04 a minute, and the commercial licence starts there. Startup is $49 a month for 1.25 million credits and Scale is $299 for 8 million."}, {"q": "Is Sonic 3.6 better than Fish Audio S3 Pro?", "a": "It depends on the job. Sonic 3.6 leads on the combination of speed, 44 languages and a standing free tier, and it is cheaper to start commercially. S3 Pro leads where the text is hostile, scoring 95.8% on Artificial Analysis' Pronunciation Robustness test against Sonic 3.6's 74.4%, and it is cheaper per million characters at $15.00."}, {"q": "Can I use Sonic 3.6 for free?", "a": "Yes, for evaluation. The free tier gives 20,000 credits a month with no credit card, about 26 minutes of audio, but it carries no commercial licence, no voice cloning and only 2 concurrent requests. Anything shipped commercially needs at least the $5-a-month Pro plan, which is where the commercial licence starts."}, {"q": "Does Sonic 3.6 support voice cloning?", "a": "Yes, in two levels. An instant clone needs 10 seconds of audio and a Pro plan or above, with up to 60 seconds helping it keep an accent. A Pro Voice Clone needs at least 30 minutes of audio, trains for up to 3 hours, and starts on the Startup plan, with 2 slots on Startup and 4 on Scale."}],
+    datePublished: "December 12, 2026",
+    dateModified: "December 12, 2026",
+    content: `<p style="line-height:1.8;">Cartesia Sonic 3.6 is a streaming text-to-speech model that speaks 44 languages, starts in under 90 milliseconds by Cartesia's own measure, and gives you 20,000 free credits a month — but its one weak spot is pronunciation, where it trails the December 2026 launches by a wide margin.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Cartesia Sonic 3.6 in One Box</h2><p style="margin:0; line-height:1.7;">Sonic 3.6 is Cartesia's current text-to-speech model, generally available since 27 August 2026. It turns text into speech as it is generated, so a voice agent can start talking before the full sentence is written. In Cartesia's blind tests, up to 93% of listeners preferred it over Sonic 3.5 across 15 locales. It costs $5 a month for 100,000 credits on Pro (about $0.04 a minute), with a free tier of 20,000 credits a month for evaluation. Its pronunciation score of 74.4% on Artificial Analysis is the lowest among the current leaders, so it is a speed-first model, not an accuracy-first one.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What Sonic 3.6 actually is</h2>
+<img src="/images/blog/cartesia-sonic-3-6-explained/cartesia-sonic-3-6-hero.webp" alt="Cartesia Sonic 3.6 explained - a gold lightning bolt with a speaker and sound wave at its centre above a row of small globes, for a voice that starts in under 90 milliseconds across 44 languages" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Sonic is Cartesia's family of streaming text-to-speech models, sold through an API to developers and voice-agent builders. Sonic 3.6 is the current stable version, released on 27 August 2026 after a beta that began on 17 August. It is not a general-purpose voice studio: it is built for one job, turning text into natural-sounding speech in real time, inside phone calls, support agents and live apps.</p>
+<p style="line-height:1.8;">Cartesia launched it alongside Ink-2, its speech-to-text model, as a single voice stack — and the company's pitch is that it is "the only one ranked #1 on both speech and transcription." The launch post puts the design idea plainly: "We built Sonic-3.6 and Ink-2 not by optimizing within accepted limits, but by questioning whether those limits need to exist at all."</p>
+<p style="line-height:1.8;">If you have used an older Sonic model, note the retirements. The original Sonic models ended on 1 June 2026, and sonic-2, sonic-turbo and the sonic-3-2025-10-27 snapshot stopped working after 20 October 2026. Sonic 3.6 is fully backwards compatible with Sonic 3.5, so moving is a version-string change, not a rebuild. Cartesia also stops hosting code-first Line SDK agents on 1 January 2027, sending those teams to its Managed Agents product.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The numbers that matter</h2>
+<p style="line-height:1.8;">Four figures tell you most of what you need to know, each with its source named:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>93% listener preference over Sonic 3.5</strong> — Cartesia's blind A/B tests put Sonic 3.6 ahead of its predecessor up to 93% of the time across fifteen regional variants. That is a vendor-run test, so read it as "a real step up in naturalness," not as a neutral ranking.</li>
+<li style="margin-bottom:6px;"><strong>74.4% pronunciation robustness</strong> — Artificial Analysis' Pronunciation Robustness benchmark, which tests hard words, names, numbers and codes. <a href="${DOMAIN}/text-to-speech/blog/fish-audio-s3-pro-explained" style="color:var(--color-primary);">Fish Audio S3 Pro</a> scores 95.8% on the same test and ElevenLabs v4 scores 91.7%. This is Sonic 3.6's honest weak spot, and it matters most on phone calls, where one misread number can derail a conversation.</li>
+<li style="margin-bottom:6px;"><strong>Elo ~1,297 on Artificial Analysis' Provider Voice Arena</strong> — the blind-listener quality board, where S3 Pro sits at 1,342. On Voice Arena's US English real-time board, Sonic 3.6 led at launch (Elo 1,062) and has since slipped to rank 6 as the December launches arrived.</li>
+<li style="margin-bottom:6px;"><strong>Under 90ms to first audio</strong> — Cartesia's claim. Artificial Analysis, which runs its own stopwatch, measured 304ms average time to first audio on its board. Those two numbers describe different things: Cartesia's is model latency (the model producing its first audio frame), while Artificial Analysis' includes the full round trip. A third figure, Vapi's live-trial measurement of Sonic 3.5 at a 128ms median, sits between them.</li>
+</ul>
+<p style="line-height:1.8;">The practical reading: Sonic 3.6 is genuinely fast, and it is genuinely near the top on how human it sounds — but the speed number on the marketing page is a best-case scope, and the pronunciation number is where a buyer should look twice.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What it can do</h2>
+<img src="/images/blog/cartesia-sonic-3-6-explained/cartesia-sonic-3-6-mid.webp" alt="The Cartesia Sonic 3.6 flow in three panels - a messy document with a price tag, a dictionary book with a check mark, and a speaker with a sound wave" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Sonic 3.6 is an API product, so its features are request settings, not buttons. The ones that change real builds:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>44 languages from one model</strong>, with Odia and Urdu added in this release, plus 500+ preset voices. Hindi-English code-switching is supported, which matters for mixed-language callers.</li>
+<li style="margin-bottom:6px;"><strong>Speed, volume and emotion controls</strong> — speed from 0.6 to 1.5, volume from 0.5 to 2.0, and an emotion control in beta with 58 values (neutral, calm, angry, sad and more), though emotion works in English only.</li>
+<li style="margin-bottom:6px;"><strong>Pronunciation dictionaries</strong> — you declare how a product name, a drug name or a place should sound, and the model follows it on every call. This is Cartesia's architectural answer to its 74.4% pronunciation score: if the model misreads your terms, you teach it the right way once.</li>
+<li style="margin-bottom:6px;"><strong>Word and segment timestamps</strong> on the WebSocket and SSE endpoints, useful for captions and for knowing exactly when a caller interrupted.</li>
+<li style="margin-bottom:6px;"><strong>Voice cloning in two levels</strong> — an instant clone from 10 seconds of audio on Pro and above, and a Pro Voice Clone from at least 30 minutes of audio, which trains for up to 3 hours and starts on the Startup plan.</li>
+<li style="margin-bottom:6px;"><strong>Three endpoints</strong> — POST /tts/bytes for a simple file, POST /tts/sse for streaming, and a WebSocket at /tts/websocket. Only the WebSocket accepts text in pieces, which is what a voice agent needs when a language model writes its reply a few words at a time.</li>
+<li style="margin-bottom:6px;"><strong>Self-hosted release</strong> — a self-hosted Sonic 3.6 shipped on 17 September 2026 for teams that need the model inside their own infrastructure.</li>
+</ul>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Price: what it actually costs</h2>
+<p style="line-height:1.8;">Cartesia sells in credits, one credit per character, and it publishes the conversion rate — about 750 to 800 credits per finished minute of audio — which makes the maths unusually honest for this market.</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>Free: 20,000 credits a month</strong>, about 26 minutes of audio. No commercial licence, no voice cloning, 2 concurrent requests. It is a trial, not a tier: fine for evaluation, unusable for anything shipped.</li>
+<li style="margin-bottom:6px;"><strong>Pro: $5 a month for 100,000 credits</strong>, roughly $0.04 a minute, with overage at about $0.05 a minute. The commercial licence starts here, which makes Pro the cheapest commercial entry among the subscription-style voice APIs.</li>
+<li style="margin-bottom:6px;"><strong>Startup: $49 a month for 1.25 million credits</strong>, and <strong>Scale: $299 a month for 8 million credits</strong>, with Enterprise custom. Unused credits roll over only up to twice your monthly allowance, so a burst-heavy quarter cannot bank ahead.</li>
+<li style="margin-bottom:6px;"><strong>Per-million comparison:</strong> Artificial Analysis normalises Sonic 3.6 at $49.00 per 1M characters, against Fish Audio S3 Pro at $15.00. Sonic 3.6 costs more per character than the December launches — you are paying for the low latency and the voice catalogue, not for the cheapest audio.</li>
+</ul>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Sonic 3.6 vs the field</h2>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Cartesia Sonic 3.6</th>
+<th style="padding:10px; color:var(--color-primary-on);">Fish Audio S3 Pro</th>
+<th style="padding:10px; color:var(--color-primary-on);">Gradium new TTS</th>
+<th style="padding:10px; color:var(--color-primary-on);">ElevenLabs v4 Turbo</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Launched</td>
+<td style="padding:10px;">27 Aug 2026</td>
+<td style="padding:10px;">2 Dec 2026</td>
+<td style="padding:10px;">2 Dec 2026</td>
+<td style="padding:10px;">2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Built for</td>
+<td style="padding:10px;">Live voice agents</td>
+<td style="padding:10px;">Live voice agents</td>
+<td style="padding:10px;">Live voice agents</td>
+<td style="padding:10px;">General TTS + agents</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Artificial Analysis Elo</td>
+<td style="padding:10px;">~1,297</td>
+<td style="padding:10px;">1,342</td>
+<td style="padding:10px;">Not ranked here</td>
+<td style="padding:10px;">Above Sonic 3.6</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Pronunciation robustness</td>
+<td style="padding:10px;">74.4%</td>
+<td style="padding:10px;">95.8%</td>
+<td style="padding:10px;">Not ranked here</td>
+<td style="padding:10px;">91.7%</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">First audible sound</td>
+<td style="padding:10px;">Under 90ms (Cartesia); 304ms measured (AA)</td>
+<td style="padding:10px;">80ms (Fish, US West)</td>
+<td style="padding:10px;">~50ms (Gradium)</td>
+<td style="padding:10px;">~100ms (ElevenLabs)</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Languages</td>
+<td style="padding:10px;">44</td>
+<td style="padding:10px;">68</td>
+<td style="padding:10px;">5</td>
+<td style="padding:10px;">90+</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Free tier</td>
+<td style="padding:10px;">20K credits/mo, no card</td>
+<td style="padding:10px;">Free endpoint to 31 Dec 2026</td>
+<td style="padding:10px;">20K credits/mo, no card</td>
+<td style="padding:10px;">10K credits/mo</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">Read the table as a guide to jobs, not a ranking — and one caution on the speed row: those figures come from different makers' own tests and different measurement scopes, so treat them as ballparks, not a head-to-head. Sonic 3.6 wins on the combination of speed, language count and a real free tier; S3 Pro wins where the text is hostile; Gradium wins on raw speed; ElevenLabs wins on languages and voice catalogue.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Who it is actually for</h2>
+<p style="line-height:1.8;">Sonic 3.6 fits a team building a production voice agent that has to answer fast, in several languages, with stable versioned voices — and that is willing to maintain a pronunciation dictionary for the names and terms that matter. The 20,000-credit free tier is enough to test it on your real scripts before paying, and the Pro plan at $5 is the cheapest way into a commercial voice licence in this class.</p>
+<p style="line-height:1.8;">It is the wrong pick if your text is full of numbers, codes and unusual names and you cannot maintain dictionaries — the 74.4% pronunciation score will show up on real calls. It is also the wrong pick if you need narration or long-form audio: Sonic is a streaming model for live conversation, not an audiobook engine, and its pricing is built around short, live turns.</p>
+<p style="line-height:1.8;">And one honest limit: the "ranked #1" badge on Cartesia's Sonic page was true when Sonic 3.6 launched in August 2026. It is not true on the boards today, where newer December models sit above it. The model did not get worse — the field moved. Judge it on the current numbers above, not on the launch badge.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Try a free voice before you buy an API</h2>
+<p style="line-height:1.8;">You do not need a voice-agent API to hear what good synthetic speech sounds like today. If your job is turning a script into audio — a voiceover, a narration, a podcast intro — the fastest route is still a plain text-to-speech tool, and the same loop applies: write, listen, fix, listen again.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a voiceover line — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/spero-1-tts-explained": {
+    title: `Spero-1 Explained: Open TTS That Tops the Realism Board`,
+    h1: `Spero-1 Explained: The Open-Weight TTS at the Top of the Realism Board`,
+    ogImage: "/images/blog/spero-1-tts-explained/spero-1-hero.webp",
+    metaDesc: `Spero-1 is an open-weight English text-to-speech model topping Design Arena's realism board at 1439 Elo. Two voices, $20 per million characters, one catch.`,
+    category: "Guides",
+    readingTime: "8 min read",
+    faqs: [{"q": "Is Spero-1 really free?", "a": "Yes, to run yourself. The weights and inference code are Apache 2.0, so you can run them on your own GPU and use the audio commercially at no per-character cost. The real price is hardware: 24 GB or more of VRAM for best quality, or 8–12 GB for fast mode. The hosted API costs $20 per million characters."}, {"q": "How good is Spero-1 compared with ElevenLabs?", "a": "On pure realism, Spero-1 leads Design Arena's Audio Realism board at 1439 Elo — but that ranking rests on 281 listener votes, so it can still move. ElevenLabs wins on breadth: 90+ languages, thousands of voices, cloning and dubbing, where Spero-1 has two American English voices. Realism is one dimension, not the whole choice."}, {"q": "Can I use Spero-1 commercially?", "a": "Yes. The weights, inference code and base model are Apache 2.0, which permits commercial use. The one gap: training data and training code were not released, so you cannot audit exactly what the model learned from — a normal caveat for open-weight releases, not a blocker."}, {"q": "What hardware do I need to run Spero-1?", "a": "Best-quality mode needs a CUDA GPU with 24 GB or more of VRAM, such as an RTX 4090, L40S or A100, and takes about 21 seconds to load. Fast single-take mode runs on 8–12 GB. Both need Python 3.10 or newer; install is one pip command from GitHub."}, {"q": "Does Spero-1 do voice cloning?", "a": "No. Spero-1 ships with two fixed voices, spero-f1 (female) and spero-m1 (male), and the release makes no cloning claim. If your project needs a voice that sounds like a specific person, you need a cloning model such as ElevenLabs or Fish Audio instead — Spero-1 is a realism-first model with a fixed two-voice cast."}],
+    datePublished: "December 12, 2026",
+    dateModified: "December 12, 2026",
+    content: `<p style="line-height:1.8;">Spero-1 is an open-weight English text-to-speech model that sits at the top of Design Arena's Audio Realism board at 1439 Elo, above every other AI voice — but it only speaks American English, only has two voices, and needs a serious GPU to run at its best.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Spero-1 in One Box</h2><p style="margin:0; line-height:1.7;">Spero-1 is a free, open-weight text-to-speech release from PatientDesk AI's Spero Voice Lab, published on Hugging Face on 3 December 2026. It is a set of 462 MB LoRA adapters built on Qwen's <a href="${DOMAIN}/text-to-speech/blog/qwen3-tts-explained" style="color:var(--color-primary);">Qwen3-TTS</a> base model, released under the Apache 2.0 licence. On Design Arena's blind-listening Audio Realism Bench it is the top-ranked AI model at 1439 Elo, from 281 listener votes. You can run it yourself for free, or use the hosted API at spero.audio for $20 per million characters, with $2 of starting credit.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What Spero-1 actually is</h2>
+<img src="/images/blog/spero-1-tts-explained/spero-1-hero.webp" alt="Spero-1 explained - two sound-wave ribbons, one teal and one amber, merging into a single smooth waveform, for its two voices" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Spero-1 is not a full model trained from scratch. It is a post-training layer: two FP32 LoRA adapters (about 154 MB each) plus a small set of speaker tags, sitting on top of Qwen's Qwen3-TTS-12Hz-1.7B-Base, a 1.7-billion-parameter model that is itself Apache 2.0. The weights and the complete inference code are open; the training data and training code are not, so you can run and build on Spero-1, but you cannot reproduce exactly how it was trained.</p>
+<p style="line-height:1.8;">It ships with exactly two voices. spero-f1 is the female voice, tuned with DPO (a preference-training method); spero-m1 is the male voice, tuned with GRPO (a reinforcement-learning method). Both speak American English, and there is no voice cloning and no other language. That is the whole catalogue: two voices, one accent, done well.</p>
+<p style="line-height:1.8;">The team behind it is PatientDesk AI, a Y Combinator-backed startup, and the release came fast — Hugging Face on 3 December, GitHub on 4 December, and the realism-board ranking within days. The model card also lists eight unedited 24 kHz audio samples — support calls, emails, stories and hard numbers-and-dates passages — so you can hear it before you install anything.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The numbers that matter</h2>
+<p style="line-height:1.8;">Three figures tell you most of what you need to know, each with its source named:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>1439 Elo on Design Arena's Audio Realism Bench</strong> — the blind pairwise listening test where native speakers pick which of two clips sounds more like a real person. Spero-1 is the top AI model on the board; human recordings lead at 1473, and the next model, Freya TTS Adam V1, sits at 1428. That is the headline stat, and it comes from the live leaderboard as read on 6 December 2026.</li>
+<li style="margin-bottom:6px;"><strong>9.8% and 7.1% hard defect rates</strong> — the model card's own evaluation on 112 held-out prompts, single-pass, before any best-of-six selection: the female voice misreads hard spans 9.8% of the time and the male voice 7.1%, down from 15.2% and 13.4% for the team's own v0 baseline. Word error rates measured with Whisper are 0.54% and 0.96%. These are the publisher's own measurements, not an independent test.</li>
+<li style="margin-bottom:6px;"><strong>152–157 ms to first audio in streaming mode</strong> — the model card's figure on an RTX PRO 6000 Blackwell card, with a 21-second cold load. The hosted site quotes a slower figure of about 330 ms for the female voice through the API, which is a different measurement scope: self-hosted on a big GPU versus served over the internet.</li>
+</ul>
+<p style="line-height:1.8;">One honest caution belongs next to the headline. The 1439 Elo comes from 281 battles (238 wins, 43 losses), with a margin of error of plus or minus 4.2%. The human anchor has 930 battles and most other models have hundreds or thousands. As TTS Navi put it in its 6 December check, "the ranking can still move as votes accumulate." It is a real result from real listeners — and a young one.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What it can do</h2>
+<p style="line-height:1.8;">Spero-1 is a developer's model, not a voice studio, so its features are install steps and settings, not buttons. The ones that change real builds:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>Run it yourself, free, under Apache 2.0</strong> — <code>pip install git+https://github.com/0daycloud/spero-1.git</code> in a Python 3.10+ environment with a CUDA GPU, and the model runs locally with no per-character bill. The hosted API uses the same request shape as OpenAI's speech endpoint, so switching from OpenAI is close to a one-line change.</li>
+<li style="margin-bottom:6px;"><strong>Two quality modes</strong> — the default "best" mode runs a six-stream decode with defect gating and a prosody rerank, and needs 24 GB or more of VRAM (an RTX 4090, L40S, A100 or similar). A "fast" single-take mode drops the quality judges and runs on 8–12 GB of VRAM.</li>
+<li style="margin-bottom:6px;"><strong>Instant voice switching</strong> — swapping between spero-f1 and spero-m1 costs no extra VRAM, because both voices share the same base weights. That matters for dialogue, where two speakers take turns.</li>
+<li style="margin-bottom:6px;"><strong>Numbers, dates and codes read properly</strong> — the inference stack includes in-batch text normalisation, so "$142.50 on Nov. 12th at 3:15 PM" is spoken as a person would say it, not read digit by digit. The model card's samples include exactly this kind of passage.</li>
+<li style="margin-bottom:6px;"><strong>Telephony-ready output</strong> — 16 kHz and 8 kHz PCM and G.711 mu-law output, so the same model can feed a phone system as well as a web player. Standard outputs are MP3, WAV, FLAC and Opus at 24 kHz.</li>
+<li style="margin-bottom:6px;"><strong>Streaming from the first syllable</strong> — causal streaming output means audio starts while the rest of the sentence is still being generated, which is what a live voice agent needs.</li>
+</ul>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Price: what it actually costs</h2>
+<p style="line-height:1.8;">There are two ways to pay for Spero-1, and they are very different:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>Self-hosted: free, plus your GPU.</strong> The weights and code cost nothing under Apache 2.0. The real price is hardware: a 24 GB+ card for the best quality, or an 8–12 GB card for the fast mode. If you already have the GPU, the audio is effectively free.</li>
+<li style="margin-bottom:6px;"><strong>Hosted API: $20 per million characters, prepaid</strong>, at spero.audio, with $2 of credit for new accounts. That is dearer per character than <a href="${DOMAIN}/text-to-speech/blog/fish-audio-s3-pro-explained" style="color:var(--color-primary);">Fish Audio S3 Pro</a> ($15 per million) but cheaper than <a href="${DOMAIN}/text-to-speech/blog/cartesia-sonic-3-6-explained" style="color:var(--color-primary);">Cartesia Sonic 3.6</a>'s normalised $49 per million. You are paying for the top realism score without managing a GPU.</li>
+</ul>
+<p style="line-height:1.8;">For most readers the honest maths is simple: if you generate a lot of audio and already own a decent GPU, self-hosting wins by a mile. If you generate a little audio and own no GPU, the $2 credit lets you test it, and then the $20-per-million rate is fair for short, high-quality jobs — but it is not the cheapest hosted voice on the market.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Spero-1 vs the field</h2>
+<img src="/images/blog/spero-1-tts-explained/spero-1-mid.webp" alt="A listening-test leaderboard drawn as three gold-outlined bars of different lengths with a waveform mark above them" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Spero-1</th>
+<th style="padding:10px; color:var(--color-primary-on);">Fish Audio S3 Pro</th>
+<th style="padding:10px; color:var(--color-primary-on);">Cartesia Sonic 3.6</th>
+<th style="padding:10px; color:var(--color-primary-on);">ElevenLabs v4</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Launched</td>
+<td style="padding:10px;">3 Dec 2026</td>
+<td style="padding:10px;">2 Dec 2026</td>
+<td style="padding:10px;">27 Aug 2026</td>
+<td style="padding:10px;">28 Sep 2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Open weights</td>
+<td style="padding:10px;">Yes, Apache 2.0</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">No (self-hosted available)</td>
+<td style="padding:10px;">No</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Languages</td>
+<td style="padding:10px;">English only</td>
+<td style="padding:10px;">90+</td>
+<td style="padding:10px;">44</td>
+<td style="padding:10px;">90+</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Voices</td>
+<td style="padding:10px;">2</td>
+<td style="padding:10px;">1000s (incl. cloning)</td>
+<td style="padding:10px;">500+</td>
+<td style="padding:10px;">1000s (incl. cloning)</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Realism signal</td>
+<td style="padding:10px;">1439 Elo, Design Arena Audio Realism</td>
+<td style="padding:10px;">95.8% pronunciation robustness (Artificial Analysis)</td>
+<td style="padding:10px;">74.4% pronunciation robustness (Artificial Analysis)</td>
+<td style="padding:10px;">91.7% pronunciation robustness (Artificial Analysis)</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">First audio</td>
+<td style="padding:10px;">152 ms (self-hosted, card claim)</td>
+<td style="padding:10px;">80 ms (Fish, US West)</td>
+<td style="padding:10px;">Under 90 ms (Cartesia claim)</td>
+<td style="padding:10px;">~100 ms (ElevenLabs claim)</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Hosted price</td>
+<td style="padding:10px;">$20 per 1M chars</td>
+<td style="padding:10px;">$15 per 1M UTF-8 bytes</td>
+<td style="padding:10px;">~$49 per 1M chars normalised</td>
+<td style="padding:10px;">From $6/mo</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Free route</td>
+<td style="padding:10px;">Run it yourself, free</td>
+<td style="padding:10px;">Free endpoint to 31 Dec 2026</td>
+<td style="padding:10px;">20K credits/mo</td>
+<td style="padding:10px;">10K credits/mo</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">Read the table as a guide to jobs, not a ranking — and one caution on the realism row: Spero-1's Elo and the others' pronunciation percentages come from different benchmarks, so they are not directly comparable. Spero-1 wins if you want the most human-sounding English voice and you can live with two voices; the others win the moment you need another language, a voice clone, or a bigger catalogue.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Who it is actually for</h2>
+<p style="line-height:1.8;">Spero-1 fits a developer or small team that needs the most realistic English voice they can get, wants to own the model instead of renting it by the character, and already has — or can justify — a GPU with 24 GB of VRAM. It is also a good pick for a telephony or support-call prototype, where the numbers-and-dates handling and the 8 kHz output do real work.</p>
+<p style="line-height:1.8;">It is the wrong pick if you need any language other than English, if you need more than two voices, or if you need voice cloning: none of those exist here. It is also the wrong pick if you just want to turn a script into audio today — installing a model and finding a GPU is a project, not a five-minute job, and for that a plain text-to-speech tool is still faster.</p>
+<p style="line-height:1.8;">And one honest limit: the "#1 on Design Arena" badge is four days old. The board moves as votes accumulate, and the December model wave is still arriving. Judge Spero-1 on the numbers above and on the samples you can hear yourself — not on a badge that may look different next week.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Try a free voice before you install a model</h2>
+<p style="line-height:1.8;">You do not need a GPU to hear what good synthetic speech sounds like today. If your job is turning a script into audio — a voiceover, a narration, a podcast intro — the fastest route is still a plain text-to-speech tool, and the same loop applies: write, listen, fix, listen again.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a voiceover line — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/qwen-audio-3-1-tts-plus-explained": {
+    title: `Qwen-Audio-3.1-TTS-Plus Explained: New #1 Voice Model`,
+    h1: `Qwen-Audio-3.1-TTS-Plus Explained: The New Number One Voice Model`,
+    ogImage: "/images/blog/qwen-audio-3-1-tts-plus-explained/qwen-audio-3-1-tts-plus-hero.webp",
+    metaDesc: `Qwen-Audio-3.1-TTS-Plus leads the Artificial Analysis voice board at ~1,349 Elo. 65 languages, cloning, $27.59 per million chars — two real catches.`,
+    category: "Guides",
+    readingTime: "9 min read",
+    faqs: [{"q": "Is Qwen-Audio-3.1-TTS-Plus free?", "a": "No. It is a paid API model on Alibaba Cloud Model Studio, with no free tier published for the Plus model. Alibaba's rate card lists $0.30 per 10,000 characters in Singapore and $0.20 in Beijing, so a typical 10,000-word narration costs about $1.80 or $1.20. If you want a free voice today, use a no-sign-up web tool instead."}, {"q": "How is it different from Qwen3-TTS?", "a": "Qwen3-TTS is Alibaba's open-source line: Apache 2.0 weights you download and run yourself, with 3-second cloning and a 97 ms first packet. Qwen-Audio-3.1-TTS-Plus is a closed-weight cloud model on Alibaba Cloud Model Studio, ranked #1 on the Artificial Analysis Provider Voice board. Same company, different products: one you own, one you rent."}, {"q": "Can Qwen-Audio-3.1-TTS-Plus clone my voice?", "a": "Yes, from a 10–20 second reference recording, and Alibaba says the clone holds up even when the reference is noisy. Two limits apply: for this Plus model, cloning from reference audio is English-only, and the resulting voice ID works for 7 days. You pay for the characters you generate, not for the clone itself."}, {"q": "Is it better than ElevenLabs v4 Turbo?", "a": "On blind-listener preference it leads: about 1,349 Elo against v4 Turbo's 1,345 on Artificial Analysis' Provider Voice board, and it costs less per million characters. On breadth it loses: ElevenLabs offers 90+ languages, thousands of voices, dubbing and a free tier, while Plus ships four preset voices and no free tier. Pick Qwen for sound-per-dollar, ElevenLabs for range."}, {"q": "Can I run Qwen-Audio-3.1-TTS-Plus on my own server?", "a": "No. It is closed-weight and runs only on Alibaba Cloud Model Studio, in the Singapore and Beijing regions. There is no download, no fine-tuning and no self-hosting option. If owning the model matters, look at the open-source Qwen3-TTS line instead, which is Apache 2.0 and runs locally."}],
+    datePublished: "December 12, 2026",
+    dateModified: "December 12, 2026",
+    content: `<p style="line-height:1.8;">Qwen-Audio-3.1-TTS-Plus is Alibaba's premium text-to-speech model, and on Artificial Analysis' blind-listening Speech Arena it currently sits at #1 — about 1,350 Elo on the Provider Voice board, ahead of ElevenLabs' Eleven v4 Turbo. It covers 65 languages, clones a voice from a short recording, and costs $27.59 per million characters on Artificial Analysis' computed pricing. The catches: it only ships four preset voices, it is closed-weight and runs only on Alibaba Cloud, and it generates slowly.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Qwen-Audio-3.1-TTS-Plus in One Box</h2><p style="margin:0; line-height:1.7;">Qwen-Audio-3.1-TTS-Plus is the top-tier voice model in Alibaba's Qwen-Audio-3.1 family, listed on Alibaba Cloud Model Studio on 21 October 2026. It turns text into speech in 65 languages and six Chinese dialects, with zero-shot voice cloning, plain-language style direction and inline tags for laughter and breathing. On Artificial Analysis' Speech Arena it leads the Provider Voice board at about 1,349 Elo (1,211 listener votes), and it is also near the top of the Controlled Voice board. Alibaba's list price is $0.30 per 10,000 characters in Singapore and $0.20 in Beijing.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What Qwen-Audio-3.1-TTS-Plus actually is</h2>
+<img src="/images/blog/qwen-audio-3-1-tts-plus-explained/qwen-audio-3-1-tts-plus-hero.webp" alt="Qwen-Audio-3.1-TTS-Plus explained - a tall gold waveform cresting like a peak above smaller teal waveforms, for the model leading the voice board" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">First, the name needs untangling, because "Qwen TTS" now means three different things. <a href="${DOMAIN}/text-to-speech/blog/qwen3-tts-explained" style="color:var(--color-primary);">Qwen3-TTS</a> is the open-source line — Apache 2.0 weights you can download and run yourself, released in January 2026 with 3-second cloning. Qwen-Audio-3.1-TTS-Flash is the cheaper, faster member of the cloud family, billed per token with a big voice catalogue. Plus is the premium member of the same cloud family: the highest-quality synthesis Alibaba sells, aimed at brand voices and content creation.</p>
+<p style="line-height:1.8;">Alibaba's release notes describe it as "high-quality synthesis for premium voices and content creation" — and the leaderboard backs up the first half of that claim. The model arrived in pieces, not on one launch day: the family's first IDs appeared on 20 September 2026, and the Plus TTS entry was listed on 21 October 2026. There is no single "launch" to point at, which is why most coverage dates it to October.</p>
+<p style="line-height:1.8;">It is a closed-weight model. Unlike Qwen3-TTS, you cannot download it, fine-tune it or run it on your own hardware. Inference runs only on Alibaba Cloud infrastructure through Model Studio, in the Singapore and Beijing regions. That is a real fork in the road: if your project needs to own the model, this is not it.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The numbers that matter</h2>
+<p style="line-height:1.8;">Three figures tell you most of what you need to know, each with its source named:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>About 1,349 Elo on Artificial Analysis' Provider Voice Arena</strong> — the blind pairwise test where listeners compare two clips from each vendor's own cast of voices. Qwen-Audio-3.1-TTS-Plus leads the board as read in December 2026 (1,211 votes, plus or minus 19 Elo), ahead of Eleven v4 Turbo at about 1,345 and Eleven v4 at about 1,340. A second reading on 7 December put it at 1,353 — the board moves daily, so treat the exact figure as a snapshot, not a fixed score.</li>
+<li style="margin-bottom:6px;"><strong>90.5% overall on Pronunciation Robustness</strong> — Artificial Analysis' benchmark for how reliably a model reads hard text: names, numbers, dates and codes. Qwen ranks fifth on this test, behind <a href="${DOMAIN}/text-to-speech/blog/fish-audio-s3-pro-explained" style="color:var(--color-primary);">Fish Audio S3 Pro</a> at 95.8%. Its weakest sub-score is sequence fidelity — digit strings and identifiers — at 78.0%. That is the honest counterweight to the #1 Elo badge: listeners love the voice, but it still stumbles on dense strings of numbers.</li>
+<li style="margin-bottom:6px;"><strong>$27.59 per million characters</strong> — Artificial Analysis' computed price for generating a million characters at default settings. Alibaba's own rate card lists $0.30 per 10,000 characters in Singapore ($30 per million) and $0.20 in Beijing ($20 per million). Either way it undercuts Eleven v4 Turbo's $40 and Eleven v4's $80 by a wide margin, and it is close to <a href="${DOMAIN}/text-to-speech/blog/seed-tts-3-explained" style="color:var(--color-primary);">Seed TTS 3.0</a>'s $20.</li>
+</ul>
+<p style="line-height:1.8;">On the Controlled Voice board — where every model reads the same eight cloned voices, so the catalogue cannot carry the result — Qwen sits at about 1,210 Elo, a close second behind Seed TTS 3.0 at 1,216 as read on 2 December 2026. Leading one board and nearly leading the other is the strongest form of this result: it is not winning on a voice catalogue advantage that disappears under your own cloned speaker.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What it can do</h2>
+<p style="line-height:1.8;">Plus is a studio model, not a live-agent model, and its features read like a content-creation checklist:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>Zero-shot voice cloning</strong> — give it a reference recording and it speaks in that voice. Alibaba says the cloning holds up when the reference is noisy or reverberant, without a separate clean-up step. One limit to know: for this Plus model, cloning from reference audio is English-only.</li>
+<li style="margin-bottom:6px;"><strong>Plain-language style direction</strong> — describe the delivery in words ("a calm, low male voice" or "bright and fast, like a newsreader") instead of tuning sliders. The same free-style instructions set role, emotion, speaking rate, timbre and accent.</li>
+<li style="margin-bottom:6px;"><strong>Inline tags for the small sounds</strong> — 86 fine-grained tags adjust delivery at phrase and word level, including non-verbal events such as laughter, breathing, coughing and sighing, plus tags that place a laugh or a breath exactly where you want it.</li>
+<li style="margin-bottom:6px;"><strong>65 languages and six Chinese dialects</strong> — up from a much narrower list at launch, after a late-November multilingual update. The real-time suite in the same family covers 53 languages. English is fully covered; the deep catalogue is Chinese-first, which shows in the voice list below.</li>
+<li style="margin-bottom:6px;"><strong>Four flagship voices, not four hundred</strong> — longanlingxin_v3.1, xunanchuan_v3.1, longanhuan_v3.1 and longanfengyue_v3.1: three female, one male. That is the entire preset cast for Plus. If you want fifteen English voices with named British and American accents, that catalogue lives on the Flash tier, not here.</li>
+<li style="margin-bottom:6px;"><strong>Clean output formats</strong> — PCM, WAV, MP3 or Opus, at sample rates up to 48 kHz, with SSML support. Alibaba also publishes a 180-requests-per-minute cap, which is generous for studio work and tight for a busy live product.</li>
+</ul>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Price: what it actually costs</h2>
+<p style="line-height:1.8;">The honest price depends on where you run it and what language you feed it:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>Singapore: $0.30 per 10,000 characters ($30 per million). Beijing: $0.20 per 10,000 characters ($20 per million).</strong> Artificial Analysis' computed figure of $27.59 per million sits between the two. Pick your region before you budget — the same text costs a third less in Beijing.</li>
+<li style="margin-bottom:6px;"><strong>Character counting is not one-to-one.</strong> A Chinese, Japanese or Korean character counts as two; a Latin letter, digit, punctuation mark or space counts as one. SSML tags are not counted. For English text the maths is simple — one character, one unit — but a mixed-language script bills faster than its length suggests.</li>
+<li style="margin-bottom:6px;"><strong>Cloning costs nothing extra per se.</strong> A custom voice is made from a 10–20 second reference clip, and the voice ID then works for 7 days. You pay for the characters you generate, not for the clone itself.</li>
+</ul>
+<p style="line-height:1.8;">For a small creator, the maths is friendly: a 10,000-word narration is roughly 60,000 characters, which is about $1.80 in Singapore or $1.20 in Beijing. For a high-volume product, the Beijing rate is the one to compare against Seed TTS 3.0's flat $20 — and the gap is small enough that voice quality, not price, should decide.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Qwen Plus vs the field</h2>
+<img src="/images/blog/qwen-audio-3-1-tts-plus-explained/qwen-audio-3-1-tts-plus-mid.webp" alt="A comparison drawn as five gold-outlined bars of descending length, the longest glowing amber at the top, with a waveform mark above them" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);"></th>
+<th style="padding:10px; color:var(--color-primary-on);">Qwen-Audio-3.1-TTS-Plus</th>
+<th style="padding:10px; color:var(--color-primary-on);">ElevenLabs v4 Turbo</th>
+<th style="padding:10px; color:var(--color-primary-on);">Fish Audio S3 Pro</th>
+<th style="padding:10px; color:var(--color-primary-on);">Seed TTS 3.0</th>
+<th style="padding:10px; color:var(--color-primary-on);">Cartesia Sonic 3.6</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Listed</td>
+<td style="padding:10px;">21 Oct 2026</td>
+<td style="padding:10px;">28 Sep 2026</td>
+<td style="padding:10px;">2 Dec 2026</td>
+<td style="padding:10px;">1 Dec 2026</td>
+<td style="padding:10px;">27 Aug 2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Provider Voice Elo</td>
+<td style="padding:10px;">~1,349 (#1)</td>
+<td style="padding:10px;">~1,345</td>
+<td style="padding:10px;">~1,340</td>
+<td style="padding:10px;">—</td>
+<td style="padding:10px;">1,297</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Pronunciation robustness</td>
+<td style="padding:10px;">90.5%</td>
+<td style="padding:10px;">90.1%</td>
+<td style="padding:10px;">95.8%</td>
+<td style="padding:10px;">—</td>
+<td style="padding:10px;">74.4%</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Languages</td>
+<td style="padding:10px;">65 + 6 dialects</td>
+<td style="padding:10px;">90+</td>
+<td style="padding:10px;">90+</td>
+<td style="padding:10px;">100+</td>
+<td style="padding:10px;">44</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Preset voices</td>
+<td style="padding:10px;">4</td>
+<td style="padding:10px;">1000s</td>
+<td style="padding:10px;">1000s</td>
+<td style="padding:10px;">1000s</td>
+<td style="padding:10px;">500+</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Voice cloning</td>
+<td style="padding:10px;">Yes (English-only refs)</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+<td style="padding:10px;">Yes</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Open weights</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">No</td>
+<td style="padding:10px;">No (self-hosted available)</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Generation speed</td>
+<td style="padding:10px;">~15 chars/sec</td>
+<td style="padding:10px;">Fast</td>
+<td style="padding:10px;">Fast</td>
+<td style="padding:10px;">Fast</td>
+<td style="padding:10px;">Under 90 ms first audio</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Price per 1M chars</td>
+<td style="padding:10px;">$27.59 (computed)</td>
+<td style="padding:10px;">$40</td>
+<td style="padding:10px;">$15 per 1M UTF-8 bytes</td>
+<td style="padding:10px;">$20</td>
+<td style="padding:10px;">~$49 normalised</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Free route</td>
+<td style="padding:10px;">None published</td>
+<td style="padding:10px;">10K credits/mo</td>
+<td style="padding:10px;">Free to 31 Dec 2026</td>
+<td style="padding:10px;">None published</td>
+<td style="padding:10px;">20K credits/mo</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">Read the table as a guide to jobs, not a ranking — and one caution: the Elo scores and the pronunciation percentages come from different benchmarks, so they are not directly comparable. Qwen wins if you want the best-sounding voice per dollar and can live with four presets and Alibaba Cloud. Fish wins on pronunciation of hard text. ElevenLabs wins on catalogue depth. Seed wins on the cloned-voice board and on price.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The catches, stated plainly</h2>
+<p style="line-height:1.8;">Three honest limits decide whether Plus fits your project:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>It is slow.</strong> Gate News' benchmark summary puts generation at roughly 15 characters per second — among the slowest rates measured. Alibaba publishes no time-to-first-audio figure for Plus at all. A 1,000-character script takes over a minute to render, which is fine for narration and unusable for a live voice agent that must answer in under a second.</li>
+<li style="margin-bottom:6px;"><strong>It is Alibaba Cloud or nothing.</strong> Closed weights, two regions, no self-hosting, no download. If your compliance rules keep audio inside your own infrastructure, or your stack is already on another cloud, the #1 Elo score does not outweigh the lock-in.</li>
+<li style="margin-bottom:6px;"><strong>Four voices is a small cast.</strong> The ranking was earned with those four voices, and cloning covers the gap only for English reference audio. If your project needs a British accent out of the box, the Flash tier — not Plus — is where Alibaba publishes those voices.</li>
+</ul>
+<p style="line-height:1.8;">None of these is a deal-breaker for the job Plus is built for: recorded narration, audiobooks, brand voice work and content creation, where quality per dollar matters more than speed or catalogue size. They are deal-breakers for live agents, telephony and anything that needs a big preset cast.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Try a free voice before you pay for one</h2>
+<p style="line-height:1.8;">You do not need an Alibaba Cloud account to hear what good synthetic speech sounds like today. If your job is turning a script into audio — a voiceover, a narration, a podcast intro — the fastest route is still a plain text-to-speech tool, and the same loop applies: write, listen, fix, listen again.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a voiceover line — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/elevenlabs-audio-effects-explained": {
+    title: `ElevenLabs Audio Effects Explained: 5 Controls, Free Route`,
+    h1: `ElevenLabs Audio Effects Explained: Put Your AI Voice in a Room`,
+    ogImage: "/images/blog/elevenlabs-audio-effects-explained/elevenlabs-audio-effects-hero.webp",
+    metaDesc: `ElevenLabs Audio Effects (Dec 7, 2026) puts AI voices in a phone call, café or cathedral. The five controls, who it's for, and a free way to try it.`,
+    category: "Guides",
+    readingTime: "9 min read",
+    faqs: [{"q": "What is ElevenLabs Audio Effects?", "a": "Audio Effects is a feature in ElevenLabs' ElevenCreative that places a generated voice in a setting while it is generated. It has five controls — Filter, Noise, Space, Distance and Panning — that you can layer in a single generation. ElevenLabs announced it on 7 December 2026, and it works in Text to Speech, Agents, Flows and the API."}, {"q": "Is ElevenLabs Audio Effects free?", "a": "The feature itself adds no extra cost to a generation, according to launch coverage — you pay for the voice as usual. ElevenLabs' free tier is 10,000 credits a month, which covers a handful of scene-styled lines. For a fully free route, generate a clean voice with a no-sign-up tool and add the scene in Audacity."}, {"q": "Do I need audio editing skills to use it?", "a": "No. ElevenLabs says you do not need a DAW, plugins or any mixing knowledge. You write your line, choose a voice, open the settings sidebar, set your effects and generate. The four tips in the launch post are simple: start with Filter, keep Noise subtle, match Space and Distance, and write short lines for radio-style scenes."}, {"q": "Does Audio Effects work on music or uploaded audio?", "a": "In Flows, yes. ElevenLabs says you can apply Audio Effects to any audio there, including music, sound effects, voiceovers and uploaded clips, and chain it with TTS, Sound Effects and video generation on one canvas. In Text to Speech and Agents, the effects apply to the generated voice only."}, {"q": "How do I get a similar effect without paying?", "a": "Generate a clean voice free — our free text-to-speech tool gives 30 voices in 15 languages, MP3 download, no sign-up — then open the MP3 in Audacity, free and open-source. A telephone EQ preset gives the phone filter, a little reverb the room, and a quiet café track underneath the noise."}],
+    datePublished: "December 12, 2026",
+    dateModified: "December 12, 2026",
+    content: `<p style="line-height:1.8;">ElevenLabs Audio Effects, announced on 7 December 2026, puts a generated voice inside a scene while it is being generated — a phone call, a café, a cathedral, a voice calling from across the room. It has five controls (Filter, Noise, Space, Distance and Panning) that you can layer in one generation, and it works in Text to Speech, Agents, Flows and the API. You do not need audio editing skills to use it, and there is a free way to try the idea today.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: ElevenLabs Audio Effects in One Box</h2><p style="margin:0; line-height:1.7;">Audio Effects is a feature inside ElevenLabs' ElevenCreative that adds the sound of a place to an AI voice at generation time, instead of in a separate audio editor afterwards. ElevenLabs announced it on 7 December 2026 in a post called "Introducing Audio Effects in ElevenCreative". The five controls are Filter (what the voice comes through), Noise (what is happening around it), Space (the room), Distance (how far from the microphone) and Panning (left-right placement, API only). It is available now in Text to Speech, Agents, Flows and the API, and launch coverage notes it adds no extra cost to a generation.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What Audio Effects actually is</h2>
+<img src="/images/blog/elevenlabs-audio-effects-explained/elevenlabs-audio-effects-hero.webp" alt="ElevenLabs Audio Effects explained - a gold voice waveform travelling through a phone handset, a coffee cup and a wide hall arch" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Before this feature, a realistic scene took two steps: generate clean speech, then take it into a separate audio editor — a DAW — to add reverb, EQ, background noise and stereo placement, one clip at a time. Audio Effects moves that second step inside the generation itself. As ElevenLabs puts it: "A voice is only as believable as the world around it."</p>
+<p style="line-height:1.8;">The honest way to think about it is as a preset, not a studio. You are not mixing. You pick where the voice is, what it comes through and what is happening around it, then you generate. ElevenLabs' own line is blunt: "You don't need a DAW, plugins or any mixing knowledge." That is the whole pitch — the skill barrier disappears, and so does the export-and-re-import round trip.</p>
+<p style="line-height:1.8;">One thing it is not: a new voice model. Audio Effects is a layer on top of the voices ElevenLabs already sells, tied in the launch post to Eleven v4: "With Eleven v4 and Audio Effects, you can create a voice and the world it lives in from a single line of text." The voice quality is v4's; the setting is the new part.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The five controls</h2>
+<img src="/images/blog/elevenlabs-audio-effects-explained/elevenlabs-audio-effects-mid.webp" alt="Five gold-outlined sliders stacked vertically, each knob at a different position, for the five Audio Effects controls" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Each control answers one question about the scene, and they stack — the launch post says "you can layer them in a single generation", so one line can come through a phone filter, from a busy street, at a distance, all at once.</p>
+<div style="overflow-x:auto; margin-top:16px;">
+<table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.9rem;">
+<thead>
+<tr style="background:var(--color-primary); border-bottom:2px solid var(--color-primary-border);">
+<th style="padding:10px; color:var(--color-primary-on);">Control</th>
+<th style="padding:10px; color:var(--color-primary-on);">What it sets</th>
+<th style="padding:10px; color:var(--color-primary-on);">ElevenLabs' examples</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Filter</td>
+<td style="padding:10px;">What the voice is coming through</td>
+<td style="padding:10px;">A phone call, walkie-talkie, old radio, PA system or laptop mic</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Noise</td>
+<td style="padding:10px;">What is happening around the speaker</td>
+<td style="padding:10px;">Keyboard clatter, café chatter, crowds, traffic or rain</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Space</td>
+<td style="padding:10px;">The room the voice is in</td>
+<td style="padding:10px;">Anywhere from a tight closet to a concert hall or cathedral</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Distance</td>
+<td style="padding:10px;">How far the speaker is from the microphone</td>
+<td style="padding:10px;">From an intimate close-up to a voice calling from across the room</td>
+</tr>
+<tr style="border-bottom:1px solid var(--color-border);">
+<td style="padding:10px; font-weight:600; color:var(--color-primary);">Panning</td>
+<td style="padding:10px;">Where the voice sits left to right in the stereo field</td>
+<td style="padding:10px;">Listed by ElevenLabs as an API option</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="line-height:1.8;">Filter changes the character of a line the most, which is why ElevenLabs' own first tip is to start there. Noise is the easiest one to overdo — the guidance is that ambience should support the voice, not compete with it. Space and Distance need to agree with each other: a distant voice in a tiny room sounds wrong, so set them as a pair. And the writing matters too: "Radio lines work best short and clipped."</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Where it works: four places, four jobs</h2>
+<p style="line-height:1.8;">Audio Effects is available in four parts of ElevenLabs, and each one applies it differently:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>Text to Speech</strong> — write your line, choose a voice, open the settings sidebar, set your effects and generate. This is the simple case: one line, one scene.</li>
+<li style="margin-bottom:6px;"><strong>Agents</strong> — set the effects in the agent's voice configuration. ElevenLabs says they run in real time without slowing the conversation, so a support agent can sound like it is on a phone line while it talks.</li>
+<li style="margin-bottom:6px;"><strong>Flows</strong> — the one place where the effects are not tied to a generated voice. In Flows you can apply Audio Effects to any audio, including music, sound effects, voiceovers and uploaded clips, then chain it with TTS, Sound Effects and video generation to build a whole scene on one canvas.</li>
+<li style="margin-bottom:6px;"><strong>API</strong> — developers pass the <code>audio_effects</code> parameter on a text-to-speech request, so a product can let users pick environments, or a game can give every in-world recording the same treatment at scale, without a post-processing pipeline. Panning is listed as an API option.</li>
+</ul>
+<p style="line-height:1.8;">The practical point is consistency: prototype a sound in the Text to Speech tab, then ship the same sound in your product through the API, with no rework in between.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Who it is actually for</h2>
+<p style="line-height:1.8;">ElevenLabs names seven groups in the launch post, and the scenes make the value concrete:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>Film, animation and video</strong> — put characters in the room they are actually in: an echoing garage, a cramped car, a crackling intercom. The suggested test is a detective's voicemail through a phone filter, with distant city traffic underneath.</li>
+<li style="margin-bottom:6px;"><strong>Games and interactive media</strong> — radio chatter, comms channels, loudspeakers and in-world recordings, with Panning to place characters around the player.</li>
+<li style="margin-bottom:6px;"><strong>Advertising and trailers</strong> — an announcer in a stadium, a testimonial that feels like a real phone call, a retro spot without hunting for period audio.</li>
+<li style="margin-bottom:6px;"><strong>Podcasts and audio storytelling</strong> — set scenes with ambience, put callers on the line, give flashbacks a filtered, distant quality, all from text.</li>
+<li style="margin-bottom:6px;"><strong>Training and simulations</strong> — recreate customer service calls, emergency dispatch or scam calls, so learners hear what they will actually face. The launch post's own example is a suspicious "bank" call for security awareness training.</li>
+<li style="margin-bottom:6px;"><strong>Conversational AI agents</strong> — match an agent's voice to its setting, such as a natural phone-line sound or a distinct branded identity.</li>
+<li style="margin-bottom:6px;"><strong>Developers</strong> — apply effects programmatically on every request, so users pick environments without the product running a post-processing pipeline.</li>
+</ul>
+<p style="line-height:1.8;">If your work is none of these — a plain voiceover, a narration, a YouTube script — the feature is a nice-to-have, not a reason to switch tools. A clean voice is still the default, and most listeners never notice the room.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The numbers that matter</h2>
+<p style="line-height:1.8;">Two real figures put the launch in context, each with its source named:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>41% of enterprise decision makers already cite Design and Multimedia as a relevant generative AI use case</strong> (Futurum Group, 8 December 2026). That is the demand Audio Effects is aimed at: teams that need finished-sounding audio, not raw voice files.</li>
+<li style="margin-bottom:6px;"><strong>Voice AI funding in 2026 totals $7.56 billion across 95 rounds at 91 companies</strong> (Krisp voice AI newsletter, December 2026). The money behind voice agents and voice tooling is why a feature like this ships fast and lands in the API on day one, not months later.</li>
+</ul>
+<p style="line-height:1.8;">Neither number says Audio Effects itself will succeed. They say the market it serves is large, funded and impatient — which is why a small workflow win like this gets a launch post of its own.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What it costs, and the free route</h2>
+<p style="line-height:1.8;">Launch coverage notes the feature adds no extra cost to a generation — you pay for the voice as usual, and the effects ride along. The cost question is really the ElevenLabs cost question: the free tier is 10,000 credits a month, and beyond that you are on a paid plan. If you only need a handful of scene-styled lines, the free tier covers it. If you need hundreds, the bill is the voice bill, not an effects bill.</p>
+<p style="line-height:1.8;">If you do not want an ElevenLabs account at all, you can still get the same idea for free in two steps. First, generate a clean voice — for example with the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a>, which gives you 30 natural voices in 15 languages with an MP3 download and no sign-up. Second, open that MP3 in Audacity, which is free and open-source, and add the scene yourself: a telephone EQ preset for the phone-call filter, a touch of reverb for the room, and a quiet café or rain track underneath for the noise. It takes a few minutes instead of a few clicks, and you keep full control of every setting — which is also the honest trade-off: Audio Effects buys you speed, not a sound you cannot make yourself.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The catches, stated plainly</h2>
+<p style="line-height:1.8;">Three honest limits before you build a workflow around it:</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>It is a preset, not a mixer.</strong> Five controls with fixed options are fast, but they are not a DAW. If your scene needs a very specific reverb tail or a custom EQ curve, you will still open an editor. Audio Effects replaces the common cases, not the craft.</li>
+<li style="margin-bottom:6px;"><strong>It only lives inside ElevenLabs.</strong> The setting travels with the ElevenLabs voice. If your project already generates voices elsewhere, the feature alone is not a strong reason to move — the free two-step route above gets you most of the way there.</li>
+<li style="margin-bottom:6px;"><strong>Panning is API-only, and the fine print is thin.</strong> The launch post points developers to the API reference for the field's options, including Panning, and does not spell out plan gating or limits in the post itself. Check the API reference before promising a client a stereo layout.</li>
+</ul>
+<p style="line-height:1.8;">None of these is a reason to ignore it. They are reasons to treat it as what it is: a workflow shortcut that removes a tedious step for the people who do this every day, and a curiosity for everyone else.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Try a free voice before you pay for one</h2>
+<p style="line-height:1.8;">You do not need an ElevenLabs account to hear what good synthetic speech sounds like today. If your job is turning a script into audio — a voiceover, a narration, a podcast intro — the fastest route is still a plain text-to-speech tool, and the same loop applies: write, listen, fix, listen again.</p>
+<p style="line-height:1.8;"><strong>Try it free:</strong> paste any text — a script, a chapter, a voiceover line — into the <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> and hear it in one of 30 natural voices, in 15 languages — no account, no card, MP3 download included. Then, if you want the phone-call or café version, add it in Audacity in a few minutes.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/bayan-voice-ai-explained": {
+    title: `Bayan Voice AI Explained: Gulf Arabic TTS Launch`,
+    h1: `Bayan Voice AI Explained: Gulf Arabic Speech, Listen and Speak`,
+    ogImage: "/images/blog/bayan-voice-ai-explained/bayan-voice-ai-hero.webp",
+    metaDesc: `Bayan by Inception42 (Dec 8, 2026) is voice AI built for Gulf Arabic dialects. Listen and Speak explained, the scores, and a free Arabic TTS route.`,
+    category: "Guides",
+    readingTime: "6 min read",
+    faqs: [{"q": "What is Bayan voice AI?", "a": "Bayan is a voice AI suite launched by Inception42, G42's agentic AI company, on 8 December 2026 at GITEX Global in Dubai. It has two model families: Listen, which transcribes Arabic and English speech, and Speak, which generates Arabic and English speech. It is built for Emirati Arabic, Gulf dialects and Arabic-English code-switching."}, {"q": "Can I use Bayan for free?", "a": "No. Bayan is sold only to government entities and enterprises through Inception42's sales team. There is no consumer app, no free tier and no public price as of the 8 December 2026 launch. If you need Arabic text to speech as an individual, a free general-purpose TTS tool is the practical route today."}, {"q": "Which Arabic dialects does Bayan support?", "a": "Listen recognises Modern Standard Arabic, Emirati Arabic and other Gulf dialects, plus Levantine and Maghrebi Arabic, and handles speakers switching between Arabic and English mid-sentence. Speak generates natural Arabic and English speech with ready-made or custom brand voices, with controls for pronunciation, pace and delivery style."}, {"q": "Is Bayan the same as HUMAIN's Bayan?", "a": "No, and the shared name causes real confusion. HUMAIN Voice, the Saudi platform launched in November 2026, uses Bayan as the name of its speech-recognition model family. Inception42's Bayan, launched 8 December 2026 in Dubai, is a separate enterprise suite from a different company, covering both transcription and speech generation."}, {"q": "How good is Bayan's speech quality?", "a": "Inception42 reports Speak scored 97% of the maximum in a blind evaluation by Emirati listeners, with 4.43 for Emirati accent, 4.78 for pronunciation and 4.83 for sound quality, each out of five. These are company-reported figures from the launch announcement, not yet independently verified, so treat them as claims."}],
+    datePublished: "December 12, 2026",
+    dateModified: "December 12, 2026",
+    content: `<p style="line-height:1.8;">Bayan, launched on 8 December 2026 by Inception42 at GITEX Global in Dubai, is a voice AI suite built for how people in the Gulf actually speak — Emirati Arabic and other Gulf dialects, switching to English mid-sentence. It has two halves: Listen turns speech into text, and Speak turns text into natural Arabic and English speech. It is sold to governments and businesses only, with no public price and no consumer app.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: Bayan Voice AI in One Box</h2><p style="margin:0; line-height:1.7;">Bayan is an enterprise voice AI suite from Inception42, G42's agentic AI company, announced on 8 December 2026. Listen transcribes Arabic and English speech in real time, including Modern Standard Arabic, Emirati and Gulf dialects, Levantine and Maghrebi Arabic. Speak generates Arabic and English speech with ready-made or custom brand voices. Inception42 reports Speak scored 97% of the maximum in a blind test by Emirati listeners, and Listen ranked first among six systems at 84.71% transcription accuracy — both company-reported figures. There is no free tier or public price; access is through its sales team.</p></div>
+<section style="margin-bottom:40px;">
+<h2>Why Gulf Arabic needed its own voice model</h2>
+<img src="/images/blog/bayan-voice-ai-explained/bayan-voice-ai-hero.webp" alt="Bayan voice AI explained - a Gulf city skyline with two speech bubbles merging into one sound wave" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Most voice AI is trained first on English, then on Modern Standard Arabic — the formal Arabic of news broadcasts. That is not how anyone talks to their bank. Spoken Arabic changes a lot from country to country, and in the Gulf, everyday conversation moves between Arabic and English inside the same sentence. A model that only knows formal Arabic hears that as noise.</p>
+<p style="line-height:1.8;">Bayan is built for exactly that gap. As Dr Larry Murray, SVP Applied AI at Inception42, put it in the launch announcement: "People should be able to speak to their bank or a government service as naturally as they do at home, even when that means switching from Emirati Arabic to English mid-sentence."</p>
+<p style="line-height:1.8;">One naming warning, because it will confuse searchers: this Bayan is not the Bayan inside <a href="${DOMAIN}/text-to-speech/blog/humain-voice-arabic-speech-ai-explained" style="color:var(--color-primary);">HUMAIN Voice</a>, the Saudi platform launched in November 2026, where Bayan is the name of the speech-recognition model family. Same word, two different companies, two different products. This article is about Inception42's Bayan.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Listen and Speak: the two halves</h2>
+<img src="/images/blog/bayan-voice-ai-explained/bayan-voice-ai-mid.webp" alt="Bayan Listen and Speak as mirror halves - a microphone feeding a transcript page, and a document page feeding a speaker with sound waves" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;"><strong>Listen (speech to text).</strong> It transcribes recordings and live conversations, even when a speaker switches between Arabic and English mid-sentence. It recognises Modern Standard Arabic, Emirati Arabic and other Gulf dialects, plus Levantine and Maghrebi Arabic. It can tell speakers apart, let you attach names to them, and learn custom vocabulary — the names and terms your organisation actually uses.</p>
+<p style="line-height:1.8;"><strong>Speak (text to speech).</strong> It turns written Arabic and English into natural-sounding speech. You get ready-to-use voices, or a custom brand voice if you want your service to sound like itself and nobody else. Controls cover pronunciation, pace and delivery style, which matters more in Arabic than in English: a mispronounced name in a government message is not a small error.</p>
+<p style="line-height:1.8;">Both halves stream in real time. A voice agent using Bayan can start replying while the rest of the reply is still being generated, instead of making the caller wait for the full sentence. Inception42 says the models are designed to slot into existing voice AI pipelines, and to connect with enterprise knowledge bases and telephony systems.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The scores, with the honest label</h2>
+<p style="line-height:1.8;">Inception42 published two results with the launch, and both need the same label: company-reported, not independently verified yet.</p>
+<ul style="padding-left:20px; margin:0 0 16px; line-height:1.8;">
+<li style="margin-bottom:6px;"><strong>Speak: 97% of the maximum score</strong> in a blind evaluation by Emirati listeners, judged on accent, naturalness, pronunciation, voice stability and sound quality. The detail scores were 4.43 for Emirati accent, 4.78 for pronunciation accuracy and 4.83 for sound quality, each out of five (Inception42 launch announcement, 8 December 2026, reported by WAM, the Emirates News Agency).</li>
+<li style="margin-bottom:6px;"><strong>Listen: first among six systems, at 84.71% transcription accuracy</strong>, in a separate benchmark the company ran (same announcement).</li>
+</ul>
+<p style="line-height:1.8;">Read those the right way. A 97% blind-test score from the company selling the product is a claim to check, not a fact to repeat blindly — the test design, the listener count and the competing systems are not published. What the numbers do tell you is where Inception42 thinks its edge is: Emirati accent and pronunciation, the two things generic Arabic models get wrong.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Who it is for — and who cannot use it</h2>
+<p style="line-height:1.8;">Bayan is pitched strictly at government entities and enterprises: customer service lines, digital assistants, meeting and call transcription, minutes and summaries for government and board meetings, turning daily briefs and news into speech, virtual assistants and avatars. A big part of the pitch is control — Bayan can run inside a customer's own infrastructure, including on premises when required, so audio and transcripts stay where the organisation wants them.</p>
+<p style="line-height:1.8;">The honest catch: if you are an individual, you cannot try it. There is no consumer app, no free tier, no public price and no announced list of countries. The product page offers a way to contact the sales team, and that is it. Launch coverage in ArabHardware and tbreak both flagged the same gap.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The free route for Arabic text to speech today</h2>
+<p style="line-height:1.8;">If what you actually want is Arabic speech from text — for a video, a lesson, a voiceover, or hearing how a passage sounds — you do not need an enterprise contract. The <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> gives you 30 natural voices in 15 languages with an MP3 download and no sign-up, and you can generate a clean Arabic voiceover in a couple of minutes.</p>
+<p style="line-height:1.8;">What you will not get free is the Gulf-dialect specialisation. A general Arabic voice will sound formal, closer to news Arabic than to how someone speaks in Dubai or Riyadh. For most content that is fine, and honestly it is what most listeners expect from a voiceover. Bayan's dialect accuracy matters when a machine is talking to your customers as your brand — that is an enterprise problem, priced like one.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>Bayan vs the other Arabic voice launches</h2>
+<p style="line-height:1.8;">Bayan is the second big Arabic-first voice launch in three weeks. HUMAIN Voice (Saudi Arabia, November 2026) also pairs Arabic speech recognition with text to speech across 15+ dialects, but it sells to developers and smaller teams too, with a free tier and published prices. Bayan goes the other way: narrower dialect focus (Emirati and Gulf first), enterprise-only, deployment control as the headline. If you are a developer who wants Arabic voice today, HUMAIN is the reachable one. If you are a Gulf government service that needs Emirati speech on your own servers, Bayan is built for you.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
+  },
+  "text-to-speech/blog/elevenlabs-voice-changer-v2-explained": {
+    title: `ElevenLabs Voice Changer v2: Singing, 17,000 Voices`,
+    h1: `ElevenLabs Voice Changer v2 Explained: Re-Voice Speech and Singing`,
+    ogImage: "/images/blog/elevenlabs-voice-changer-v2-explained/voice-changer-v2-hero.webp",
+    metaDesc: `ElevenLabs Voice Changer v2 (Dec 10, 2026) re-voices speech and singing into 17,000+ voices at 48kHz. Controls, price, limits and a free alternative.`,
+    category: "Guides",
+    readingTime: "5 min read",
+    faqs: [{"q": "What is ElevenLabs Voice Changer v2?", "a": "Voice Changer v2 is ElevenLabs' speech-to-speech model launched on 10 December 2026 in ElevenCreative and the ElevenAPI. You record or upload a spoken or sung performance, choose any of 17,000+ library voices or your own cloned voice, and it returns your exact timing and delivery in that voice."}, {"q": "Can Voice Changer v2 change a singing voice?", "a": "Yes. Singing conversion is the headline new feature: a sung performance converts into another voice while following your original melody and staying in tune. ElevenLabs recommends clean vocals without accompaniment, generating a few takes, and notes falsetto and some vocal dynamics may not carry over perfectly."}, {"q": "How much does Voice Changer v2 cost?", "a": "ElevenLabs bills v2 the same as v1: 1,000 characters per minute of processed audio, per its documentation. There is no extra charge for singing mode or 48kHz output. Your real cost depends on your plan's monthly character allowance, so a long batch of takes uses characters quickly."}, {"q": "Is Voice Changer v2 a live voice changer?", "a": "No. Voice Changer v2 converts recorded audio after the fact, which suits game dialogue, dubbing, animation and creator work. It does not change your voice live on a call or stream. For real-time conversation ElevenLabs points to ElevenAgents, and live Discord use needs a virtual-microphone tool instead."}, {"q": "What is the difference between Voice Changer v2 and text to speech?", "a": "Text to speech starts from written words and invents the delivery. Voice Changer v2 starts from your recorded performance and keeps your timing, emotion, laughs and pauses, changing only the voice. Choose text to speech for clean narration from a script; choose v2 when the performance itself matters."}],
+    datePublished: "December 12, 2026",
+    dateModified: "December 12, 2026",
+    content: `<p style="line-height:1.8;">ElevenLabs Voice Changer v2, launched on 10 December 2026, takes a performance you record or upload — spoken or sung — and re-voices it into any of 17,000+ voices while keeping your timing, emotion and delivery. It lives in ElevenCreative and the ElevenAPI, renders at 48kHz, and costs the same per minute as the old model.</p>
+<div class="definition-box" style="background:var(--color-primary-soft); border-left:4px solid var(--color-primary); padding:20px; border-radius:8px; margin-bottom:28px;"><h2 style="font-size:1.15rem; margin-top:0; color:var(--color-primary);">Quick Answer: ElevenLabs Voice Changer v2 in One Box</h2><p style="margin:0; line-height:1.7;">Voice Changer v2 is ElevenLabs' new speech-to-speech model (<code>eleven_voice_changer_v2</code>), released 10 December 2026. You perform a line once, pick a target voice from the 17,000+ voice library (ElevenLabs' figure) or use your own cloned voice, and it returns the same performance in that voice — whispers, laughs and pauses included. New in v2: it converts singing along your original melody, adds accent, melody and cadence controls, and renders output at 48kHz. Billing is unchanged at 1,000 characters per minute of processed audio, per ElevenLabs' documentation. It is for recorded audio, not live conversation.</p></div>
+<section style="margin-bottom:40px;">
+<h2>What actually changed from v1</h2>
+<img src="/images/blog/elevenlabs-voice-changer-v2-explained/voice-changer-v2-hero.webp" alt="ElevenLabs Voice Changer v2 explained - one performer at a microphone with the same sound wave branching into several different voice silhouettes" width="1600" height="533" loading="eager" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">Voice Changer already existed. Version 2 is a new model behind the same tool, and ElevenLabs' pitch is simple: "Perform a line once and hear it in any of 17,000+ voices, spoken or sung." Four things are genuinely new.</p>
+<p style="line-height:1.8;"><strong>Singing.</strong> The old model handled speech only. V2 converts a sung performance into another voice, follows your original melody and stays in tune, so a song demo you sing yourself can come back sounding like a soul vocalist or a pop vocalist. One honest flag: ElevenLabs' launch video says turning speech into song is not supported at launch, while its documentation says v2 can turn a spoken line into a sung one. Treat speech-to-song as unproven until you test it on your own account.</p>
+<p style="line-height:1.8;"><strong>Closer to the target voice.</strong> ElevenLabs says v2 sounds closer to the voice you choose and follows your rhythm, pitch and finer inflections more closely, with more natural breaths and laughs. That is a company claim, not a measured score — no benchmark number was published with the launch.</p>
+<p style="line-height:1.8;"><strong>Three new controls.</strong> Accent, melody and cadence can now be set separately. Each one decides whether the output leans on your recording or on the target voice. So if you speak English with one accent but want the character to sound like standard British English, or you talk fast and want the result at the target voice's slower pace, you no longer have to accept an all-or-nothing conversion. There are eight target accents, including Indian English.</p>
+<p style="line-height:1.8;"><strong>48kHz output.</strong> V2 renders at 48kHz, the standard for video and broadcast work. Developers beware one trap: the API default output format is still 44.1kHz MP3 (<code>mp3_44100_128</code>). You only get 48kHz if you explicitly request a format such as <code>wav_48000</code>.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>How you use it</h2>
+<img src="/images/blog/elevenlabs-voice-changer-v2-explained/voice-changer-v2-mid.webp" alt="The Voice Changer v2 workflow - record, choose a voice, adjust plain gold sliders, and finish with an audio wave" width="1600" height="533" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<p style="line-height:1.8;">In ElevenCreative, open the Voice Changer tab, record or upload your take, choose a voice — any library voice, your own clone, or a voice you designed from a text description — and generate. For singing, use singing mode, upload clean vocals without accompaniment or effects, and expect to generate a few takes: ElevenLabs' own docs warn that singing conversion does not capture every vocal dynamic, such as falsetto, and results vary by style. In singing mode you can also shift the whole take by up to 24 semitones — two octaves in either direction — to change key.</p>
+<p style="line-height:1.8;">Through the API it is the same Voice Changer endpoint with <code>model_id</code> set to <code>eleven_voice_changer_v2</code>. The accent, melody and cadence controls are v2-only fields; in singing mode, setting melody or cadence returns an error, so leave them out there.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What it costs</h2>
+<p style="line-height:1.8;">The good news: v2 is billed exactly like v1, at 1,000 characters per minute of processed audio, according to ElevenLabs' documentation. There is no premium for the singing model or the 48kHz output. What that means in money depends on your plan's character allowance, so check your own plan page before a big batch — a ten-minute character reel is 10,000 characters whether the takes are usable or not.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>What it is for — and what it is not</h2>
+<p style="line-height:1.8;">The three real uses are character work (one actor performs every role, each recast in a different voice, for shorts, games and animation), narration rescue (you read it yourself, then convert to a better-suited announcer voice), and song demos (sing it, hear how another singer would sound on the same melody).</p>
+<p style="line-height:1.8;">Two limits matter. First, this is recorded-audio conversion, not a live voice changer: ElevenLabs itself points real-time conversation users to ElevenAgents. If you want your voice changed live on Discord or a stream, that is a different tool category — our guide to the <a href="${DOMAIN}/text-to-speech/blog/best-voice-changers-for-discord" style="color:var(--color-primary);">best voice changers for Discord</a> covers it. Second, only convert voices you own or have clear permission to use. Re-voicing your own performance into a library voice is the intended use; cloning a real person without consent is not, and uploads matching copyrighted music are rejected.</p>
+</section>
+<section style="margin-bottom:40px;">
+<h2>The free route for simple voice work</h2>
+<p style="line-height:1.8;">If you do not need a specific character voice — you just want narration, a voiceover, or to shift a recording's pitch — you do not need a paid plan. The <a href="${DOMAIN}/" style="color:var(--color-primary);">free text-to-speech tool</a> gives you 30 natural voices in 15 languages with an MP3 download and no sign-up, and our <a href="${DOMAIN}/voice-pitch-changer" style="color:var(--color-primary);">voice pitch changer</a> shifts an existing recording up or down for free. What free tools will not do is keep your exact performance and swap only the voice, and none of them convert singing along a melody. That performance transfer is what v2 charges for, and for character work it is honestly the hard part.</p>
+</section>
+<p style="line-height:1.8;"><em>By Mauhnish — I build TextToSpeechH and write these guides from what actually works when you test it, not from feature lists. If a step above didn’t work the way I described, the tool changed — tell me and I’ll fix the guide.</em></p>`
   }
 };
 module.exports = {
