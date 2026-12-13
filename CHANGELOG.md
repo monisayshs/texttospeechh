@@ -28,6 +28,12 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Changed (2026-12-13, daily SEO improvement batch — report section 3, items 4 + 5)
+
+- **ElevenLabs cluster internal linking:** the alternatives article (GSC "11 labs free alternative" position 16) now links the Voice Changer v2 and Audio Effects guides from Related Guides; the Voice Changer v2 guide links back to the alternatives roundup in-body and gained a Related Guides box (alternatives, best AI voice changers, Audio Effects, v4 guide, /voice-pitch-changer). `dateModified` -> December 13, 2026 on both articles.
+- **Language page metas refreshed for clicks:** /language/english (pos 4), /language/french (pos 1) and /language/spanish (pos 8) meta descriptions rewritten (148/143/143 chars, titles unchanged) to lead with free + MP3 + no-sign-up + commercial use. Thor FAIL caught the French meta claiming voice "Henri", which is not in the voice picker (only fr-FR Denise) — fixed before push; the French page body/FAQ/table still mention Henri (pre-existing, parked for Monis: add the voice and update the site-wide "30 voices" claim, or remove Henri from the page).
+- Thor PASS after fix (report ~/workspace/thor/reports/daily-improvement-2026-12-13.md). Commits 15ca3c5 + edb45b9, pushed, live-verified with cache-bust (both articles + three language pages HTTP 200 with new strings on second check).
+
 ### Added (2026-12-12, six pending articles published on Monis's go)
 
 - **Six new blog articles live** under `/text-to-speech/blog/`: `cartesia-sonic-3-6-explained`, `spero-1-tts-explained`, `qwen-audio-3-1-tts-plus-explained`, `elevenlabs-audio-effects-explained`, `bayan-voice-ai-explained`, `elevenlabs-voice-changer-v2-explained` (drafts of 7–12 Dec 2026, all previously unpublished). House pattern in `src/pages/textToSpeechBlogHub.js` (list top newest-first, map appended), hero+mid 1600x533 WebP images in the house flat-vector style with ogImage on the hero, titles 48–58 chars, metas 147–155 chars, FAQ answers 40–60 words, "By Mauhnish" byline, sitemap auto-includes the new slugs. Thor PASS on every article. Commit 074dd0a, pushed, live-verified with cache-bust (all six pages and all twelve images HTTP 200, slugs present in sitemap-main.xml).
