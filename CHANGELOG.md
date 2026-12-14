@@ -28,6 +28,12 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Changed (2026-12-14, daily SEO improvement — Bing top pages internal linking)
+
+- **Canva guide gained its first blog internal links:** `canva-text-to-speech-guide` (Bing 816 impressions / 13 clicks) had zero `/text-to-speech/blog/` links in its body; a Related Guides box now links the best AI voice generators, ElevenLabs alternatives and best free text to speech tools guides. `dateModified` -> December 14, 2026.
+- **PDF reader guide Related Guides box:** `pdf-reader-out-loud-apps` (Bing 1,253 impressions / 55 clicks) now links the Kindle read aloud, read out loud online and AI audiobook generator guides from a Related Guides box. `dateModified` -> December 14, 2026.
+- Report section 3 items 4 (ElevenLabs cluster links) and 5 (Persian cluster links) were checked first and already implemented — no duplicate edit. Thor PASS on all 7 checks; commit ec63b84, pushed, live-verified with cache-bust (both pages HTTP 200 with the new boxes and links).
+
 ### Changed (2026-12-13, daily SEO improvement batch — report section 3, items 4 + 5)
 
 - **ElevenLabs cluster internal linking:** the alternatives article (GSC "11 labs free alternative" position 16) now links the Voice Changer v2 and Audio Effects guides from Related Guides; the Voice Changer v2 guide links back to the alternatives roundup in-body and gained a Related Guides box (alternatives, best AI voice changers, Audio Effects, v4 guide, /voice-pitch-changer). `dateModified` -> December 13, 2026 on both articles.
