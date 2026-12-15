@@ -108,10 +108,13 @@ class QueueService {
         }
       }
 
-      // 2) Save metadata to Cloudflare KV with 1-hour auto-expiration.
-      // Free tier = 1,000 puts/day; when exceeded, puts throw 429 until the
-      // 00:00 UTC reset. Caught here so one blocked write never kills the job.
-      if (env.TTS_JOBS_KV) {
+      // 2) Save metadata to R2 (meta/<id>.json) when available, else KV.
+      // KV free tier = 1,000 puts/day and every job needs 2+ meta saves, so
+      // ~500 jobs exhaust it (exceeded again 2026-12-14, blocked till
+      // 00:00 UTC). R2 has no daily put cap, so meta lives beside the audio.
+      // NOTE: R2 objects do not auto-expire like the old 1-hour KV TTL —
+      // a bucket lifecycle rule for meta/ + audio/ should expire old jobs.
+      if (env.TTS_AUDIO_R2 || env.TTS_JOBS_KV) {
         try {
           const meta = {
             id: job.id,
@@ -137,9 +140,15 @@ class QueueService {
             meta.state = 'FAILED';
             meta.error = 'Audio was generated but could not be stored. Please retry.';
           }
-          await env.TTS_JOBS_KV.put(`job:${job.id}`, JSON.stringify(meta), { expirationTtl: 3600 });
+          if (env.TTS_AUDIO_R2) {
+            await env.TTS_AUDIO_R2.put(`meta/${job.id}.json`, JSON.stringify(meta), {
+              httpMetadata: { contentType: 'application/json' }
+            });
+          } else {
+            await env.TTS_JOBS_KV.put(`job:${job.id}`, JSON.stringify(meta), { expirationTtl: 3600 });
+          }
         } catch (e) {
-          console.warn('[QueueService] Cloudflare KV save warning:', e.message);
+          console.warn('[QueueService] Job meta save warning:', e.message);
         }
       }
       return;
@@ -339,9 +348,18 @@ class QueueService {
 
   async loadJob(jobId, env = null) {
     // Cloudflare KV & R2 Storage Adapter
-    if (env && env.TTS_JOBS_KV) {
+    if (env && (env.TTS_AUDIO_R2 || env.TTS_JOBS_KV)) {
       try {
-        const metaStr = await env.TTS_JOBS_KV.get(`job:${jobId}`);
+        // Meta now lives in R2; KV read is only a fallback for jobs saved
+        // before this change (they expire within an hour anyway).
+        let metaStr = null;
+        if (env.TTS_AUDIO_R2) {
+          const metaObj = await env.TTS_AUDIO_R2.get(`meta/${jobId}.json`);
+          if (metaObj) metaStr = await metaObj.text();
+        }
+        if (!metaStr && env.TTS_JOBS_KV) {
+          metaStr = await env.TTS_JOBS_KV.get(`job:${jobId}`);
+        }
         if (!metaStr) return null;
 
         const meta = JSON.parse(metaStr);
@@ -365,7 +383,7 @@ class QueueService {
         this.jobs.set(jobId, job);
         return job;
       } catch (e) {
-        console.warn('[QueueService] Cloudflare KV/R2 load warning:', e.message);
+        console.warn('[QueueService] Job load warning:', e.message);
       }
     }
 

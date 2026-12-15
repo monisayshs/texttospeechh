@@ -28,6 +28,11 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Fixed (2026-12-15, KV daily limit — job metadata moved from KV to R2)
+
+- **Job metadata now saves to R2 (`meta/<id>.json`) beside the audio instead of Cloudflare KV.** KV free tier allows 1,000 puts/day and every job needed 2+ metadata saves, so ~500 jobs exhausted it (limit exceeded 2026-12-14 14:21 IST, job saves blocked until 00:00 UTC). R2 has no daily put cap. `loadJob` reads R2 first and falls back to KV for jobs saved before the change. Daily stats counters stay in KV (batched, ~1 put per 10 jobs).
+- **R2 lifecycle:** bucket `tts-audio-store` now expires `audio/` and `meta/` objects after 7 days (rules `expire-audio-7d`, `expire-meta-7d`), replacing the old 1-hour KV TTL cleanup; the default multipart-abort rule is untouched.
+
 ### Changed (2026-12-14, daily SEO improvement — Bing top pages internal linking)
 
 - **Canva guide gained its first blog internal links:** `canva-text-to-speech-guide` (Bing 816 impressions / 13 clicks) had zero `/text-to-speech/blog/` links in its body; a Related Guides box now links the best AI voice generators, ElevenLabs alternatives and best free text to speech tools guides. `dateModified` -> December 14, 2026.
