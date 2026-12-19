@@ -28,6 +28,13 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Fixed (2026-12-19, SEO fix only — near-page-1 pages, Monis ka go "Fix kardo jo ishoo h kuch naya mat karo")
+
+- **Korean guide inbound links:** `best-korean-text-to-speech-tools` (GSC 28d pos 7.5, 208 imp, 1 click) had only 1 inbound article link; the Japanese and Chinese guides now link it from their language-guide lists (reciprocal — Korean already linked both). Title/meta checked, already within limits (52/150), unchanged.
+- **Funny guide title/meta + Related Guides:** `funny-text-to-speech` (pos 14.9, 131 imp, 1 click) title 51 -> 56 chars ("Funny Text to Speech: Free Voices, Pranks & Memes (2026)", hub listing aligned), meta 149 -> 145 chars with the unsourced "20% voice and 80% writing" claim removed. Added the missing Related Guides box (Discord, Twitch, TikTok, Robot Voice guides) and a reciprocal link from the TikTok guide.
+- **Checked, not changed:** `best-arabic-text-to-speech-tools` (title 46/meta 154, 14 inbound article links, Related Guides present) and `elevenlabs-alternatives` (title 56/meta 148, 32 inbound, Related Guides present, modified 13 Dec) were already fine.
+- `dateModified` -> December 19, 2026 on the four edited articles (funny, tiktok, japanese, chinese).
+
 ### Fixed (2026-12-15, KV daily limit — job metadata moved from KV to R2)
 
 - **Job metadata now saves to R2 (`meta/<id>.json`) beside the audio instead of Cloudflare KV.** KV free tier allows 1,000 puts/day and every job needed 2+ metadata saves, so ~500 jobs exhausted it (limit exceeded 2026-12-14 14:21 IST, job saves blocked until 00:00 UTC). R2 has no daily put cap. `loadJob` reads R2 first and falls back to KV for jobs saved before the change. Daily stats counters stay in KV (batched, ~1 put per 10 jobs).
