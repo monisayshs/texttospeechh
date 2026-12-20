@@ -63,7 +63,7 @@ function getSoftwareApplicationSchema() {
       "price": "0.00",
       "priceCurrency": "USD"
     },
-    "description": "Convert text into realistic AI voices instantly using TextToSpeechH AI. Free online text-to-speech with natural voices, MP3 downloads, and support for multiple languages."
+    "description": "Free text to speech, no sign-up: paste text, pick from 30 natural AI voices and download the MP3. No credit card needed."
   };
 }
 

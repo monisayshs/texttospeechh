@@ -28,6 +28,15 @@ If this document conflicts with the implementation, **the source code is authori
 
 ## [Unreleased]
 
+### Fixed (2026-12-20, saare pending SEO issue — Monis ka go "Jo seo mai panding h sab sahi kardo", kuch naya nahi)
+
+- **Batch 2 draft implemented:** homepage meta 135 -> 120 chars (keyword-first, "Free forever" vaada hataya), meta-title + twitter:title 66 -> 56 (title se align), og/twitter description nayi meta se align. Free page meta 149 -> 139 chars ("without word caps" jhootha dawa hataya, "up to 10,000 words" saaf likha), body ka "unlimited/character download caps" aur online page body ka "no caps" naram, free page body me 3 contextual internal links (homepage tool, best-free-tools guide, no-signup guide; pehle sirf 1 tha). Funny article body 20%/80% bina-source dawa "small part"/"most of it" se naram.
+- **French 'Henri' dawa hataya:** picker + voices API me French sirf Denise hai (30 voices kul); French page body/FAQ/table se Henri ke saare dawe hataye, "sans limite cachée" -> "jusqu'à 10 000 mots par session". languagesHandler voiceCount asal list se milaye (en-US 4->3, en-GB 2->1, fr-FR 2->1, ar-SA 2->1).
+- **Title/meta sweep:** hub listing ke 13 title >60 chars chhote kiye (61-82 -> 40-55, sab jagah ek jaise), Fish Audio meta 156 -> 119, schema default description 170 -> 120. Sweep ke baad live files me title >60 / meta >155 zero. (blogHub.js + keywordClusterData.js dead code hain, live nahi — chhue nahi.)
+- **Internal links:** 128 unique internal path + 124 hub listing slug sitemap (185 URL) se milaye — toota link zero mila. Sitemap/robots/llms.txt teeno 200, theek mile, badle nahi.
+- `dateModified` -> December 20, 2026 badle hue articles par.
+- **Naya mila, pending rakha:** Italian language page Elsa/Diego voice ka dawa karta hai lekin picker me Italian voice hai hi nahi (30 voices me nahi) — voice add (30->31 site-wide) ya page sudhaar, Monis ka faisla chahiye, aadha fix nahi kiya.
+
 ### Fixed (2026-12-19, SEO fix only — near-page-1 pages, Monis ka go "Fix kardo jo ishoo h kuch naya mat karo")
 
 - **Korean guide inbound links:** `best-korean-text-to-speech-tools` (GSC 28d pos 7.5, 208 imp, 1 click) had only 1 inbound article link; the Japanese and Chinese guides now link it from their language-guide lists (reciprocal — Korean already linked both). Title/meta checked, already within limits (52/150), unchanged.
